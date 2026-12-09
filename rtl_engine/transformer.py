@@ -19,7 +19,7 @@ from .dummy_gen import (
     generate_dummy_module,
     resolve_port_tie_offs,
 )
-from .filelist import parse_filelist, write_relocated_filelist
+from .filelist import compute_filelist_fingerprint, parse_filelist, write_relocated_filelist
 from .models import (
     DesignAnalysis,
     GenFrame,
@@ -163,6 +163,8 @@ def _collect_unreachable_sources_full_depth(
             args.extend(["-I", inc])
         for name, val in plan.defines:
             args.extend(["-D", name if val is None else f"{name}={val}"])
+        for pname, pval in plan.param_overrides:
+            args.extend(["-G", f"{pname}={pval}"])
         for ld in plan.libdirs:
             args.extend(["-y", ld])
         for lf in plan.libfiles:
@@ -196,6 +198,17 @@ def _collect_unreachable_sources_full_depth(
                         if fn:
                             reachable_files.add(str(Path(fn).resolve()))
                     _walk(member.body)
+                elif kind == pyslang.SymbolKind.InstanceArray:
+                    for elem in getattr(member, "elements", []) or []:
+                        if elem.kind == pyslang.SymbolKind.Instance:
+                            loc = elem.body.location
+                            if loc:
+                                fn = sm.getFileName(loc)
+                                if fn:
+                                    reachable_files.add(str(Path(fn).resolve()))
+                            _walk(elem.body)
+                        else:
+                            _walk(elem)
                 elif kind in (pyslang.SymbolKind.GenerateBlock, pyslang.SymbolKind.GenerateBlockArray):
                     _walk(member)
 
@@ -480,6 +493,13 @@ def transform_design(
                         )
 
                     variants_tuple = tuple(distinct_targets)
+                    for ch, _ in slot_entries:
+                        gnames = [g.genvar_name for g in ch.gen_frames]
+                        if len(set(gnames)) < len(gnames):
+                            raise ValidationError(
+                                f"Shadowed nested genvar name(s) {gnames} on '{ch.path}' cannot be disambiguated "
+                                "in generate dispatch expression."
+                            )
                     wname = _get_or_create_wrapper(orig_child_mod, variants_tuple)
                     variant_idx_map = {m: i for i, m in enumerate(distinct_targets)}
                     iter_entries: List[Tuple[Tuple[Tuple[str, int], ...], int]] = []
@@ -580,6 +600,30 @@ def transform_design(
             else:
                 extra_before_top.append(out_path)
 
+    # R07: preserve original source directories in +incdir+ so relative `include works from rtl_gen/*
+    extra_incdirs: List[str] = []
+    seen_einc: Set[str] = set()
+    for orig_mod_name in list(dummy_specs.values()):
+        md = analysis.module_defs.get(orig_mod_name[0])
+        if md and md.file_path:
+            pdir = str(Path(md.file_path).resolve().parent)
+            if pdir not in seen_einc:
+                seen_einc.add(pdir)
+                extra_incdirs.append(pdir)
+    for orig_mod_name, _ in wrapper_by_name.values():
+        md = analysis.module_defs.get(orig_mod_name)
+        if md and md.file_path:
+            pdir = str(Path(md.file_path).resolve().parent)
+            if pdir not in seen_einc:
+                seen_einc.add(pdir)
+                extra_incdirs.append(pdir)
+    for mdef_m, _, _ in module_rewrite_plans.values():
+        if mdef_m.file_path:
+            pdir = str(Path(mdef_m.file_path).resolve().parent)
+            if pdir not in seen_einc:
+                seen_einc.add(pdir)
+                extra_incdirs.append(pdir)
+
     # 5. Optional dead-source pruning for dummied-out subtrees & write relocated rtl.f
     rtl_f = write_relocated_filelist(
         ws / "rtl.f",
@@ -588,6 +632,7 @@ def transform_design(
         file_replacements=file_replacements,
         top_source_file=top_mdef.file_path,
         insert_extras_after_top=top_mdef.file_has_package,
+        extra_incdirs=extra_incdirs,
     )
 
     pruned_source_files: List[str] = []
@@ -623,6 +668,7 @@ def transform_design(
                 top_source_file=top_mdef.file_path,
                 insert_extras_after_top=top_mdef.file_has_package,
                 drop_sources=pruned_source_files,
+                extra_incdirs=extra_incdirs,
             )
 
     # 6. Optional Top Constraints snapshot (RDC + XDC + constraints.json)
@@ -707,6 +753,7 @@ def transform_design(
         "created_at": datetime.now(TZ_BJ).isoformat(timespec="seconds"),
         "project_root": analysis.filelist.project_root,
         "source_filelist": analysis.filelist.filelist_path,
+        "input_digest": compute_filelist_fingerprint(analysis.filelist),
         "top_module": analysis.top_module,
         "config": config.to_dict(),
         "validation": validation.to_dict(),

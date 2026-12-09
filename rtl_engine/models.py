@@ -47,6 +47,7 @@ class FilelistPlan:
     libext: List[str] = field(default_factory=list)
     source_files: List[str] = field(default_factory=list)
     passthrough_flags: List[str] = field(default_factory=list)
+    param_overrides: List[Tuple[str, str]] = field(default_factory=list)
     missing_files: List[str] = field(default_factory=list)
     excluded_files: List[str] = field(default_factory=list)
     overridden_files: List[Dict[str, str]] = field(default_factory=list)
@@ -62,6 +63,7 @@ class FilelistPlan:
             "libext": list(self.libext),
             "source_files": list(self.source_files),
             "passthrough_flags": list(self.passthrough_flags),
+            "param_overrides": [[k, v] for k, v in self.param_overrides],
             "missing_files": list(self.missing_files),
             "excluded_files": list(self.excluded_files),
             "overridden_files": list(self.overridden_files),
@@ -76,6 +78,8 @@ class PortInfo:
     width_bits: int = 1
     is_interface: bool = False
     is_ref: bool = False
+    range_left: Optional[int] = None
+    range_right: Optional[int] = None
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -86,6 +90,7 @@ class ParamInfo:
     name: str
     value: str
     type_str: str = ""
+    is_type_param: bool = False
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -140,6 +145,8 @@ class InstanceNode:
     unsupported_reasons: List[str] = field(default_factory=list)
     is_blackbox: bool = False
     has_truncated_children: bool = False
+    canonical_id: str = ""
+    is_escaped_name: bool = False
     children: List["InstanceNode"] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
@@ -152,6 +159,8 @@ class InstanceNode:
             "is_leaf": self.is_leaf,
             "is_blackbox": self.is_blackbox,
             "has_truncated_children": self.has_truncated_children,
+            "canonical_id": self.canonical_id or self.path,
+            "is_escaped_name": self.is_escaped_name,
             "def_file": self.def_file,
             "def_line": self.def_line,
             "inst_file": self.inst_file,
@@ -185,6 +194,7 @@ class ModuleDefInfo:
     has_param_port_list: bool = False
     param_insert_offset: Optional[int] = None
     body_param_decls: List[str] = field(default_factory=list)
+    body_port_decls: List[str] = field(default_factory=list)
     file_has_package: bool = False
 
     def to_dict(self) -> Dict[str, Any]:

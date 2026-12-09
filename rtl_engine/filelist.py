@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import fnmatch
+import hashlib
 import os
 import re
 import shlex
@@ -154,6 +155,8 @@ def parse_filelist(
     source_files: List[str] = []
     source_seen: Set[str] = set()
     passthrough: List[str] = []
+    param_overrides: List[Tuple[str, str]] = []
+    param_override_seen: Set[Tuple[str, str]] = set()
     missing_files: List[str] = []
     missing_seen: Set[str] = set()
     excluded_files: List[str] = []
@@ -311,6 +314,39 @@ def parse_filelist(
                 _add_define(tok[2:])
                 continue
 
+            # R06: extract top-level parameter overrides (-Gname=val / -G name=val / -Ptop.name=val)
+            if tok == "-G" and idx < len(tokens) and "=" in tokens[idx]:
+                spec = tokens[idx]
+                idx += 1
+                pname, pval = spec.split("=", 1)
+                pair = (pname.strip(), pval.strip())
+                if pair[0] and pair not in param_override_seen:
+                    param_override_seen.add(pair)
+                    param_overrides.append(pair)
+                passthrough.append(f"-G{spec}")
+                continue
+
+            if tok.startswith("-G") and len(tok) > 2 and "=" in tok[2:]:
+                spec = tok[2:]
+                pname, pval = spec.split("=", 1)
+                pair = (pname.strip(), pval.strip())
+                if pair[0] and pair not in param_override_seen:
+                    param_override_seen.add(pair)
+                    param_overrides.append(pair)
+                passthrough.append(tok)
+                continue
+
+            if tok.startswith("-P") and len(tok) > 2 and "=" in tok[2:]:
+                spec = tok[2:]
+                lhs, pval = spec.split("=", 1)
+                pname = lhs.rsplit(".", 1)[-1].strip()
+                pair = (pname, pval.strip())
+                if pair[0] and pair not in param_override_seen:
+                    param_override_seen.add(pair)
+                    param_overrides.append(pair)
+                passthrough.append(tok)
+                continue
+
             if tok.startswith("+") or tok.startswith("-"):
                 passthrough.append(tok)
                 continue
@@ -367,10 +403,43 @@ def parse_filelist(
         libext=libext,
         source_files=source_files,
         passthrough_flags=passthrough,
+        param_overrides=param_overrides,
         missing_files=missing_files,
         excluded_files=excluded_files,
         overridden_files=overridden_files,
     )
+
+
+def _quote_fl_token(tok: str) -> str:
+    """Quote a filelist path or option token if it contains whitespace or quotes (R08)."""
+    if any(ch in tok for ch in (" ", "\t", '"')):
+        escaped = tok.replace("\\", "\\\\").replace('"', '\\"')
+        return f'"{escaped}"'
+    return tok
+
+
+def compute_filelist_fingerprint(plan: FilelistPlan) -> str:
+    """Compute a fast SHA-256 fingerprint over filelist bytes and source/lib file stats (R10)."""
+    h = hashlib.sha256()
+    fl = Path(plan.filelist_path)
+    h.update(f"fl:{plan.filelist_path}\n".encode("utf-8"))
+    try:
+        h.update(fl.read_bytes())
+    except OSError:
+        h.update(b"<missing-filelist>")
+    for inc in plan.incdirs:
+        h.update(f"I:{inc}\n".encode("utf-8"))
+    for k, v in plan.defines:
+        h.update(f"D:{k}={v}\n".encode("utf-8"))
+    for k, v in plan.param_overrides:
+        h.update(f"G:{k}={v}\n".encode("utf-8"))
+    for src in list(plan.source_files) + list(plan.libfiles):
+        try:
+            st = os.stat(src)
+            h.update(f"F:{src}:{st.st_size}:{st.st_mtime_ns}\n".encode("utf-8"))
+        except OSError:
+            h.update(f"F:{src}:missing\n".encode("utf-8"))
+    return h.hexdigest()
 
 
 def write_relocated_filelist(
@@ -381,6 +450,7 @@ def write_relocated_filelist(
     top_source_file: Optional[str] = None,
     insert_extras_after_top: bool = False,
     drop_sources: Optional[Sequence[Union[Path, str]]] = None,
+    extra_incdirs: Optional[Sequence[Union[Path, str]]] = None,
 ) -> Path:
     """Write a self-contained relocated .f filelist using absolute paths."""
     out = Path(out_path).resolve()
@@ -394,22 +464,36 @@ def write_relocated_filelist(
     top_key = str(Path(top_source_file).resolve()) if top_source_file else None
 
     lines: List[str] = []
-    for inc in plan.incdirs:
-        lines.append(f"+incdir+{inc}")
+    emitted_incdirs: Set[str] = set()
+    for inc in list(plan.incdirs) + [str(Path(d).resolve()) for d in (extra_incdirs or ())]:
+        if inc and inc not in emitted_incdirs:
+            emitted_incdirs.add(inc)
+            lines.append(_quote_fl_token(f"+incdir+{inc}"))
     for name, val in plan.defines:
-        lines.append(f"+define+{name}={val}" if val is not None else f"+define+{name}")
+        def_tok = f"+define+{name}={val}" if val is not None else f"+define+{name}"
+        lines.append(_quote_fl_token(def_tok))
     if plan.libext:
         lines.append("+libext+" + "+".join(plan.libext))
     for ld in plan.libdirs:
-        lines.append(f"-y {ld}")
+        lines.append(f"-y {_quote_fl_token(ld)}")
+
+    used_replacements: Set[str] = set()
     for lf in plan.libfiles:
-        lines.append(f"-v {lf}")
+        canon_lf = str(Path(lf).resolve())
+        if canon_lf in dropped and canon_lf not in replacements:
+            continue
+        if canon_lf in replacements:
+            if top_key and canon_lf == top_key:
+                continue
+            used_replacements.add(canon_lf)
+            lines.append(f"-v {_quote_fl_token(replacements[canon_lf])}")
+            continue
+        lines.append(f"-v {_quote_fl_token(canon_lf)}")
     for flag in plan.passthrough_flags:
-        lines.append(flag)
+        lines.append(_quote_fl_token(flag))
 
     emitted_sources: List[str] = []
     seen: Set[str] = set()
-    used_replacements: Set[str] = set()
     insert_idx: Optional[int] = None
 
     for orig_src in plan.source_files:
@@ -439,6 +523,6 @@ def write_relocated_filelist(
         unique_extras = [e for e in extras if e not in seen]
         emitted_sources[insert_idx:insert_idx] = unique_extras
 
-    lines.extend(emitted_sources)
+    lines.extend(_quote_fl_token(p) for p in emitted_sources)
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return out

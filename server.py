@@ -354,7 +354,11 @@ class FPGAHandler(BaseHTTPRequestHandler):
                     self._send_json(job, status=202)
                     return
                 if action == "push-image":
-                    res = self.server.rtl_manager.package_run_to_image_repo(rid, self.server.manager)
+                    res = self.server.rtl_manager.package_run_to_image_repo(
+                        rid,
+                        self.server.manager,
+                        allow_bringup=bool(body.get("allow_bringup_push", False)),
+                    )
                     self._send_json(res)
                     return
 

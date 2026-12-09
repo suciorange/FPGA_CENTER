@@ -36,7 +36,9 @@ _RST_NAME_RE = re.compile(
     r"(^|_)(rst|reset|rstn|rst_n|resetn|reset_n|por|porn|por_n|trst|trstn|srst)(_|\d|$)",
     re.IGNORECASE,
 )
-_PORT_INDEX_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_$]*)(?:\[(\d+)\])?$")
+_PORT_INDEX_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_$]*)(?:\[(-?\d+)\])?$")
+_PACKED_RANGE_RE = re.compile(r"\[\s*(-?\d+)\s*:\s*(-?\d+)\s*\]")
+_DUMMY_MOD_RE = re.compile(r"__fpga_dummy(?:_[0-9a-fA-F]+)?$")
 _IDENT_RE = re.compile(r"\b[A-Za-z_][A-Za-z0-9_$]*\b")
 
 
@@ -297,7 +299,7 @@ def _trace_run_port_activity(
                     mod_name = str(getattr(child_body.definition, "name", "") or "")
                     inst_name = str(getattr(member, "name", "") or "")
                     child_path = f"{scope_path}.{inst_name}" if inst_name else scope_path
-                    is_dummy = mod_name.endswith("__fpga_dummy")
+                    is_dummy = bool(_DUMMY_MOD_RE.search(mod_name))
 
                     for conn in member.portConnections:
                         p_name = str(getattr(conn.port, "name", "") or "")
@@ -337,6 +339,34 @@ def _trace_run_port_activity(
                         for c in pconns:
                             for ident in _extract_idents(getattr(c, "syntax", None)):
                                 kept_sinks_map.setdefault((sid, ident), set()).add(f"{scope_path}.{dn}")
+                elif kind == pyslang.SymbolKind.InstanceArray:
+                    for elem in getattr(member, "elements", []) or []:
+                        if elem.kind == pyslang.SymbolKind.Instance:
+                            child_body = elem.body
+                            child_sid = id(child_body)
+                            mod_name = str(getattr(child_body.definition, "name", "") or "")
+                            inst_name = str(getattr(elem, "name", "") or "")
+                            child_path = f"{scope_path}.{inst_name}" if inst_name else scope_path
+                            is_dummy = bool(_DUMMY_MOD_RE.search(mod_name))
+                            for conn in elem.portConnections:
+                                p_name = str(getattr(conn.port, "name", "") or "")
+                                expr = getattr(conn, "expression", None)
+                                if expr is None:
+                                    continue
+                                expr_syn = getattr(expr, "syntax", None)
+                                idents = _extract_idents(expr_syn) if expr_syn is not None else _extract_idents(str(expr))
+                                if is_dummy:
+                                    for ident in idents:
+                                        dummy_sinks_map.setdefault((sid, ident), set()).add(child_path)
+                                else:
+                                    for ident in idents:
+                                        _add_edge((sid, ident), (child_sid, p_name))
+                                        _add_edge((child_sid, p_name), (sid, ident))
+                                        kept_sinks_map.setdefault((sid, ident), set()).add(child_path)
+                            if not is_dummy:
+                                _scan_scope(child_body, child_path, depth + 1)
+                        else:
+                            _scan_scope(elem, scope_path, depth)
                 elif kind in (pyslang.SymbolKind.GenerateBlock, pyslang.SymbolKind.GenerateBlockArray):
                     _scan_scope(member, scope_path, depth)
 
@@ -592,14 +622,16 @@ def detect_clocks_and_resets(
                     "port": c["port"],
                     "freq_mhz": c["default_freq_mhz"],
                     "preserve_period": True,
-                    "async_group": f"grp_{c['suggested_name']}",
+                    # Do NOT auto-assign async_group across clocks; CDC waivers must be explicit (R11).
+                    "async_group": "",
                     "is_generated": False,
                     "source_port": "",
                     "divide_by": 1,
                 }
             )
 
-    primary_clk = suggested_clocks[0]["name"] if suggested_clocks else ""
+    # Only bind a reset to a clock automatically when the design has a single unambiguous primary clock (R11).
+    primary_clk = suggested_clocks[0]["name"] if len(suggested_clocks) == 1 else ""
     suggested_resets: List[Dict[str, Any]] = []
     for idx, r in enumerate(x for x in reset_candidates if x["auto_select"]):
         suggested_resets.append(
@@ -629,6 +661,43 @@ def suggest_initial_constraints(top_ports: Sequence[PortInfo]) -> Dict[str, Any]
     return cfg
 
 
+def port_bit_range(pt: Any) -> Tuple[int, int]:
+    """Return (left, right) declared packed range for a PortInfo or port dict."""
+    if isinstance(pt, dict):
+        rl = pt.get("range_left")
+        rr = pt.get("range_right")
+        tstr = str(pt.get("type_str") or "")
+        w = int(pt.get("width_bits") or 1)
+    else:
+        rl = getattr(pt, "range_left", None)
+        rr = getattr(pt, "range_right", None)
+        tstr = str(getattr(pt, "type_str", "") or "")
+        w = int(getattr(pt, "width_bits", 1) or 1)
+    if rl is not None and rr is not None:
+        return int(rl), int(rr)
+    m = _PACKED_RANGE_RE.search(tstr)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    return max(0, w - 1), 0
+
+
+def port_bit_indices(pt: Any) -> List[int]:
+    """Return all declared bit indices of a port in declaration order."""
+    if isinstance(pt, dict):
+        w = int(pt.get("width_bits") or 1)
+        rl = pt.get("range_left")
+        rr = pt.get("range_right")
+    else:
+        w = int(getattr(pt, "width_bits", 1) or 1)
+        rl = getattr(pt, "range_left", None)
+        rr = getattr(pt, "range_right", None)
+    if w <= 1 and rl is None and rr is None:
+        return [0]
+    left, right = port_bit_range(pt)
+    step = -1 if left >= right else 1
+    return list(range(left, right + step, step))
+
+
 def _check_port_ref(port_ref: str, port_map: Dict[str, PortInfo]) -> Tuple[bool, str]:
     m = _PORT_INDEX_RE.match(port_ref.strip())
     if not m:
@@ -639,8 +708,13 @@ def _check_port_ref(port_ref: str, port_map: Dict[str, PortInfo]) -> Tuple[bool,
         return False, f"Port '{base_name}' does not exist on top module."
     if bit_idx_str is not None:
         bit_idx = int(bit_idx_str)
-        if bit_idx < 0 or bit_idx >= max(1, pt.width_bits):
-            return False, f"Bit index {bit_idx} out of range for port '{base_name}' (width {pt.width_bits})."
+        left, right = port_bit_range(pt)
+        lo, hi = min(left, right), max(left, right)
+        if bit_idx < lo or bit_idx > hi:
+            return (
+                False,
+                f"Bit index {bit_idx} out of range for port '{base_name}' (range [{left}:{right}]).",
+            )
     return True, ""
 
 
@@ -673,6 +747,24 @@ def validate_constraints(
                 errors.append({"code": "UNKNOWN_CLOCK_PORT", "message": msg, "port": clk["port"]})
             if clk["freq_mhz"] <= 0:
                 errors.append({"code": "INVALID_CLOCK_FREQ", "message": f"Clock '{cname}' frequency must be > 0 MHz.", "port": clk["port"]})
+        else:
+            if not clk["port"]:
+                errors.append({"code": "INVALID_GENERATED_CLOCK", "message": f"Generated clock '{cname}' must specify a target port/pin.", "port": ""})
+            else:
+                # Target may be a top port or hierarchical pin (contains '/')
+                if "/" not in clk["port"]:
+                    ok, msg = _check_port_ref(clk["port"], port_map)
+                    if not ok:
+                        errors.append({"code": "UNKNOWN_CLOCK_PORT", "message": msg, "port": clk["port"]})
+            src_port = clk.get("source_port") or ""
+            if not src_port:
+                errors.append({"code": "MISSING_GENERATED_CLOCK_SOURCE", "message": f"Generated clock '{cname}' requires source_port.", "port": clk["port"]})
+            elif "/" not in src_port and src_port not in seen_clk_names:
+                ok_s, msg_s = _check_port_ref(src_port, port_map)
+                if not ok_s:
+                    errors.append({"code": "UNKNOWN_GENERATED_CLOCK_SOURCE", "message": f"Generated clock '{cname}' source '{src_port}': {msg_s}", "port": src_port})
+            if int(clk.get("divide_by") or 0) < 1:
+                errors.append({"code": "INVALID_CLOCK_DIVIDE_BY", "message": f"Generated clock '{cname}' divide_by must be >= 1.", "port": clk["port"]})
 
     # 2. Validate resets
     for rst in cfg["resets"]:
@@ -684,6 +776,8 @@ def validate_constraints(
 
     # 3. Validate pin assignments + physical resource conflicts
     used_ports: Set[str] = set()
+    used_whole_bases: Set[str] = set()
+    used_bit_bases: Dict[str, Set[str]] = {}
     used_proto_pins: Dict[str, str] = {}
     used_pkg_pins: Dict[str, str] = {}
     assigned_count = 0
@@ -701,7 +795,19 @@ def validate_constraints(
         if pref in used_ports:
             errors.append({"code": "DUPLICATE_PORT_ASSIGNMENT", "message": f"Port '{pref}' has multiple pin assignments.", "port": pref})
             continue
+        base_name = pref.split("[", 1)[0]
+        is_bit = "[" in pref
+        if is_bit and base_name in used_whole_bases:
+            errors.append({"code": "PORT_BIT_OVERLAP", "message": f"Bit assignment '{pref}' overlaps with whole-bus assignment '{base_name}'.", "port": pref})
+            continue
+        if not is_bit and base_name in used_bit_bases:
+            errors.append({"code": "PORT_BIT_OVERLAP", "message": f"Whole-bus assignment '{pref}' overlaps with bit assignment(s) {sorted(used_bit_bases[base_name])}.", "port": pref})
+            continue
         used_ports.add(pref)
+        if is_bit:
+            used_bit_bases.setdefault(base_name, set()).add(pref)
+        else:
+            used_whole_bases.add(base_name)
 
         if mode == "disconnect":
             disconnected_count += 1
@@ -749,6 +855,18 @@ def validate_constraints(
             else:
                 used_pkg_pins[pkg_pin] = pref
             assigned_count += 1
+
+    # 4. Validate I/O delays (R12)
+    for d in cfg.get("io_delays") or []:
+        dport = d.get("port") or ""
+        dclk = d.get("clock") or ""
+        ok_d, msg_d = _check_port_ref(dport, port_map)
+        if not ok_d:
+            errors.append({"code": "UNKNOWN_IO_DELAY_PORT", "message": msg_d, "port": dport})
+        if dclk not in seen_clk_names:
+            errors.append({"code": "UNKNOWN_IO_DELAY_CLOCK", "message": f"I/O delay on '{dport}' references undeclared clock '{dclk}'.", "port": dport})
+        if float(d.get("min_ns", 0.0)) > float(d.get("max_ns", 0.0)):
+            errors.append({"code": "INVALID_IO_DELAY_RANGE", "message": f"I/O delay on '{dport}' has min_ns ({d['min_ns']}) > max_ns ({d['max_ns']}).", "port": dport})
 
     total_top_ports = len(top_ports)
     total_top_bits = sum(max(1, p.width_bits) for p in top_ports)
@@ -847,7 +965,7 @@ def render_rdc(
     # Port assignments
     active_pins = [p for p in cfg["pin_assignments"] if p["mode"] in ("phd_protocol", "disconnect")]
     already_handled = {p["port"] for p in active_pins}
-    already_handled_bases = {p["port"].split("[")[0] for p in active_pins}
+    already_handled_whole = {p["port"] for p in active_pins if "[" not in p["port"]}
     if active_pins:
         lines.append("##################")
         lines.append("## Port Assignments")
@@ -868,7 +986,7 @@ def render_rdc(
 
     extra_disc = [
         p for p in (disconnect_ports or [])
-        if p and p not in already_handled and p.split("[")[0] not in already_handled_bases
+        if p and p not in already_handled and p.split("[")[0] not in already_handled_whole
     ]
     if extra_disc:
         lines.append("#####################################")

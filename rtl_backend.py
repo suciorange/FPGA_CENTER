@@ -13,6 +13,7 @@ from typing import Any, Callable, Dict, List, Optional
 
 from fpga_backend import BackendError, BadRequestError, ConflictError, NotFoundError
 from rtl_engine.analyzer import analyze_project
+from rtl_engine.filelist import compute_filelist_fingerprint
 from rtl_engine.constraints import (
     detect_clocks_and_resets,
     materialize_constraints,
@@ -241,6 +242,7 @@ class RTLManager:
         self._vps_cmd_runner = vps_cmd_runner
         self._lock = threading.RLock()
         self._analysis_cache: Dict[str, DesignAnalysis] = {}
+        self._analysis_fingerprints: Dict[str, str] = {}
         self._jobs: Dict[str, Dict[str, Any]] = {}
         self._vps_jobs: Dict[str, Dict[str, Any]] = {}
         self._vps_cancel_events: Dict[str, threading.Event] = {}
@@ -275,8 +277,16 @@ class RTLManager:
     def _get_or_analyze(self, proj: Dict[str, Any], force: bool = False) -> DesignAnalysis:
         pid = proj["id"]
         with self._lock:
-            if not force and pid in self._analysis_cache:
-                return self._analysis_cache[pid]
+            cached = self._analysis_cache.get(pid) if not force else None
+            cached_fp = self._analysis_fingerprints.get(pid) if not force else None
+        if cached is not None and cached_fp:
+            # R10: verify cached input fingerprint has not drifted before returning cached analysis
+            try:
+                cur_fp = compute_filelist_fingerprint(cached.filelist)
+                if cur_fp == cached_fp:
+                    return cached
+            except Exception:
+                pass
         opts = _normalize_analysis_options(proj)
         try:
             analysis = analyze_project(
@@ -296,8 +306,10 @@ class RTLManager:
             )
         except RTLEngineError as exc:
             raise BadRequestError(str(exc)) from exc
+        new_fp = compute_filelist_fingerprint(analysis.filelist)
         with self._lock:
             self._analysis_cache[pid] = analysis
+            self._analysis_fingerprints[pid] = new_fp
         return analysis
 
     def register_project(self, payload: Dict[str, Any]) -> Dict[str, Any]:
@@ -617,7 +629,7 @@ class RTLManager:
         eff_dummy = (manifest.get("validation") or {}).get("effective_dummy") or []
         if active_assigned and eff_dummy and run.get("rtl_f"):
             try:
-                proj = self.get_project(run["project_id"])
+                proj = self._get_project_record(run["project_id"])
                 lenient = bool((proj.get("meta") or {}).get("lenient_elab", False))
             except Exception:
                 lenient = False
@@ -653,6 +665,14 @@ class RTLManager:
                         if rf not in pfiles:
                             pfiles.append(rf)
                     r["preview_files"] = pfiles
+                    # R13: invalidate stale pdi_ready status whenever run constraints are modified
+                    ba_cur = dict(r.get("build_artifacts") or {})
+                    if ba_cur.get("status") == "pdi_ready":
+                        if ba_cur.get("pdi"):
+                            ba_cur["previous_pdi"] = ba_cur["pdi"]
+                        ba_cur["status"] = "stale_constraints_changed"
+                        ba_cur["updated_at"] = _now_bj_iso()
+                        r["build_artifacts"] = ba_cur
                     break
             if save_as_default:
                 for p in st["projects"]:
@@ -1143,6 +1163,8 @@ class RTLManager:
     ) -> None:
         try:
             self._update_job(job_id, progress=45, stage=f"Running {simulator} {mode}...")
+            verify_work_dir = Path(run["workspace_dir"]) / "verify_jobs" / job_id
+            verify_work_dir.mkdir(parents=True, exist_ok=True)
             vr = self._verifier_fn(
                 rtl_f=run["rtl_f"],
                 top_module=run["top_module"],
@@ -1151,7 +1173,7 @@ class RTLManager:
                 sim_tb_files=sim_tb_files,
                 sim_top=sim_top,
                 plusargs=plusargs,
-                work_dir=Path(run["workspace_dir"]),
+                work_dir=verify_work_dir,
             )
             vr_dict = vr.to_dict()
             vr_dict["finished_at"] = _now_bj_iso()
@@ -1207,45 +1229,16 @@ class RTLManager:
     def start_vps_build(self, run_id: str, payload: Dict[str, Any]) -> Dict[str, Any]:
         """Launch an asynchronous VPS-2026.2 + Vivado SPnR PDI build for a generated run."""
         run = self.get_run(run_id)
+        # R04: reject runs whose structural post-check failed
+        post_check = run.get("post_check") or {}
+        if post_check and not post_check.get("passed", True):
+            errs = "; ".join(post_check.get("errors") or []) or "structural post-check failed"
+            raise BadRequestError(f"Cannot start VPS build for failed Run '{run['run_id']}': {errs}")
+
         try:
             opts = normalize_vps_options(payload)
         except RTLEngineError as exc:
             raise BadRequestError(str(exc)) from exc
-
-        with self._lock:
-            for existing in self._vps_jobs.values():
-                if existing.get("run_id") == run["run_id"] and existing.get("status") in (
-                    "running",
-                    "cancelling",
-                ):
-                    raise ConflictError(
-                        f"A VPS Flow build ({existing['job_id']}) is already running for {run['run_id']}."
-                    )
-
-        # Resolve constraints snapshot & top ports for this run
-        dossier = self.get_run_dossier(run["run_id"])
-        top_ports = (dossier.get("modules") or {}).get("top_ports") or []
-        if not top_ports:
-            try:
-                proj = self._get_project_record(run["project_id"])
-                analysis = self._get_or_analyze(proj)
-                top_ports = [p.to_dict() for p in analysis.root.ports]
-            except Exception:
-                top_ports = []
-
-        cons_cfg = ((dossier.get("constraints") or {}).get("config")) or {}
-        if not cons_cfg:
-            try:
-                cons_cfg = self.get_project_constraints(run["project_id"])["constraints"]
-            except Exception:
-                cons_cfg = {}
-
-        # Default hardware.phd fallback if none configured yet
-        phd_fallback = ""
-        if not (cons_cfg.get("hardware_profile") or {}).get("phd_path") and not opts.get("phd_path"):
-            profiles = self.list_hardware_profiles()
-            if profiles:
-                phd_fallback = profiles[0].get("phd_path", "")
 
         job_id = f"vps_{uuid.uuid4().hex[:10]}"
         cancel_event = threading.Event()
@@ -1265,6 +1258,7 @@ class RTLManager:
         ]
         job: Dict[str, Any] = {
             "job_id": job_id,
+            "attempt_id": "",
             "run_id": run["run_id"],
             "project_id": run["project_id"],
             "project_name": run["project_name"],
@@ -1275,6 +1269,9 @@ class RTLManager:
             "current_stage": "prepare",
             "failed_stage": None,
             "error": None,
+            "bringup_only": False,
+            "shimmed_blackboxes": [],
+            "constraints_digest": "",
             "diagnostic_hints": [],
             "started_at": _now_bj_iso(),
             "finished_at": None,
@@ -1284,9 +1281,77 @@ class RTLManager:
             "vps_dir": str(Path(run["workspace_dir"]) / "vps_build"),
         }
 
+        # R16: atomically check active build AND reserve this job slot in one lock acquisition
         with self._lock:
+            for existing in self._vps_jobs.values():
+                if existing.get("run_id") == run["run_id"] and existing.get("status") in (
+                    "running",
+                    "cancelling",
+                ):
+                    raise ConflictError(
+                        f"A VPS Flow build ({existing['job_id']}) is already running for {run['run_id']}."
+                    )
             self._vps_jobs[job_id] = job
             self._vps_cancel_events[job_id] = cancel_event
+
+        try:
+            # Resolve constraints snapshot & top ports for this run
+            dossier = self.get_run_dossier(run["run_id"])
+            top_ports = (dossier.get("modules") or {}).get("top_ports") or []
+            if not top_ports:
+                try:
+                    proj = self._get_project_record(run["project_id"])
+                    analysis = self._get_or_analyze(proj)
+                    top_ports = [p.to_dict() for p in analysis.root.ports]
+                except Exception:
+                    top_ports = []
+
+            cons_cfg = ((dossier.get("constraints") or {}).get("config")) or {}
+            if not cons_cfg:
+                try:
+                    cons_cfg = self.get_project_constraints(run["project_id"])["constraints"]
+                except Exception:
+                    cons_cfg = {}
+
+            # R04: validate constraints before launching any VPS stage
+            if cons_cfg and top_ports:
+                port_objs = [
+                    p
+                    if isinstance(p, PortInfo)
+                    else PortInfo(
+                        name=str(p.get("name", "")),
+                        direction=str(p.get("direction", "In")),
+                        type_str=str(p.get("type_str", "logic")),
+                        width_bits=int(p.get("width_bits", 1) or 1),
+                        is_interface=bool(p.get("is_interface", False)),
+                        is_ref=bool(p.get("is_ref", False)),
+                        range_left=p.get("range_left"),
+                        range_right=p.get("range_right"),
+                    )
+                    for p in top_ports
+                ]
+                phd_data = self._load_phd_if_set(cons_cfg)
+                cval = validate_constraints(port_objs, cons_cfg, phd_data=phd_data)
+                if not cval.get("valid", True):
+                    err_msgs = "; ".join(
+                        f"[{e.get('code', 'ERR')}] {e.get('message', '')}"
+                        for e in (cval.get("errors") or [])[:5]
+                    )
+                    raise BadRequestError(
+                        f"Cannot start VPS build: invalid constraints on Run '{run['run_id']}': {err_msgs}"
+                    )
+
+            # Default hardware.phd fallback if none configured yet
+            phd_fallback = ""
+            if not (cons_cfg.get("hardware_profile") or {}).get("phd_path") and not opts.get("phd_path"):
+                profiles = self.list_hardware_profiles()
+                if profiles:
+                    phd_fallback = profiles[0].get("phd_path", "")
+        except Exception:
+            with self._lock:
+                self._vps_jobs.pop(job_id, None)
+                self._vps_cancel_events.pop(job_id, None)
+            raise
 
         self._persist_run_vps_summary(run["run_id"], job)
         self._log(
@@ -1311,11 +1376,15 @@ class RTLManager:
     ) -> None:
         summary = {
             "job_id": job["job_id"],
+            "attempt_id": job.get("attempt_id") or "",
             "status": job["status"],
             "progress": job["progress"],
             "current_stage": job["current_stage"],
             "failed_stage": job["failed_stage"],
             "error": job["error"],
+            "bringup_only": bool(job.get("bringup_only", False)),
+            "shimmed_blackboxes": list(job.get("shimmed_blackboxes") or []),
+            "constraints_digest": job.get("constraints_digest") or "",
             "diagnostic_hints": job.get("diagnostic_hints") or [],
             "options": job["options"],
             "started_at": job["started_at"],
@@ -1330,7 +1399,13 @@ class RTLManager:
                     r["vps_build"] = summary
                     if artifacts_update is not None:
                         cur = dict(r.get("build_artifacts") or {})
-                        for k in ("pdi", "timing", "utilization", "io", "cfg_path", "cfg_files", "drc_path", "source_reports"):
+                        cur["attempt_id"] = job.get("attempt_id") or ""
+                        cur["bringup_only"] = bool(job.get("bringup_only", False))
+                        cur["shimmed_blackboxes"] = list(job.get("shimmed_blackboxes") or [])
+                        cur["constraints_digest"] = job.get("constraints_digest") or ""
+                        if artifacts_update.get("fpga_slot"):
+                            cur["fpga_slot"] = artifacts_update["fpga_slot"]
+                        for k in ("timing", "utilization", "io", "cfg_path", "cfg_files", "drc_path", "source_reports"):
                             if artifacts_update.get(k):
                                 cur[k] = artifacts_update[k]
                         rep_files = list(cur.get("report_files") or [])
@@ -1339,12 +1414,20 @@ class RTLManager:
                                 rep_files.append(rf)
                         cur["report_files"] = rep_files
                         cur["updated_at"] = _now_bj_iso()
-                        if cur.get("pdi") and cur["pdi"].get("exists"):
-                            cur["status"] = "pdi_ready"
-                        elif job["status"] == "failed":
+                        # R13: failed/cancelled builds MUST invalidate active pdi_ready rather than reusing stale PDI
+                        if job["status"] == "failed":
+                            if cur.get("pdi"):
+                                cur["previous_pdi"] = cur["pdi"]
+                            cur["pdi"] = None
                             cur["status"] = "build_failed"
                         elif job["status"] == "cancelled":
+                            if cur.get("pdi"):
+                                cur["previous_pdi"] = cur["pdi"]
+                            cur["pdi"] = None
                             cur["status"] = "cancelled"
+                        elif artifacts_update.get("pdi") and artifacts_update["pdi"].get("exists"):
+                            cur["pdi"] = artifacts_update["pdi"]
+                            cur["status"] = "pdi_ready"
                         elif cur.get("timing") or cur.get("utilization") or cur.get("io"):
                             cur["status"] = "reports_attached"
                         elif job["status"] == "completed":
@@ -1386,6 +1469,10 @@ class RTLManager:
                 if j is None:
                     return
                 j["stages"] = state["stages"]
+                j["attempt_id"] = state.get("attempt_id") or j.get("attempt_id") or ""
+                j["bringup_only"] = bool(state.get("bringup_only", j.get("bringup_only", False)))
+                j["shimmed_blackboxes"] = list(state.get("shimmed_blackboxes") or j.get("shimmed_blackboxes") or [])
+                j["constraints_digest"] = state.get("constraints_digest") or j.get("constraints_digest") or ""
                 j["current_stage"] = state.get("current_stage")
                 j["failed_stage"] = state.get("failed_stage")
                 j["error"] = state.get("error")
@@ -1422,6 +1509,10 @@ class RTLManager:
             with self._lock:
                 j = self._vps_jobs[job_id]
                 j["status"] = final_state["status"]
+                j["attempt_id"] = final_state.get("attempt_id") or j.get("attempt_id") or ""
+                j["bringup_only"] = bool(final_state.get("bringup_only", False))
+                j["shimmed_blackboxes"] = list(final_state.get("shimmed_blackboxes") or [])
+                j["constraints_digest"] = final_state.get("constraints_digest") or ""
                 j["progress"] = 100
                 j["current_stage"] = final_state.get("current_stage")
                 j["failed_stage"] = final_state.get("failed_stage")
@@ -1511,9 +1602,35 @@ class RTLManager:
         self._log("WARN", f"Cancel requested for VPS build job {job_id}.")
         return self._snapshot_vps_job(job_id)
 
-    def package_run_to_image_repo(self, run_id: str, fpga_manager: Any) -> Dict[str, Any]:
+    def package_run_to_image_repo(
+        self,
+        run_id: str,
+        fpga_manager: Any,
+        allow_bringup: bool = False,
+    ) -> Dict[str, Any]:
         """Pack redcomp.out/outputs into a .tar.gz and push to Image Repository (Sheet 05)."""
         run = self.get_run(run_id)
+        vb = run.get("vps_build") or {}
+        ba = run.get("build_artifacts") or {}
+        # R13: block publishing failed/cancelled/stale/missing-PDI builds
+        if vb and vb.get("status") not in ("completed",):
+            raise BadRequestError(
+                f"Cannot push Run '{run['run_id']}' to Image Repository: latest VPS build status is '{vb.get('status')}'."
+            )
+        if ba.get("status") in ("build_failed", "cancelled", "stale_constraints_changed"):
+            raise BadRequestError(
+                f"Cannot push Run '{run['run_id']}' to Image Repository: build artifacts status is '{ba.get('status')}'. Rebuild first."
+            )
+        if not (ba.get("pdi") and ba["pdi"].get("exists")):
+            raise BadRequestError(
+                f"Cannot push Run '{run['run_id']}' to Image Repository: no verified PDI artifact is present."
+            )
+        # R05: block publishing bring-up blackbox-shimmed builds unless explicitly overridden
+        if (ba.get("bringup_only") or vb.get("bringup_only")) and not allow_bringup:
+            raise BadRequestError(
+                f"Cannot push Run '{run['run_id']}' to Image Repository: build used auto-shimmed blackboxes (bring-up only). "
+                "Resolve blackbox RTL or pass allow_bringup_push=true to override."
+            )
         vps_dir = Path(run["workspace_dir"]) / "vps_build"
         archive_name = f"{run['project_name']}_{run['run_id']}_redcomp.out.tar.gz"
         try:

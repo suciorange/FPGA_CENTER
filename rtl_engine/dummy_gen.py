@@ -81,6 +81,9 @@ def _format_sv_port_decl(pt: PortInfo) -> str:
 
 
 def _format_sv_param_decl(param: ParamInfo) -> str:
+    if param.is_type_param:
+        val = (param.value or "logic").strip()
+        return f"parameter type {param.name} = {val}"
     tstr = (param.type_str or "").strip()
     val = (param.value or "0").strip()
     if tstr and not tstr.startswith("bit signed[31:0]"):
@@ -88,13 +91,26 @@ def _format_sv_param_decl(param: ParamInfo) -> str:
     return f"parameter {param.name} = {val}"
 
 
+def _sanitize_non_ansi_port_decl(decl: str) -> str:
+    """Strip 'reg' storage qualifier from non-ANSI output port decls so continuous assign / sub-instance binds work."""
+    return re.sub(r"\b(output\s+)reg\b", r"\1", decl)
+
+
+def _needs_body_fpga_sel(mod_def: ModuleDefInfo, inject_fpga_sel: bool) -> bool:
+    if not inject_fpga_sel or mod_def.has_param_port_list:
+        return False
+    has_body_param = any(d.lstrip().startswith("parameter") for d in mod_def.body_param_decls)
+    return (not mod_def.is_ansi and bool(mod_def.body_port_decls)) or has_body_param
+
+
 def _build_renamed_header(
     mod_def: ModuleDefInfo,
     new_module_name: str,
     inject_fpga_sel: bool = False,
 ) -> str:
-    """Build module header preserving ANSI parameters/ports or synthesizing ANSI from non-ANSI."""
-    if mod_def.is_ansi and mod_def.file_path:
+    """Build module header preserving ANSI or symbolic non-ANSI parameters/ports."""
+    preserve_orig_header = (mod_def.is_ansi or bool(mod_def.body_port_decls)) and bool(mod_def.file_path)
+    if preserve_orig_header:
         raw = Path(mod_def.file_path).read_text(encoding="utf-8", errors="replace")
         hdr = raw[mod_def.header_start : mod_def.header_end]
         rel_ns = mod_def.name_start - mod_def.header_start
@@ -102,7 +118,7 @@ def _build_renamed_header(
         delta = len(new_module_name) - (rel_ne - rel_ns)
         hdr = hdr[:rel_ns] + new_module_name + hdr[rel_ne:]
 
-        if inject_fpga_sel:
+        if inject_fpga_sel and not _needs_body_fpga_sel(mod_def, inject_fpga_sel):
             if mod_def.has_param_port_list:
                 after_name = rel_ns + len(new_module_name)
                 m_hash = re.search(r"#\s*\(", hdr[after_name:])
@@ -159,6 +175,9 @@ def generate_dummy_module(
     if mod_def.body_param_decls:
         for decl in mod_def.body_param_decls:
             lines.append(f"    {decl}")
+    if not mod_def.is_ansi and mod_def.body_port_decls:
+        for decl in mod_def.body_port_decls:
+            lines.append(f"    {_sanitize_non_ansi_port_decl(decl)}")
 
     if tie_offs:
         lines.append("`ifndef FPGA_CENTER_NO_DUMMY_TIE")
@@ -188,9 +207,14 @@ def generate_dispatch_wrapper(
         lines.append(d)
     lines.append(_build_renamed_header(mod_def, wrapper_name, inject_fpga_sel=True))
 
+    if _needs_body_fpga_sel(mod_def, inject_fpga_sel=True):
+        lines.append("    parameter int FPGA_SEL = 0;")
     if mod_def.body_param_decls:
         for decl in mod_def.body_param_decls:
             lines.append(f"    {decl}")
+    if not mod_def.is_ansi and mod_def.body_port_decls:
+        for decl in mod_def.body_port_decls:
+            lines.append(f"    {_sanitize_non_ansi_port_decl(decl)}")
 
     param_conns = ", ".join(f".{p.name}({p.name})" for p in mod_def.parameters)
     param_part = f" #({param_conns})" if param_conns else ""

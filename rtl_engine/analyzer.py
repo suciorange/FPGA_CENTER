@@ -21,7 +21,9 @@ from .models import (
     PortInfo,
 )
 
-_LEADING_DIRECTIVE_RE = re.compile(r"^\s*(`include\b|`timescale\b|import\b)")
+_LEADING_DIRECTIVE_RE = re.compile(
+    r"^\s*(`include\b|`timescale\b|`define\b|`undef\b|`default_nettype\b|import\b)"
+)
 
 
 class _OffsetMapper:
@@ -148,6 +150,17 @@ def _extract_ports(body: Any) -> Tuple[List[PortInfo], List[str]]:
             t = getattr(pt, "type", None)
             tstr = str(t) if t is not None else "logic"
             w = int(getattr(t, "bitWidth", 1) or 1)
+            r_left: Optional[int] = None
+            r_right: Optional[int] = None
+            if t is not None and (getattr(t, "isPackedArray", False) or w > 1):
+                fr = getattr(t, "fixedRange", None)
+                if fr is not None:
+                    try:
+                        r_left = int(fr.left)
+                        r_right = int(fr.right)
+                    except Exception:
+                        r_left = None
+                        r_right = None
             ports.append(
                 PortInfo(
                     name=pt.name,
@@ -156,6 +169,8 @@ def _extract_ports(body: Any) -> Tuple[List[PortInfo], List[str]]:
                     width_bits=w,
                     is_interface=False,
                     is_ref=is_ref,
+                    range_left=r_left,
+                    range_right=r_right,
                 )
             )
     return ports, reasons
@@ -164,13 +179,34 @@ def _extract_ports(body: Any) -> Tuple[List[PortInfo], List[str]]:
 def _extract_parameters(body: Any) -> List[ParamInfo]:
     params: List[ParamInfo] = []
     for member in body:
-        if str(member.kind) == "SymbolKind.Parameter":
+        mk = str(member.kind)
+        if mk == "SymbolKind.Parameter":
             if getattr(member, "isLocalParam", False):
                 continue
             val = str(getattr(member, "value", ""))
             t = getattr(member, "type", None)
             tstr = str(t) if t is not None else ""
-            params.append(ParamInfo(name=member.name, value=val, type_str=tstr))
+            params.append(ParamInfo(name=member.name, value=val, type_str=tstr, is_type_param=False))
+        elif mk == "SymbolKind.TypeParameter":
+            if getattr(member, "isLocalParam", False):
+                continue
+            tt = getattr(member, "targetType", None)
+            resolved = ""
+            if tt is not None:
+                try:
+                    tp = getattr(tt, "type", None)
+                    ct = getattr(tp, "canonicalType", None) if tp is not None else None
+                    resolved = str(ct or tp or "")
+                except Exception:
+                    resolved = ""
+            params.append(
+                ParamInfo(
+                    name=member.name,
+                    value=resolved,
+                    type_str="type",
+                    is_type_param=True,
+                )
+            )
     return params
 
 
@@ -297,15 +333,24 @@ def _extract_module_def(body: Any, sm: Any, base_dir: Path, mapper: _OffsetMappe
         param_insert_offset = mapper.to_char(fpath, int(hdr.name.range.end.offset))
 
     body_param_decls: List[str] = []
-    if is_ansi and not has_param_port_list and fpath:
+    body_port_decls: List[str] = []
+    if fpath:
         src_text = mapper.text(fpath)
+        collect_body_params = (not has_param_port_list) or (not is_ansi)
         for mem in getattr(mod_syn, "members", []):
-            if type(mem).__name__ == "ParameterDeclarationStatementSyntax":
+            mtype = type(mem).__name__
+            if collect_body_params and mtype == "ParameterDeclarationStatementSyntax":
                 ms = mapper.to_char(fpath, int(mem.sourceRange.start.offset))
                 me = mapper.to_char(fpath, int(mem.sourceRange.end.offset))
                 stmt = src_text[ms:me].strip()
-                if stmt.startswith("parameter"):
+                if stmt.startswith(("parameter", "localparam")):
                     body_param_decls.append(stmt)
+            elif not is_ansi and mtype == "PortDeclarationSyntax":
+                ms = mapper.to_char(fpath, int(mem.sourceRange.start.offset))
+                me = mapper.to_char(fpath, int(mem.sourceRange.end.offset))
+                stmt = src_text[ms:me].strip()
+                if stmt:
+                    body_port_decls.append(stmt)
 
     return ModuleDefInfo(
         name=body.name,
@@ -327,6 +372,7 @@ def _extract_module_def(body: Any, sm: Any, base_dir: Path, mapper: _OffsetMappe
         has_param_port_list=has_param_port_list,
         param_insert_offset=param_insert_offset,
         body_param_decls=body_param_decls,
+        body_port_decls=body_port_decls,
         file_has_package=False,
     )
 
@@ -382,6 +428,8 @@ def analyze_plan(
         args.extend(["-I", inc])
     for name, val in plan.defines:
         args.extend(["-D", f"{name}={val}" if val is not None else name])
+    for pname, pval in plan.param_overrides:
+        args.extend(["-G", f"{pname}={pval}"])
     for ld in plan.libdirs:
         args.extend(["-y", ld])
     for lf in plan.libfiles:
@@ -604,7 +652,20 @@ def analyze_plan(
         in_inst_array: bool,
         override_name: Optional[str] = None,
     ) -> InstanceNode:
-        inst_name = override_name or sym.name
+        is_escaped = False
+        if override_name is not None:
+            inst_name = override_name
+        else:
+            raw_tok = getattr(getattr(getattr(sym, "syntax", None), "decl", None), "name", None)
+            raw_txt = str(getattr(raw_tok, "rawText", "") or "").strip()
+            if raw_txt.startswith("\\"):
+                is_escaped = True
+                inst_name = raw_txt
+            elif any(ch in sym.name for ch in (".", " ", "\t")):
+                is_escaped = True
+                inst_name = f"\\{sym.name}"
+            else:
+                inst_name = sym.name
         path = f"{prefix}.{inst_name}" if prefix else inst_name
         body = sym.body
         mod_name = body.name
@@ -670,6 +731,8 @@ def analyze_plan(
             is_leaf=(len(children) == 0 and not truncated),
             is_blackbox=False,
             has_truncated_children=truncated,
+            canonical_id=path,
+            is_escaped_name=is_escaped,
             def_file=def_file,
             def_line=def_line,
             inst_file=inst_file,
@@ -681,6 +744,11 @@ def analyze_plan(
             unsupported_reasons=unsupported,
             children=children,
         )
+        if path in instances_by_path:
+            if "AMBIGUOUS_PATH_COLLISION" not in node.unsupported_reasons:
+                node.unsupported_reasons.append("AMBIGUOUS_PATH_COLLISION")
+            if "AMBIGUOUS_PATH_COLLISION" not in instances_by_path[path].unsupported_reasons:
+                instances_by_path[path].unsupported_reasons.append("AMBIGUOUS_PATH_COLLISION")
         instances_by_path[path] = node
         return node
 

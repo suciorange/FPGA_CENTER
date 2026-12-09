@@ -60,8 +60,16 @@ class TestConstraintsEngine(unittest.TestCase):
 
         cfg = suggest_initial_constraints(ports)
         self.assertEqual([c["port"] for c in cfg["clocks"]], ["clk_a", "clk_b"])
+        # R11: multi-clock auto-detect should NOT invent async clock groups or blindly bind reset to clk_a
+        self.assertTrue(all(c["async_group"] == "" for c in cfg["clocks"]))
         self.assertEqual([r["port"] for r in cfg["resets"]], ["rst_n"])
         self.assertEqual(cfg["resets"][0]["active"], "low")
+        self.assertEqual(cfg["resets"][0]["clock"], "")
+
+        # Explicitly configure async clock groups and reset clock domain to verify RDC rendering
+        cfg["clocks"][0]["async_group"] = "grp_clk_a"
+        cfg["clocks"][1]["async_group"] = "grp_clk_b"
+        cfg["resets"][0]["clock"] = "clk_a"
 
         # Assign pins: one PHD protocol pin, one direct XDC pin, one bit-indexed pin, one disconnect
         cfg["pin_assignments"] = [

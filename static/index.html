@@ -2874,6 +2874,7 @@ async function launchVpsBuild(ev){
     disable_spnr_version_check:$('vpsDisableVerCheck').checked,
     suppress_uninit_ram_opt:$('vpsSuppressUninitRam')?$('vpsSuppressUninitRam').checked:true,
     suppress_gating_clock_roots:$('vpsSuppressGatingClk')?$('vpsSuppressGatingClk').checked:false,
+    allow_blackbox_shim:$('vpsAllowBlackboxShim')?$('vpsAllowBlackboxShim').checked:false,
     dry_run:$('vpsDryRun').checked
   };
   try{
@@ -3342,6 +3343,9 @@ function renderDossier(){
               <input type="checkbox" id="vpsSuppressGatingClk" ${prevOpts.suppress_gating_clock_roots?'checked':''}> Tolerate Clock-Cone Control Roots (qualify-31112)
             </label>
             <label class="mono" style="font-size:11px;display:inline-flex;align-items:center;gap:6px">
+              <input type="checkbox" id="vpsAllowBlackboxShim" ${prevOpts.allow_blackbox_shim?'checked':''}> Allow Auto-Shimmed Blackboxes (Bring-up Mode)
+            </label>
+            <label class="mono" style="font-size:11px;display:inline-flex;align-items:center;gap:6px">
               <input type="checkbox" id="vpsDryRun" ${prevOpts.dry_run?'checked':''}> Prepare vps_build/ scripts only (Dry-Run)
             </label>
           </div>
@@ -3376,10 +3380,16 @@ function renderDossier(){
     }
 
     const cfgList=ba.cfg_files||[];
+    const bringupNotice=ba.bringup_only
+      ? `<div class="notice-box" style="margin-bottom:10px;border-color:var(--warn)"><strong>BRING-UP ONLY · AUTO-SHIMMED BLACKBOXES (${(ba.shimmed_blackboxes||[]).length})</strong>This build auto-shimmed unresolved modules (${esc((ba.shimmed_blackboxes||[]).slice(0,8).join(', '))}${(ba.shimmed_blackboxes||[]).length>8?'…':''}). Not eligible for release push without real RTL/IP models.</div>`
+      : '';
+    const staleNotice=ba.status==='stale_constraints_changed'
+      ? `<div class="notice-box" style="margin-bottom:10px;border-color:var(--warn)"><strong>CONSTRAINTS CHANGED — REBUILD REQUIRED</strong>Constraints were updated after the previous PDI build. Re-run VPS Flow before pushing or programming.</div>`
+      : '';
     const pdiCard=pdi&&pdi.exists
-      ? `<div class="kpigrid"><div class="kpi"><span>PDI Image</span><strong style="font-size:14px">${esc(pdi.name||pdi.path)}</strong></div><div class="kpi"><span>Size</span><strong style="font-size:15px">${formatBytes(pdi.size_bytes)}</strong></div><div class="kpi"><span>SHA256</span><strong style="font-size:11px" title="${esc(pdi.sha256||'')}">${esc((pdi.sha256||'').slice(0,16))}…</strong></div><div class="kpi"><span>CFGs</span><strong>${cfgList.length||(ba.cfg_path?1:0)}</strong></div></div>
+      ? `${bringupNotice}${staleNotice}<div class="kpigrid"><div class="kpi"><span>PDI Image</span><strong style="font-size:14px">${esc(pdi.name||pdi.path)}</strong></div><div class="kpi"><span>Size</span><strong style="font-size:15px">${formatBytes(pdi.size_bytes)}</strong></div><div class="kpi"><span>SHA256</span><strong style="font-size:11px" title="${esc(pdi.sha256||'')}">${esc((pdi.sha256||'').slice(0,16))}…</strong></div><div class="kpi"><span>CFGs</span><strong>${cfgList.length||(ba.cfg_path?1:0)}</strong></div></div>
          <p class="mono muted" style="font-size:11px;margin:-4px 0 12px;word-break:break-all">PDI: ${esc(pdi.path)}${ba.cfg_path?` · CFG: ${esc(ba.cfg_path)}`:''}${ba.pushed_image?` · Image Repo ID: ${esc(ba.pushed_image.id)}`:''}</p>`
-      : `<div class="notice-box" style="margin-bottom:14px"><strong>NO PDI GENERATED YET (${esc((ba.status||'not_built').toUpperCase())})</strong>Launch VPS Flow above (target: Full Flow → PDI) to run RedComp + Vivado SPnR and auto-populate Timing, Utilization, IO, CFG &amp; PDI here, or attach external reports below.</div>`;
+      : `${bringupNotice}${staleNotice}<div class="notice-box" style="margin-bottom:14px"><strong>NO PDI GENERATED YET (${esc((ba.status||'not_built').toUpperCase())})</strong>Launch VPS Flow above (target: Full Flow → PDI) to run RedComp + Vivado SPnR and auto-populate Timing, Utilization, IO, CFG &amp; PDI here, or attach external reports below.</div>`;
 
     const timingHtml=t
       ? `<strong class="mono" style="font-size:11px">TIMING SUMMARY</strong>

@@ -212,7 +212,7 @@ def validate_config(analysis: DesignAnalysis, config: TransformConfig) -> Valida
                         )
                     )
                 for reason in anc_node.unsupported_reasons:
-                    if reason in ("INSTANCE_ARRAY", "MACRO_INSTANTIATION", "INCLUDED_INSTANTIATION"):
+                    if reason in ("INSTANCE_ARRAY", "MACRO_INSTANTIATION", "INCLUDED_INSTANTIATION", "AMBIGUOUS_PATH_COLLISION"):
                         errors.append(
                             ValidationIssue(
                                 code="UNSUPPORTED_CONSTRUCT",
@@ -225,6 +225,53 @@ def validate_config(analysis: DesignAnalysis, config: TransformConfig) -> Valida
                             )
                         )
             cur = by_path[cur].parent_path
+
+    # 7. R14: Detect shadowed nested genvar names when partial generate dispatch is needed
+    eff_dummy_set = set(effective_dummy)
+    changed_nodes: Set[str] = set(eff_dummy_set)
+    for p in effective_dummy:
+        cur = by_path[p].parent_path
+        while cur is not None and cur != top_path:
+            changed_nodes.add(cur)
+            cur = by_path[cur].parent_path
+
+    gen_slot_groups: Dict[Tuple[Optional[str], str, int, int, int], List[str]] = {}
+    for path, node in by_path.items():
+        if not node.gen_frames or node.inst_ref is None:
+            continue
+        key = (
+            node.parent_path,
+            node.inst_ref.file_path,
+            node.inst_ref.stmt_start,
+            node.inst_ref.stmt_end,
+            node.inst_ref.hier_index,
+        )
+        gen_slot_groups.setdefault(key, []).append(path)
+
+    for grp_paths in gen_slot_groups.values():
+        if not any(p in changed_nodes for p in grp_paths):
+            continue
+        states = {
+            ("dummy" if p in eff_dummy_set else ("mod" if p in changed_nodes else "keep"))
+            for p in grp_paths
+        }
+        if len(states) <= 1 and "mod" not in states:
+            continue
+        for p in grp_paths:
+            gnames = [g.genvar_name for g in by_path[p].gen_frames]
+            if len(set(gnames)) < len(gnames):
+                errors.append(
+                    ValidationIssue(
+                        code="SHADOWED_GENVAR_UNSUPPORTED",
+                        message=(
+                            f"Nested generate loops shadow the same genvar name ({gnames}) on '{p}'. "
+                            "Rename the inner genvar or apply a uniform action to all iterations."
+                        ),
+                        paths=[p],
+                        severity="error",
+                    )
+                )
+                break
 
     return ValidationResult(
         valid=(len(errors) == 0),

@@ -182,10 +182,11 @@ def verify_structural(original: DesignAnalysis, result: TransformResult) -> Dict
     if not top_ports_match:
         errors.append(f"Top port mismatch: original={orig_ports} vs generated={gen_ports}")
 
-    # 2. Check all effective dummy targets
+    # 2. Check all effective dummy targets (module binding, empty body, & port width/direction contract - R03/R04)
     verified_dummies = 0
     for dpath in result.validation.effective_dummy:
         expected_mod = result.instance_mapping.get(dpath, {}).get("effective_module")
+        orig_dnode = original.instances_by_path.get(dpath)
         actual = _lookup_gen_node(gen, dpath)
         if actual is None:
             errors.append(f"Dummied instance path missing in generated hierarchy: {dpath}")
@@ -198,9 +199,17 @@ def verify_structural(original: DesignAnalysis, result: TransformResult) -> Dict
         if actual.children:
             errors.append(f"Dummied instance {dpath} unexpectedly has child instances")
             continue
+        if orig_dnode is not None:
+            orig_dports = [(p.name, p.direction, p.width_bits) for p in orig_dnode.ports]
+            gen_dports = [(p.name, p.direction, p.width_bits) for p in actual.ports]
+            if orig_dports != gen_dports:
+                errors.append(
+                    f"Dummied instance {dpath} port contract changed: expected {orig_dports}, got {gen_dports}"
+                )
+                continue
         verified_dummies += 1
 
-    # 3. Check all kept leaf instances retain original module & resolved parameter values
+    # 3. Check all kept leaf instances retain original module, resolved parameters, & port widths (R02/R04)
     verified_kept_leaves = 0
     for path, orig_node in original.instances_by_path.items():
         if not orig_node.is_leaf:
@@ -224,7 +233,35 @@ def verify_structural(original: DesignAnalysis, result: TransformResult) -> Dict
                 f"Kept leaf {path} parameters changed: expected {orig_params}, got {actual_params}"
             )
             continue
+        orig_kports = [(p.name, p.direction, p.width_bits) for p in orig_node.ports]
+        gen_kports = [(p.name, p.direction, p.width_bits) for p in actual.ports]
+        if orig_kports != gen_kports:
+            errors.append(
+                f"Kept leaf {path} port contract changed: expected {orig_kports}, got {gen_kports}"
+            )
+            continue
         verified_kept_leaves += 1
+
+    # 4. R15: Detect FPGA_CENTER_NO_DUMMY_TIE macro disabling configured dummy tie-offs
+    warnings: List[str] = []
+    no_tie_defined = any(name == "FPGA_CENTER_NO_DUMMY_TIE" for name, _ in gen.filelist.defines)
+    if no_tie_defined and result.validation.effective_dummy:
+        msg = (
+            "Macro 'FPGA_CENTER_NO_DUMMY_TIE' is defined in the filelist and disables all dummy "
+            "tie-off assign statements."
+        )
+        # If any dummy uses custom tie-off (module name has hash suffix), treat as error; otherwise warn
+        has_custom_tie = any(
+            (result.instance_mapping.get(dp, {}).get("effective_module") or "").startswith(
+                f"{original.instances_by_path[dp].module_name}__fpga_dummy_"
+            )
+            for dp in result.validation.effective_dummy
+            if dp in original.instances_by_path
+        )
+        if has_custom_tie:
+            errors.append(msg)
+        else:
+            warnings.append(msg)
 
     return {
         "passed": len(errors) == 0,
@@ -233,6 +270,7 @@ def verify_structural(original: DesignAnalysis, result: TransformResult) -> Dict
         "verified_kept_leaves": verified_kept_leaves,
         "generated_instance_count": len(gen.instances_by_path),
         "errors": errors,
+        "warnings": warnings,
     }
 
 
@@ -332,7 +370,8 @@ def _prepare_verilator_filelist(
             continue
         # Detect binary/encrypted RTL source files so Verilator does not emit garbled syntax errors
         if not s.startswith(("-", "+")):
-            cand = Path(s) if Path(s).is_absolute() else (rtl_f.parent / s)
+            s_unq = s[1:-1] if len(s) >= 2 and s[0] == '"' and s[-1] == '"' else s
+            cand = Path(s_unq) if Path(s_unq).is_absolute() else (rtl_f.parent / s_unq)
             if cand.is_file() and _is_binary_encrypted_rtl(cand):
                 skipped_encrypted.append(str(cand.resolve()))
                 continue
@@ -390,6 +429,8 @@ def synthesize_blackbox_stubs(
             args.extend(["-I", inc])
         for name, val in plan.defines:
             args.extend(["-D", name if val is None else f"{name}={val}"])
+        for pname, pval in plan.param_overrides:
+            args.extend(["-G", f"{pname}={pval}"])
         for ld in plan.libdirs:
             args.extend(["-y", ld])
         for lf in plan.libfiles:

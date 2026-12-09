@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -14,11 +15,12 @@ import tarfile
 import tempfile
 import threading
 import time
+import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple, Union
 
-from .constraints import normalize_constraints, render_rdc, render_xdc
+from .constraints import normalize_constraints, port_bit_indices, render_rdc, render_xdc
 from .models import RTLEngineError
 from .report_parser import (
     inspect_pdi_file,
@@ -285,6 +287,7 @@ def normalize_vps_options(raw: Optional[Dict[str, Any]]) -> Dict[str, Any]:
         "suppress_unused_clocks": bool(src.get("suppress_unused_clocks", False)),
         "suppress_uninit_ram_opt": bool(src.get("suppress_uninit_ram_opt", True)),
         "suppress_gating_clock_roots": bool(src.get("suppress_gating_clock_roots", False)),
+        "allow_blackbox_shim": bool(src.get("allow_blackbox_shim", False)),
         "disable_spnr_version_check": bool(src.get("disable_spnr_version_check", True)),
         "vps_root": str(src.get("vps_root") or "").strip(),
         "vivado_home": str(src.get("vivado_home") or "").strip(),
@@ -569,21 +572,38 @@ def prepare_vps_workspace(
     except OSError:
         shutil.copy2(str(phd_src), str(phd_link))
 
-    # Determine unassigned top ports if disconnect_unassigned policy is active
+    # Determine unassigned top ports if disconnect_unassigned policy is active (per-bit aware, R12)
     clk_ports = {c["port"].split("[")[0] for c in cfg["clocks"] if c.get("port") and not c.get("is_generated")}
     rst_ports = {r["port"].split("[")[0] for r in cfg["resets"] if r.get("port")}
-    assigned_bases = {
-        p["port"].split("[")[0]
-        for p in cfg["pin_assignments"]
-        if p.get("mode") in ("phd_protocol", "direct_xdc", "disconnect")
-    }
+    assigned_whole: set = set()
+    assigned_bits_by_base: Dict[str, set] = {}
+    for p in cfg["pin_assignments"]:
+        if p.get("mode") not in ("phd_protocol", "direct_xdc", "disconnect"):
+            continue
+        pref = str(p.get("port") or "").strip()
+        if not pref:
+            continue
+        m_bit = re.match(r"^([A-Za-z_][A-Za-z0-9_$]*)\[(-?\d+)\]$", pref)
+        if m_bit:
+            assigned_bits_by_base.setdefault(m_bit.group(1), set()).add(int(m_bit.group(2)))
+        else:
+            assigned_whole.add(pref)
+
     disconnect_ports: List[str] = []
     if opts["unassigned_port_policy"] == "disconnect_unassigned":
         for pt in top_ports:
             pname = str(pt.get("name") if isinstance(pt, dict) else getattr(pt, "name", "")).strip()
             if not pname:
                 continue
-            if pname in clk_ports or pname in rst_ports or pname in assigned_bases:
+            if pname in clk_ports or pname in rst_ports or pname in assigned_whole:
+                continue
+            if pname in assigned_bits_by_base:
+                w = int(pt.get("width_bits") if isinstance(pt, dict) else getattr(pt, "width_bits", 1) or 1)
+                if w > 1:
+                    used_bits = assigned_bits_by_base[pname]
+                    for b in port_bit_indices(pt):
+                        if b not in used_bits:
+                            disconnect_ports.append(f"{pname}[{b}]")
                 continue
             disconnect_ports.append(pname)
 
@@ -639,25 +659,42 @@ def prepare_vps_workspace(
 
     effective_rtl_f = rtl_f_resolved
     shimmed_blackboxes: List[str] = []
-    try:
-        from .verifier import synthesize_blackbox_stubs
+    bringup_only = False
+    from .verifier import synthesize_blackbox_stubs
 
-        stub_path, bb_names = synthesize_blackbox_stubs(
-            rtl_f_resolved, top_module, vps_dir, filename="vps_blackboxes.sv"
-        )
-        if stub_path is not None and bb_names:
-            shimmed_blackboxes = bb_names
-            vps_f = vps_dir / "rtl_vps.f"
-            orig_txt = rtl_f_resolved.read_text(encoding="utf-8", errors="replace").rstrip()
-            vps_f.write_text(
-                f"{orig_txt}\n{stub_path.resolve()}\n",
-                encoding="utf-8",
+    stub_path, bb_names = synthesize_blackbox_stubs(
+        rtl_f_resolved, top_module, vps_dir, filename="vps_blackboxes.sv"
+    )
+    if stub_path is not None and bb_names:
+        if not opts.get("allow_blackbox_shim", False):
+            try:
+                stub_path.unlink()
+            except OSError:
+                pass
+            raise RTLEngineError(
+                f"Unresolved blackbox module(s) in kept RTL: {', '.join(bb_names)}. "
+                "Provide real RTL/library files, dummy the enclosing subsystem, or explicitly enable "
+                "'allow_blackbox_shim' (Bring-up Mode) for exploratory builds."
             )
-            effective_rtl_f = vps_f.resolve()
-    except Exception:
-        pass
+        shimmed_blackboxes = bb_names
+        bringup_only = True
+        vps_f = vps_dir / "rtl_vps.f"
+        orig_txt = rtl_f_resolved.read_text(encoding="utf-8", errors="replace").rstrip()
+        vps_f.write_text(
+            f"{orig_txt}\n{stub_path.resolve()}\n",
+            encoding="utf-8",
+        )
+        effective_rtl_f = vps_f.resolve()
 
     (vps_dir / "Makefile").write_text(_render_makefile(str(effective_rtl_f)), encoding="utf-8")
+
+    digest_hasher = hashlib.sha256()
+    digest_hasher.update(rdc_text.encode("utf-8", errors="replace"))
+    digest_hasher.update(b"\n--XDC--\n")
+    digest_hasher.update((backend_xdc_text or "").encode("utf-8", errors="replace"))
+    digest_hasher.update(b"\n--OPTS--\n")
+    digest_hasher.update(json.dumps(opts, sort_keys=True).encode("utf-8"))
+    constraints_digest = digest_hasher.hexdigest()
 
     summary = {
         "vps_dir": str(vps_dir),
@@ -667,6 +704,8 @@ def prepare_vps_workspace(
         "rtl_f": str(effective_rtl_f),
         "source_rtl_f": str(rtl_f_resolved),
         "shimmed_blackboxes": shimmed_blackboxes,
+        "bringup_only": bringup_only,
+        "constraints_digest": constraints_digest,
         "rdc_file": rdc_filename,
         "backend_xdc_file": backend_xdc_rel or "",
         "auto_disconnected_ports": disconnect_ports,
@@ -795,8 +834,41 @@ def _default_stage_runner(
     return -15 if cancelled else rc
 
 
-def _pick_newest_file(paths: Sequence[Path]) -> Optional[Path]:
+_SLOT_TOKEN_RE = re.compile(r"RA\d+_MB\d+_F[AB]\d+", re.IGNORECASE)
+
+
+def _filter_paths_for_slot(paths: Sequence[Path], fpga_slot: str) -> List[Path]:
+    """Filter candidate artifact paths to match fpga_slot (R13).
+
+    - Matches paths whose filename or directory components contain fpga_slot (case-insensitive).
+    - If fpga_slot is given and other explicit RA*_MB*_F* slot paths exist without matching fpga_slot,
+      returns [] rather than silently picking the wrong FPGA partition's PDI/report.
+    - If none of the paths carry any slot identifier (e.g. generic 'top.pdi'), falls back to all paths.
+    """
     existing = [p for p in paths if p.is_file() and p.stat().st_size > 0]
+    if not existing or not fpga_slot:
+        return existing
+    slot_low = fpga_slot.lower()
+    matched = [
+        p
+        for p in existing
+        if slot_low in p.name.lower() or any(slot_low == part.lower() for part in p.parts)
+    ]
+    if matched:
+        return matched
+    has_any_slot_tag = any(
+        _SLOT_TOKEN_RE.search(p.name) or any(_SLOT_TOKEN_RE.search(part) for part in p.parts)
+        for p in existing
+    )
+    if has_any_slot_tag:
+        return []
+    return existing
+
+
+def _pick_newest_file(paths: Sequence[Path], fpga_slot: str = "") -> Optional[Path]:
+    existing = _filter_paths_for_slot(paths, fpga_slot) if fpga_slot else [
+        p for p in paths if p.is_file() and p.stat().st_size > 0
+    ]
     if not existing:
         return None
     return max(existing, key=lambda p: p.stat().st_mtime)
@@ -812,6 +884,7 @@ def collect_vps_artifacts(
     ws_root = vdir.parent
 
     result: Dict[str, Any] = {
+        "fpga_slot": fpga_slot,
         "pdi": None,
         "cfg_path": "",
         "cfg_files": [],
@@ -825,11 +898,11 @@ def collect_vps_artifacts(
     if not out_root.is_dir():
         return result
 
-    # 1. PDI discovery: prefer packaged generated_bitstreams/*.pdi, fallback to spnr/**/*.pdi
+    # 1. PDI discovery: prefer packaged generated_bitstreams/*.pdi matching fpga_slot, fallback to spnr/**/*.pdi
     pdi_cands = list((out_root / "outputs" / "generated_bitstreams").glob("*.pdi"))
-    if not pdi_cands:
-        pdi_cands = list(out_root.glob("spnr/**/*.pdi"))
-    pdi_file = _pick_newest_file(pdi_cands)
+    pdi_file = _pick_newest_file(pdi_cands, fpga_slot=fpga_slot)
+    if pdi_file is None:
+        pdi_file = _pick_newest_file(list(out_root.glob("spnr/**/*.pdi")), fpga_slot=fpga_slot)
     if pdi_file is not None:
         result["pdi"] = inspect_pdi_file(pdi_file)
 
@@ -855,7 +928,7 @@ def collect_vps_artifacts(
         ]
     if not timing_cands:
         timing_cands = list(out_root.glob("spnr/**/*timing*.rpt"))
-    timing_file = _pick_newest_file(timing_cands)
+    timing_file = _pick_newest_file(timing_cands, fpga_slot=fpga_slot)
     if timing_file is not None:
         txt = timing_file.read_text(encoding="utf-8", errors="replace")
         result["timing"] = parse_timing_report(txt)
@@ -871,7 +944,7 @@ def collect_vps_artifacts(
     if not util_cands:
         util_cands = list(out_root.glob("spnr/**/*utilization*.rpt"))
     part_rdc = out_root / "part" / "outputs" / "part_assignments.rdc"
-    util_file = _pick_newest_file(util_cands)
+    util_file = _pick_newest_file(util_cands, fpga_slot=fpga_slot)
     if util_file is not None:
         txt = util_file.read_text(encoding="utf-8", errors="replace")
         parsed_u = parse_utilization_report(txt)
@@ -891,7 +964,7 @@ def collect_vps_artifacts(
     io_cands = list(out_root.glob("spnr/**/fpga_center_io.rpt"))
     if not io_cands:
         io_cands = list(out_root.glob("spnr/**/*io*.rpt"))
-    io_file = _pick_newest_file(io_cands)
+    io_file = _pick_newest_file(io_cands, fpga_slot=fpga_slot)
     if io_file is not None:
         txt = io_file.read_text(encoding="utf-8", errors="replace")
         parsed_io = parse_io_report(txt)
@@ -902,7 +975,8 @@ def collect_vps_artifacts(
     # 6. DRC report discovery
     drc_file = _pick_newest_file(
         list(out_root.glob("spnr/**/fpga_center_drc.rpt"))
-        or list(out_root.glob("spnr/**/*drc*.rpt"))
+        or list(out_root.glob("spnr/**/*drc*.rpt")),
+        fpga_slot=fpga_slot,
     )
     if drc_file is not None:
         result["drc_path"] = str(drc_file)
@@ -1124,7 +1198,9 @@ def run_vps_flow(
     vps_dir = ws_dir / "vps_build"
     state_file = vps_dir / "build_state.json"
 
+    attempt_id = f"att_{datetime.now(TZ_BJ).strftime('%Y%m%d_%H%M%S')}_{uuid.uuid4().hex[:6]}"
     build_state: Dict[str, Any] = {
+        "attempt_id": attempt_id,
         "status": "running",
         "top_module": top_module,
         "vps_dir": str(vps_dir),
@@ -1134,6 +1210,9 @@ def run_vps_flow(
         "current_stage": None,
         "failed_stage": None,
         "error": None,
+        "bringup_only": False,
+        "shimmed_blackboxes": [],
+        "constraints_digest": "",
         "diagnostic_hints": [],
         "stages": stages_state,
         "prepared": None,
@@ -1178,6 +1257,9 @@ def run_vps_flow(
             phd_fallback_path=phd_fallback_path,
         )
         build_state["prepared"] = prep
+        build_state["bringup_only"] = bool(prep.get("bringup_only", False))
+        build_state["shimmed_blackboxes"] = list(prep.get("shimmed_blackboxes") or [])
+        build_state["constraints_digest"] = str(prep.get("constraints_digest") or "")
         srec["status"] = "passed"
         srec["exit_code"] = 0
         srec["duration_sec"] = round(time.monotonic() - t0, 2)
@@ -1296,7 +1378,19 @@ def run_vps_flow(
     crec["finished_at"] = _now_bj_iso()
 
     if build_state["status"] == "running":
-        build_state["status"] = "completed"
+        if (
+            opts["target_stage"] in ("spnr", "package")
+            and not opts["dry_run"]
+            and not (artifacts.get("pdi") and artifacts["pdi"].get("exists"))
+        ):
+            build_state["status"] = "failed"
+            build_state["failed_stage"] = opts["target_stage"]
+            build_state["error"] = (
+                f"Stage '{opts['target_stage']}' completed with rc=0 but produced no valid PDI "
+                f"for target FPGA slot '{fpga_slot}'."
+            )
+        else:
+            build_state["status"] = "completed"
     build_state["finished_at"] = _now_bj_iso()
     _emit_state()
     return build_state
