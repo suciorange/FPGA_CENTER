@@ -1,0 +1,6 @@
+Info [2026-12-08_11:27:29] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:27:29] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:27:29] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_11:27:29] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_11:27:29] [profpgacs]:All boards connected successfully.
+Info [2026-12-08_11:27:29] [profpgacs]:Checking System compatibility

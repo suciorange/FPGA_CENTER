@@ -1,0 +1,8 @@
+Log opened
+Info: [2026-12-08_11:20:13] LibProfpgaCS handle created for pid:2088264
+Info: [2026-12-08_11:20:14] Calling Open for Skywalker
+Info: [2026-12-08_11:20:54] Sleeping for 0
+Error: [2026-12-08_11:21:05] Failed to forcefully remove bitstreams. Error: Operation is timed out. (ETimeoutOccurred)
+Info: [2026-12-08_11:21:05] Calling JSHPI closeHardware...
+Info: [2026-12-08_11:21:05] Closing HPI board ...
+Calling destructor. Instance count: 0

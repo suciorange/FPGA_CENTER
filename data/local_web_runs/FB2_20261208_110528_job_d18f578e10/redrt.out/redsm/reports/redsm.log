@@ -1,0 +1,35 @@
+#####################################################################
+#    Veloce Prototyping System
+#    redsm
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Info      [redsm-28500][01]: VPS runtime session started.
+Info      [redsm-22009][03]: Acquiring License...
+Info      [redsm-28512][01]: Cleaning session manager database...
+
+===============================================================
+redsm runtime statistics:
+-- Memory usage : virtual memory size       = 372.184 MB
+                : peak virtual memory size  = 436.184 MB
+                : resident set size         = 35.4922 MB
+                : peak resident set size    = 35.4922 MB
+-- Process time : Wall time                 = 62.3856 second(s)
+                : CPU time                  = 0.45 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redsm finished with: 
+      3 Info Messages

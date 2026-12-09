@@ -1,0 +1,28 @@
+[verilator-adapt] Auto-shimmed 121 blackbox module(s) for lint: DLY_UNIT, Dmac, GTECH_ADD_AB, GTECH_ADD_ABC, GTECH_AND2, GTECH_AND3, GTECH_AND4, GTECH_AND5, GTECH_AND8, GTECH_AND_NOT, GTECH_AO21, GTECH_AO22, GTECH_AOI21, GTECH_AOI22, GTECH_AOI222 ...
+
+%Warning-REDEFMACRO: /data/tools/a9soc/design/ahb_bus/src/DW_ahb_cc_constants.v:37:26: Redefining existing define: 'USE_FOUNDATION', with different value: '1'
+                     /data/tools/a9soc/design/axi_x2x_64b128b/src/DW_axi_x2x_cc_constants.v:1499:1: ... Location of previous definition, with value: '0'
+                     ... For warning description see https://verilator.org/warn/REDEFMACRO?v=5.054
+                     ... Use "/* verilator lint_off REDEFMACRO */" and lint_on around source to disable this message.
+%Warning-WIDTHCONCAT: /data/tools/a9soc/design/sysc/src/gen/sys_clk_div_en.v:101:30: Unsized numbers/parameters not allowed in replications.
+                                                                                   : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_sysc.u_clk_gen.u_mipitx_clkdiv'
+  101 |          cnt <= {RATIO_WIDTH{'h0}};
+      |                              ^~~
+                      ... For warning description see https://verilator.org/warn/WIDTHCONCAT?v=5.054
+                      ... Use "/* verilator lint_off WIDTHCONCAT */" and lint_on around source to disable this message.
+%Warning-WIDTHCONCAT: /data/tools/a9soc/design/sysc/src/gen/sys_clk_div_en.v:103:30: Unsized numbers/parameters not allowed in replications.
+                                                                                   : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_sysc.u_clk_gen.u_mipitx_clkdiv'
+  103 |          cnt <= {RATIO_WIDTH{'h0}};
+      |                              ^~~
+%Warning-WIDTHCONCAT: /data/tools/a9soc/design/sysc/src/gen/sys_clk_div_en.v:109:125: Unsized numbers/parameters not allowed in replications.
+                                                                                    : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_sysc.u_clk_gen.u_mipitx_clkdiv'
+  109 |    assign togpulse = (cnt[RATIO_WIDTH-1:0] == (ratio[RATIO_WIDTH-1:1] + ratio[0])) || (cnt[RATIO_WIDTH-1:0] == {RATIO_WIDTH{'h0}});
+      |                                                                                                                             ^~~
+%Error: /data/tools/a9soc/design/mcbsp/stub/McBSP.v:36:8: Non-ANSI I/O declaration of signal conflicts with type declaration: 'prdata'
+   36 | output [31:0] prdata;
+      |        ^
+        /data/tools/a9soc/design/mcbsp/stub/McBSP.v:68:6: ... Location of other declaration
+   68 | wire prdata = 0;
+      |      ^~~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.054 for more assistance.
+%Error: Exiting due to 1 error(s)

@@ -1,0 +1,27 @@
+Info [2026-12-08_13:09:58] [profpgacs]: Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+Info [2026-12-08_13:09:58] [profpgacs]: Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-08_13:09:58] [profpgacs]: Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_13:09:58] [profpgacs]: FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_13:09:59] [profpgacs]: All boards connected successfully.
+Warning [2026-12-08_13:09:59] [profpgacs]: The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+Warning [2026-12-08_13:09:59] [profpgacs]: Please consider a firmware update to '2026.2'.
+Info [2026-12-08_13:09:59] [profpgacs]: Checking System compatibility
+Info [2026-12-08_13:09:59] [profpgacs]: Checking resource usability
+Info [2026-12-08_13:10:00] [profpgacs]: Checking mandatory reservation
+Info [2026-12-08_13:10:00] [profpgacs]: Resource usability check succeed
+Info [2026-12-08_13:10:00] [profpgacs]: Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+Info [2026-12-08_13:10:00] [profpgacs]: Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : ---------------+------------+-------------+-------------+--------------------
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    :  MMI64 Address : Module ID  : Module Type : HDL Version :
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : ---------------+------------+-------------+-------------+--------------------
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : <root>         : 0x10fb2000 : router      :           0 : PORT_COUNT=5 PRESENCE=0b00110
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01             : 0x10000110 : router      :   1.5896687 : PORT_COUNT=5 PRESENCE=0b00011
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01-00          : 0x10000111 : fpga_confif :   1.5896687 : Module Version 0
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01-01          : 0x10000020 : router      :   1.5896687 : PORT_COUNT=5 PRESENCE=0b11001
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01-01-00       : 0x2ed22000 : router      :   1.5896687 : PORT_COUNT=2 PRESENCE=0b01
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01-01-00-00    : 0x2ed2202f : axi_master  :   1.5896687 : AXI_ADDR_WIDTH=64 AXI_DATA_WIDTH=64 Rev.0
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01-01-03       : 0x10000023 : regif       :   1.5896687 : REGISTER_COUNT=3 REGISTER_WIDTH=32
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 01-01-04       : 0x10000024 : upstreamif  :   1.5896687 : Module Version 1.0 / 2.0 
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : 02             : 0x10000002 : fpga_confif :           0 : Module Version 2
+Info [2026-12-08_13:10:00] [profpgacs]: INFO    : ---------------+------------+-------------+---------------------
+Info [2026-12-08_13:10:01] [profpgacs]: Successfully finished identify for FPGAModule 'rack_0.motherboard_0.Fb2'.

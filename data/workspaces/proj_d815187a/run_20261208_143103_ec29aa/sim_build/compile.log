@@ -1,0 +1,92 @@
+[verilator-adapt] Translated VCS flag '-timescale=1ps/1ps' -> '--timescale 1ps/1ps'
+[verilator-adapt] Skipped 188 binary/encrypted RTL file(s) unsupported by Verilator (e.g. DW_axi_bcm_params.v).
+
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/plat_cfg.vh:269:48: Redefining existing define: 'pl310_TAG_SETUP_LAT', with different value: '3'b011'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'b111'
+                     ... For warning description see https://verilator.org/warn/REDEFMACRO?v=5.054
+                     ... Use "/* verilator lint_off REDEFMACRO */" and lint_on around source to disable this message.
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/plat_cfg.vh:270:47: Redefining existing define: 'pl310_TAG_READ_LAT', with different value: '3'b011'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'b111'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/plat_cfg.vh:271:47: Redefining existing define: 'pl310_TAG_WRITE_LAT', with different value: '3'b011'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'b111'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/plat_cfg.vh:272:48: Redefining existing define: 'pl310_DATA_SETUP_LAT', with different value: '3'b011'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'b111'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/plat_cfg.vh:273:47: Redefining existing define: 'pl310_DATA_READ_LAT', with different value: '3'b011'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'b111'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/plat_cfg.vh:274:48: Redefining existing define: 'pl310_DATA_WRITE_LAT', with different value: '3'b011'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'b111'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:140:32: Redefining existing define: 'pl310_LOG2_NB_WAYS', with different value: '4'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '3'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:141:28: Redefining existing define: 'pl310_NB_WAYS', with different value: '16'
+                     /data/tools/a9soc/design/a9/src/pl310/logical/verilog/pl310_defs.v:210:1: ... Location of previous definition, with value: '8'
+%Warning-REDEFMACRO: /data/tools/a9soc/design/admac/src/DW_axi_dmac_cc_constants.v:2441:26: Redefining existing define: 'USE_FOUNDATION', with different value: '0'
+                     /data/tools/a9soc/design/axi_x2h/src/DW_axi_x2h_cc_constants.v:575:1: ... Location of previous definition, with value: '1'
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:963:21: syntax error, unexpected '[', expecting '='
+  963 |               for (j[31:0]=(get_fmt_norm_base(gg)-get_fmt_frac_bits(gg)); j[31:0] < ADD_CARRY_PROP_BITS; j=j+1) 
+      |                     ^
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.054 for more assistance.
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:963:104: syntax error, unexpected ';'
+  963 |               for (j[31:0]=(get_fmt_norm_base(gg)-get_fmt_frac_bits(gg)); j[31:0] < ADD_CARRY_PROP_BITS; j=j+1) 
+      |                                                                                                        ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:963:111: syntax error, unexpected ')', expecting ';'
+  963 |               for (j[31:0]=(get_fmt_norm_base(gg)-get_fmt_frac_bits(gg)); j[31:0] < ADD_CARRY_PROP_BITS; j=j+1) 
+      |                                                                                                               ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:968:21: syntax error, unexpected '[', expecting '='
+  968 |               for (j[31:0]=get_fmt_frac_bits(gg); j[31:0]<get_fmt_norm_base(gg)-ADD_CARRY_PROP_BITS; j=j+1)
+      |                     ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:968:100: syntax error, unexpected ';'
+  968 |               for (j[31:0]=get_fmt_frac_bits(gg); j[31:0]<get_fmt_norm_base(gg)-ADD_CARRY_PROP_BITS; j=j+1)
+      |                                                                                                    ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:968:107: syntax error, unexpected ')', expecting ';'
+  968 |               for (j[31:0]=get_fmt_frac_bits(gg); j[31:0]<get_fmt_norm_base(gg)-ADD_CARRY_PROP_BITS; j=j+1)
+      |                                                                                                           ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1304:21: syntax error, unexpected '[', expecting '='
+ 1304 |               for (k[31:0]=get_fmt_frac_bits(gg); k[31:0]<get_fmt_norm_base(gg); k=k+1) begin
+      |                     ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1304:80: syntax error, unexpected ';'
+ 1304 |               for (k[31:0]=get_fmt_frac_bits(gg); k[31:0]<get_fmt_norm_base(gg); k=k+1) begin
+      |                                                                                ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1304:87: syntax error, unexpected ')', expecting ';'
+ 1304 |               for (k[31:0]=get_fmt_frac_bits(gg); k[31:0]<get_fmt_norm_base(gg); k=k+1) begin
+      |                                                                                       ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1313:13: syntax error, unexpected else
+ 1313 |             else if (get_fmt_recur_add_operands(gg) > 2) begin
+      |             ^~~~
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1369:33: syntax error, unexpected '=', expecting '('
+ 1369 |           fixup_add_approx_op   = fixup_add_approx_op_per_fmt[i];
+      |                                 ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1378:33: syntax error, unexpected '=', expecting '('
+ 1378 |           fixup_add_approx_op   = {(FIXUP_ADD_BITS){1'bx}};
+      |                                 ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1384:3: syntax error, unexpected end
+ 1384 |   end
+      |   ^~~
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1435:3: syntax error, unexpected generate
+ 1435 |   generate  
+      |   ^~~~~~~~
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1450:44: syntax error, unexpected '[', expecting '('
+ 1450 |               packed_recurring_sums_per_fmt[gg][PACKED_SUM_BITS-1-j[31:0]] = fixup_add_res[FIXUP_ADD_BITS-j[31:0]];
+      |                                            ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1462:44: syntax error, unexpected '[', expecting '('
+ 1462 |               packed_recurring_sums_per_fmt[gg][PACKED_SUM_BITS-1-j[31:0]] = fixup_add_res[FIXUP_ADD_BITS-j[31:0]];
+      |                                            ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1466:44: syntax error, unexpected '[', expecting '('
+ 1466 |               packed_recurring_sums_per_fmt[gg]
+      |                                            ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1492:33: syntax error, unexpected '=', expecting '('
+ 1492 |           packed_recurring_sums = packed_recurring_sums_per_fmt[i];
+      |                                 ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1500:33: syntax error, unexpected '=', expecting '('
+ 1500 |           packed_recurring_sums = {PACKED_SUM_BITS{1'bx}};
+      |                                 ^
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1505:3: syntax error, unexpected end
+ 1505 |   end
+      |   ^~~
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1548:3: syntax error, unexpected generate
+ 1548 |   generate
+      |   ^~~~~~~~
+%Error: /data/tools/a9soc/design/gpu/src/t622/mali_t622_shared/verilog/mali_t622_lib_generic_to_float.v:1823:1: syntax error, unexpected endmodule
+ 1823 | endmodule 
+      | ^~~~~~~~~
+%Error: Cannot continue
+        ... This fatal error may be caused by the earlier error(s); resolve those first.

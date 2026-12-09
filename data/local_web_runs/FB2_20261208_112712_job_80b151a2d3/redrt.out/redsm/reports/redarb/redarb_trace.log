@@ -1,0 +1,20 @@
+Info      [redarb-22000]: Unix Server: Unix Acceptor created through file redrt.out/redsm/outputs/redarb/unSF
+11:27:32: : Writing arbitrator info file...
+11:27:32: : Arbitrator info file complete.
+Info      [redarb-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 15000
+11:27:32: : Writing arbitrator info file...
+11:27:32: : Arbitrator info file complete.
+11:27:32: : Arbitrator server init successful.
+Info      [redarb-24966]: FPGA_REQUIRED set to 1, and processing in threads 1
+11:28:13: : Init packet is received by the arbitrator.
+11:28:13: : Scanning Hardware ...
+11:28:13: : Successfully opened profpgaCS log file: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/logs/profpgacs_redarb_mmi_2091173.log
+
+11:28:14: : /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg is opened successfully.
+
+11:28:16: : Init Done, sending ack for init.
+Info      [redarb-24966]: Received signal: 15 (Terminated). Hence, proceeding the closing arbitrator...
+11:33:10: : Shutting down threads and servers...
+11:33:10: : AXI master closed.
+Info      [redarb-24966]: Arbitrator process complete. Exiting the process....
+11:33:10: : No. of active connections [1]

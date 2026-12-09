@@ -1,0 +1,428 @@
+13:09:04: #####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+13:09:04: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+13:09:04: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.
+13:09:04: : Trace     [redrun-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+13:09:04: : Trace     [redrun-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+13:09:04: : Trace     [redrun-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+13:09:04: : Trace     [redrun-unk  ]: : All FPGAs PCIeEnabled = true
+13:09:04: : Trace     [redrun-unk  ]: : Loaded 14 valid event IDs from db.
+13:09:04: : Trace     [redrun-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+13:09:04: : Trace     [redrun-unk  ]: : Instantiating SkywalkerPlatform
+13:09:04: : Trace     [redrun-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/libruntime_apps.so]
+13:09:04: : Trace     [redrun-unk  ]: : dlopen successful
+13:09:04: : Trace     [redrun-unk  ]: : Successfully initialised symbol table for B10apps library.
+13:09:04: : Trace     [redrun-unk  ]: : Info: HAL library is giving preference to RPATH
+13:09:04: : Trace     [redrun-unk  ]: : Connecting with session using unix socket through file redrt.out/redsm/outputs/unSF
+13:09:04: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 97) to Unix server. Packet data: 
+13:09:04: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22009 Acquiring License...
+Info      [redrun-22009]: Acquiring License...
+13:09:04: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 98) received from Unix server. Packet data: 
+13:09:04: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 118) to Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process RedSched closed.
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 119) received from Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 120) to Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 1
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 121) received from Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 12) to Unix server. Packet data: -pid 2128944 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 13) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redcomp.out
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 24) to Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 86) received from Unix server. Packet data: 0
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 25) received from Unix server. Packet data: 0
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 26) to Unix server. Packet data: 
+13:09:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 27) received from Unix server. Packet data: 1
+13:09:15: : Trace     [redrun-unk  ]: : Memory split support is enabled.
+13:09:15: : Trace     [redrun-unk  ]: : Env RED_COMPILE_DIR is: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redcomp.out
+13:09:16: WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 91) to Unix server. Packet data: -type no_type -id 24486
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 94) received from Unix server. Packet data: 
+13:09:16: : Trace     [redrun-unk  ]: : Timimg check is enabled for test.
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 16) to Unix server. Packet data: 
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 126) received from Unix server. Packet data: -source RA0_MB0_CLK1 -value 3 -generator RA0_MB0
+13:09:16: : Trace     [redrun-unk  ]: : Hardware Clock Mapping received
+13:09:16: : Trace     [redrun-unk  ]: : Hardware Clock Mapping received: -source RA0_MB0_CLK1 -value 3 -generator RA0_MB0
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Reservation clock map sent
+Info      [redrun-22000]: Reservation clock map sent
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 127) received from Unix server. Packet data: 0
+13:09:16: : Trace     [redrun-unk  ]: : Reservation master motherboard index received
+13:09:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Reservation motherboard index sent
+Info      [redrun-22000]: Reservation motherboard index sent
+13:09:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 146) received from Unix server. Packet data: 
+13:09:17: : Trace     [redrun-unk  ]: : Bitstream programming info packet received
+13:09:17: : Trace     [redrun-unk  ]: : Bitstream info: cfgFile[/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg] syncEventsCfgFile[] useReserveHw[0] jobId[5]
+13:09:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 65) received from Unix server. Packet data: -platform 2 -jobid 5
+13:09:17: : Trace     [redrun-unk  ]: : Job Info packet received
+13:09:17: : Trace     [redrun-unk  ]: : FPGA SIR base addresses file set to /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/fpga_sir_base_addresses.txt
+13:09:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 2
+13:09:17: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:09:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 128) received from Unix server. Packet data: compile_fpga RA0_MB0_FA1 host_name fpga01
+13:09:17: : Trace     [redrun-unk  ]: : For fpga: RA0_MB0_FA1, hostname: fpga01 is received.
+13:09:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 49) received from Unix server. Packet data: 24724 RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+Warning   [redrun-24724]: RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+13:09:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:09:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 17) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg|/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/profpga_temp.cfg|true|system0|
+Info      [redrun-22005]: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg created.
+13:09:27: WEB_STAGE:download
+13:09:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 134) to Unix server. Packet data: 3600
+13:09:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Starting Hardware Communication Server for profpga_cs...
+Info      [redrun-22000]: Starting Hardware Communication Server for profpga_cs...
+13:09:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 135) received from Unix server. Packet data: 
+13:09:27: : Trace     [redrun-unk  ]: : Loading job ...
+13:09:27: : Trace     [redrun-unk  ]: : Using profpga_cs reservation timeout 30
+13:09:27: Info [2026-12-08_13:09:27] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:Resource reservation succeeded for job '0x5'
+Info      [redrun-22000]: ProfpgaCS hardware reservation successful for jobId 5
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:All boards connected successfully.
+13:09:28: Warning [2026-12-08_13:09:28] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+13:09:28: Warning [2026-12-08_13:09:28] [profpgacs]:Please consider a firmware update to '2026.2'.
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:Checking System compatibility
+13:09:28: Info [2026-12-08_13:09:28] [profpgacs]:Checking resource usability
+13:09:29: Info [2026-12-08_13:09:29] [profpgacs]:Checking mandatory reservation
+13:09:29: Info [2026-12-08_13:09:29] [profpgacs]:Resource usability check succeed
+13:09:29: Info [2026-12-08_13:09:29] [profpgacs]:Disable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+13:09:30: Info [2026-12-08_13:09:30] [profpgacs]:Programming ref clock generators for motherboard  'rack_0.motherboard_0'
+13:09:30: Warning [2026-12-08_13:09:30] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0. Please specify clk_0_source in ref_clk if you want to configure it.
+13:09:30: Warning [2026-12-08_13:09:30] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0. Please specify clk_1_source in ref_clk if you want to configure it.
+13:09:30: Warning [2026-12-08_13:09:30] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0. Please specify clk_2_source in ref_clk if you want to configure it.
+13:09:30: Info [2026-12-08_13:09:30] [profpgacs]:Enable 12V for site 'rack_0.motherboard_0.Fb2'...
+13:09:30: Info [2026-12-08_13:09:30] [profpgacs]:Enabling PSU_AUX_RUN signal for 'rack_0.motherboard_0.Fb2'...
+13:09:30: Info [2026-12-08_13:09:30] [profpgacs]:Programming local clock generator rack_0.motherboard_0.Fb2...
+13:09:33: Warning [2026-12-08_13:09:33] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0.Fb2. Please specify clk_0_source in ref_clk if you want to configure it.
+13:09:33: Warning [2026-12-08_13:09:33] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0.Fb2. Please specify clk_1_source in ref_clk if you want to configure it.
+13:09:33: Warning [2026-12-08_13:09:33] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0.Fb2. Please specify clk_2_source in ref_clk if you want to configure it.
+13:09:33: Info [2026-12-08_13:09:33] [profpgacs]:Programming ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+13:09:33: Info [2026-12-08_13:09:33] [profpgacs]:Successfully programmed ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+13:09:34: Info [2026-12-08_13:09:34] [profpgacs]:Using following bitstream file for programming infrastructure FPGA: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/fw/bitfiles/FM-CS-XCVP1902-R2_IF_FPGA.bit
+13:09:37: Info [2026-12-08_13:09:37] [profpgacs]:Configuration complete(done pin of fpga high) after 10000 ms
+13:09:38: Info [2026-12-08_13:09:38] [profpgacs]:Enable reference clocks for FPGA rack_0.motherboard_0.Fb2...
+13:09:40: Info [2026-12-08_13:09:40] [profpgacs]:Configure boot mode of user fpga 'rack_0.motherboard_0.Fb2'
+13:09:40: Info [2026-12-08_13:09:40] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB1V0'
+13:09:40: Info [2026-12-08_13:09:40] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB2V0'
+13:09:40: Info [2026-12-08_13:09:40] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB3V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1200' for connector 'TB1V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB2V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB3V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD1V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD3V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH1V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH2V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1800' for connector 'TJ3V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK1V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK2V0'
+13:09:41: Info [2026-12-08_13:09:41] [profpgacs]:Powering up user FPGA 'rack_0.motherboard_0.Fb2'...
+13:09:42: Info [2026-12-08_13:09:42] [profpgacs]:Program master clocks for motherboard 'rack_0.motherboard_0'
+13:09:42: Info [2026-12-08_13:09:42] [profpgacs]:  Motherboard 'rack_0.motherboard_0': programm master clock 'Clk3' for 20000000 Hz
+13:09:43: Info [2026-12-08_13:09:43] [profpgacs]:Configure crossbars for motherboard 'rack_0.motherboard_0'
+13:09:43: Info [2026-12-08_13:09:43] [profpgacs]:No clock setting defined for clock 'Clk0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:43: Info [2026-12-08_13:09:43] [profpgacs]:No clock setting defined for clock 'Clk1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:43: Info [2026-12-08_13:09:43] [profpgacs]:No clock setting defined for clock 'Clk2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:43: Info [2026-12-08_13:09:43] [profpgacs]:No setting defined for distributed clock 'Clk3'. Skipping crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No clock setting defined for clock 'Clk4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No clock setting defined for clock 'Clk5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No clock setting defined for clock 'Clk6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No clock setting defined for clock 'Clk7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:Clock crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No sync setting defined for sync 'Sync0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No sync setting defined for sync 'Sync1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No sync setting defined for sync 'Sync2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:44: Info [2026-12-08_13:09:44] [profpgacs]:No setting defined for distributed sync 'Sync3'. Skipping crossbar configuration.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:No sync setting defined for sync 'Sync4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:No sync setting defined for sync 'Sync5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:No sync setting defined for sync 'Sync6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:No sync setting defined for sync 'Sync7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+13:09:45: Info [2026-12-08_13:09:45] [profpgacs]:Sync crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+13:09:46: Info [2026-12-08_13:09:46] [profpgacs]:Program user fpga 'rack_0.motherboard_0.Fb2' with bitstream /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redcomp.out/outputs/./generated_bitstreams/RA0_MB0_FA1.pdi ... 
+13:09:54: Info [2026-12-08_13:09:54] [profpgacs]:FPGA configuration successful
+13:09:54: Info [2026-12-08_13:09:54] [profpgacs]:Wait for DONE bit on 'rack_0.motherboard_0.Fb2' to get high ... 
+13:09:56: Info [2026-12-08_13:09:56] [profpgacs]:Update IDs (job_id = 5 motherboard_id = 0 fpga_id = 4) for FPGA module 'rack_0.motherboard_0.Fb2'.
+13:09:57: Info [2026-12-08_13:09:57] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.
+13:09:57: Info [2026-12-08_13:09:57] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...
+13:09:58: Info [2026-12-08_13:09:58] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+13:09:58: : Trace     [redrun-unk  ]: : Programmed bitstreams against Job ID 5
+13:09:58: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 136) to Unix server. Packet data: 
+13:10:01: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 137) received from Unix server. Packet data: 
+13:10:01: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 140) to Unix server. Packet data: 
+13:10:01: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+Info      [redrun-22000]: Waiting for hardware server response from blade: RA0_MB0
+13:10:02: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 141) received from Unix server. Packet data: 
+13:10:02: : Trace     [redrun-unk  ]: : HW server initialized successfully.
+13:10:02: : Trace     [redrun-unk  ]: : Retrieving FPGA information from hardware...
+13:10:02: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:10:02: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:10:02: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:10:02: : Trace     [redrun-unk  ]: : Client starting...
+13:10:02: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:10:02: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:10:02: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:10:06: : Trace     [redrun-unk  ]: : Sending reset sequence...
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 0 seconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 5, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 5 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 12, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 5, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 5 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 16, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 15, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 16, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 9, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 244, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 245, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 244, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 200, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 200 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 23, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 24, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 23, Event Type: event, board clock index: 1, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Event value: 200, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:10:06: : Trace     [redrun-unk  ]: : Sleeping for 200 miliseconds
+13:10:07: : Trace     [redrun-unk  ]: : Event value: 1200, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:10:07: : Trace     [redrun-unk  ]: : Sleeping for 1200 miliseconds
+13:10:08: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 18) to Unix server. Packet data: -timeout 3600 -verbose 1 -jobId 5
+13:10:08: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Opening connection to platform profpga_cs ...
+Info      [redrun-22000]: Opening connection to platform profpga_cs ...
+13:10:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 65) received from Unix server. Packet data: -platform 2 -jobid 5
+13:10:15: : Trace     [redrun-unk  ]: : Job Info packet received
+13:10:15: : Trace     [redrun-unk  ]: : FPGA SIR base addresses file set to /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/fpga_sir_base_addresses.txt
+13:10:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 3
+13:10:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:10:15: : Trace     [redrun-unk  ]: : Log directory NOT made @ RedRTSkywalkerPlatform::open
+13:10:15: : Trace     [redrun-unk  ]: : Info: HAL library is giving preference to RPATH
+13:10:15: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:10:15: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:10:15: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:10:15: : Trace     [redrun-unk  ]: : Client starting...
+13:10:15: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:10:15: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:10:15: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:10:18: : Trace     [redrun-unk  ]: : Event sleep time: 10, FB event: 248, Config event: 247
+13:10:18: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:10:18: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:10:18: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:10:18: : Trace     [redrun-unk  ]: : Client starting...
+13:10:18: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:10:18: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:10:18: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:10:20: : Trace     [redrun-unk  ]: : Event sleep time: 10, FB event: 248, Config event: 247
+13:10:20: : Trace     [redrun-unk  ]: : Reg is not enabled in build: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redcomp.out
+13:10:20: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:10:20: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:10:20: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:10:20: : Trace     [redrun-unk  ]: : Client starting...
+13:10:21: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:10:21: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:10:21: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:10:25: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process RedSched closed.
+13:10:25: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 19) received from Unix server. Packet data: 
+13:10:25: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:10:25: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:10:25: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:10:25: : Trace     [redrun-unk  ]: : Client starting...
+13:10:26: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:10:26: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:10:26: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:10:28: : Trace     [redrun-unk  ]: : Global reg feedback: ffffffff for address: 10000000 on FPGA:RA0_MB0_FA1
+13:10:28: : Trace     [redrun-unk  ]: : Maximum Try count is: 0
+13:10:28: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:10:28: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:10:28: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:10:28: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:10:28: : Trace     [redrun-unk  ]: : Client starting...
+13:10:28: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:10:28: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:10:28: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:10:31: : Trace     [redrun-unk  ]: : Retrieved 14 expected event ids.
+13:10:33: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:10:34: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x100000
+ clock level  =  0x0
+
+13:10:34: : Trace     [redrun-unk  ]: : External interface FPGAs present: no
+13:10:34: : Trace     [redrun-unk  ]: : Not a dielet flow, skipping aggregator reconfiguration.
+Info      [redrun-20087]: Design now downloads with clocks stopped by default. To start the clocks follow up this command with 'run' or 'run xx'.
+13:10:34: WEB_STAGE:clocks_and_reset
+13:10:34: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:10:34: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:10:34: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:10:34: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:10:34: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:10:34: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:10:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:10:40: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:10:42: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:10:42: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f287c) 8333436
+13:10:42: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:10:42: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe50f7) 16666871
+13:10:42: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:10:42: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d7973) 25000307
+13:10:42:  -----------------------------------------------------------------------------------
+13:10:42:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:10:42:  -----------------------------------------------------------------------------------
+13:10:42:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:10:42: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:10:42: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:10:42: : Trace     [redrun-unk  ]: : Reset global state: 0 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:10:43: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:10:43: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:10:43: : Trace     [redrun-unk  ]: : Reset global state: 1 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:10:43: WEB_PROGRAM_COMPLETE clocks=1 RST=De-assert
+13:11:04: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:11:04: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:11:04: : Trace     [redrun-unk  ]: : Reset global state: 1 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:11:04: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:11:04: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:11:04: : Trace     [redrun-unk  ]: : Reset global state: 0 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:11:04: WEB_RESET_ASSERT=Assert
+13:11:04: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:11:04: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:11:04: : Trace     [redrun-unk  ]: : Reset global state: 0 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:11:05: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:11:05: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:11:05: : Trace     [redrun-unk  ]: : Reset global state: 1 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:11:05: WEB_RESET_DEASSERT=De-assert
+13:11:05: WEB_RESET_COMPLETE_412fd43a
+13:11:47: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:12:57: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:14:08: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:15:18: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:15:26: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:15:26: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:15:26: : Trace     [redrun-unk  ]: : Reset global state: 1 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:15:26: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:15:26: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:15:26: : Trace     [redrun-unk  ]: : Reset global state: 0 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:15:26: WEB_RESET_ASSERT=Assert
+13:15:26: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:15:26: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:15:27: : Trace     [redrun-unk  ]: : Reset global state: 0 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:15:27: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:15:27: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:15:27: : Trace     [redrun-unk  ]: : Reset global state: 1 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:15:27: WEB_RESET_DEASSERT=De-assert
+13:15:27: WEB_RESET_COMPLETE_317236a7
+13:16:28: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:17:38: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:18:49: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:19:59: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:21:09: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:22:19: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:23:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:24:40: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:25:16: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:25:16: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:25:16: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:25:16: : Trace     [redrun-unk  ]: : Client starting...
+13:25:17: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:25:17: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:25:17: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:25:19: : Trace     [redrun-unk  ]: : Global reg feedback: ffffffff for address: 30000000 on FPGA:RA0_MB0_FA1
+13:25:19: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:19: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:25:19: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:25:19: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:25:19: : Trace     [redrun-unk  ]: : Client starting...
+13:25:19: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:25:19: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:25:19: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:25:22: : Trace     [redrun-unk  ]: : Retrieved 14 expected event ids.
+13:25:26: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 20) to Unix server. Packet data: 
+13:25:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 8
+13:25:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:25:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 68) received from Unix server. Packet data: 
+13:25:26: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:26: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:26: : Trace     [redrun-unk  ]: : Current probeless debug state:0
+13:25:26: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:26: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:26: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:25:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 69) to Unix server. Packet data: 
+13:25:28: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22008 Exiting platform ...
+Info      [redrun-22008]: Exiting platform ...
+13:25:28: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Job successfully shutdown.
+Info      [redrun-22000]: Job successfully shutdown.
+13:25:28: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 2
+13:25:28: : Trace     [redrun-unk  ]: : Current probeless debug state:0
+13:25:28: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:25:39: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process RedSched closed.
+13:25:39: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 21) received from Unix server. Packet data: 
+13:25:39: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 138) to Unix server. Packet data: 
+13:25:39: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 139) received from Unix server. Packet data: 
+13:25:39: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 142) to Unix server. Packet data: 
+13:25:40: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 143) received from Unix server. Packet data: 
+13:25:40: : Trace     [redrun-unk  ]: : HW server deinitialized successfully.
+13:25:46: : Trace     [redrun-unk  ]: : Posix: Inside RedRT Signal handler. Signal Received : 15
+
+Error     [redrun-22114]: Signal SIGTERM(Program Terminated) received.
+Warning   [redrun-22030]: Interrupt received. Waiting for the current operation to finish before starting cleanup.

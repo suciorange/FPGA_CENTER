@@ -1,0 +1,138 @@
+{
+  "top_module": "chip",
+  "config": {
+    "hardware_profile": {
+      "phd_path": "",
+      "fpga_slot": "RA0_MB0_FA1",
+      "board_tcl": ""
+    },
+    "clocks": [
+      {
+        "name": "XTAL_XI",
+        "port": "XTAL_XI",
+        "freq_mhz": 50.0,
+        "preserve_period": true,
+        "async_group": "",
+        "is_generated": false,
+        "source_port": "",
+        "divide_by": 1
+      }
+    ],
+    "resets": [
+      {
+        "name": "RST",
+        "port": "RSTN",
+        "clock": "XTAL_XI",
+        "active": "low"
+      }
+    ],
+    "pin_assignments": [
+      {
+        "port": "BSD_MODE",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[0]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "SCAN_SEL4",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[1]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "SCAN_SEL5",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[2]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "PHY_SCAN_SHIFT",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[3]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "PHY_SCAN_RST",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[4]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "PA0",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[5]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "PA1",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[6]",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "PB0",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_txd",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      },
+      {
+        "port": "PB1",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_rxd",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      }
+    ],
+    "io_delays": [],
+    "extra_rdc_lines": [],
+    "extra_xdc_lines": [],
+    "external_files": {
+      "rdc_files": [],
+      "xdc_files": [],
+      "pre_link_tcl": [],
+      "post_link_tcl": []
+    }
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "coverage": {
+      "total_top_ports": 620,
+      "total_top_bits": 620,
+      "clock_count": 1,
+      "reset_count": 1,
+      "assigned_ports": 9,
+      "disconnected_ports": 0,
+      "unassigned_ports": 611
+    }
+  },
+  "rdc_file": "constraints/chip.rdc",
+  "xdc_file": "constraints/chip_backend.xdc"
+}

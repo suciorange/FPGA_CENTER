@@ -1,0 +1,1132 @@
+{
+  "soft_locks": {},
+  "sessions": {},
+  "uploaded_images": [
+    {
+      "id": "upload_0a0f0023",
+      "name": "SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "project": "SOC2 (run_20261207_155237_4852e9)",
+      "model": "VP1902",
+      "board": "VPS VP1902",
+      "version": "vps-2026.2",
+      "vps_version": "2026.2",
+      "local_path": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "remote_path": "/home/nuc/fpga_bitfile/yang.su/web_uploads/20261208_110523_SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "suppress_ids": [
+        24486
+      ],
+      "system": "system0",
+      "source": "upload",
+      "size": 5801417,
+      "exists": true
+    },
+    {
+      "id": "upload_a70618ad",
+      "name": "SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "project": "Uploaded redcomp.out archive",
+      "model": "VP1902",
+      "board": "VPS VP1902",
+      "version": "upload-20261208_105135",
+      "remote_path": "/home/nuc/fpga_bitfile/yang.su/web_uploads/20261208_105135_SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "suppress_ids": [
+        24486
+      ],
+      "system": "system0",
+      "source": "upload",
+      "size": 5801417,
+      "exists": true
+    },
+    {
+      "id": "upload_1ad23394",
+      "name": "SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "project": "Uploaded redcomp.out archive",
+      "model": "VP1902",
+      "board": "VPS VP1902",
+      "version": "upload-20261208_104442",
+      "remote_path": "/home/nuc/fpga_bitfile/yang.su/web_uploads/20261208_104442_SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz",
+      "suppress_ids": [
+        24486
+      ],
+      "system": "system0",
+      "source": "upload",
+      "size": 25716,
+      "exists": true
+    }
+  ],
+  "logs": [
+    {
+      "time": "21:03:27",
+      "iso": "2026-12-08T21:03:27+08:00",
+      "level": "PASS",
+      "msg": "VPS Flow completed [a9soc_fpga / run_20261208_160249_ef9acc]: PDI=RA0_MB0_FA1.pdi."
+    },
+    {
+      "time": "18:49:02",
+      "iso": "2026-12-08T18:49:02+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=package, strategy=default_fast, job=vps_b1d4c92e1b."
+    },
+    {
+      "time": "18:35:38",
+      "iso": "2026-12-08T18:35:38+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [a9soc_fpga / run_20261208_160249_ef9acc] @ qualify: Stage 'qualify' failed with exit code 1 (Error     [qualify-31112][02](suppressible): Primary clock BSD_MODE does not have SDC create_clock constraint.). Check vps_build/logs/06_qualify.log."
+    },
+    {
+      "time": "18:33:57",
+      "iso": "2026-12-08T18:33:57+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=wrap, strategy=default_fast, job=vps_9038588072."
+    },
+    {
+      "time": "18:33:56",
+      "iso": "2026-12-08T18:33:56+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 1 clk, 1 rst, 9 pins."
+    },
+    {
+      "time": "18:33:46",
+      "iso": "2026-12-08T18:33:46+08:00",
+      "level": "WARN",
+      "msg": "VPS Flow cancelled [a9soc_fpga / run_20261208_160249_ef9acc]."
+    },
+    {
+      "time": "18:33:42",
+      "iso": "2026-12-08T18:33:42+08:00",
+      "level": "WARN",
+      "msg": "Cancel requested for VPS build job vps_8f22048fbe."
+    },
+    {
+      "time": "18:33:21",
+      "iso": "2026-12-08T18:33:21+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=wrap, strategy=default_fast, job=vps_8f22048fbe."
+    },
+    {
+      "time": "18:33:20",
+      "iso": "2026-12-08T18:33:20+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 1 clk, 1 rst, 0 pins."
+    },
+    {
+      "time": "18:31:03",
+      "iso": "2026-12-08T18:31:03+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [a9soc_fpga / run_20261208_160249_ef9acc] @ part: Stage 'part' failed with exit code 1 (Fatal     [part-35047][02]: PLACER: Design has no instances under the TOP module.). Check vps_build/logs/07_part.log."
+    },
+    {
+      "time": "18:28:26",
+      "iso": "2026-12-08T18:28:26+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=wrap, strategy=default_fast, job=vps_c95f2de62a."
+    },
+    {
+      "time": "18:24:45",
+      "iso": "2026-12-08T18:24:45+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [a9soc_fpga / run_20261208_160249_ef9acc] @ qualify: Stage 'qualify' failed with exit code 1 (Error     [qualify-31113][02](suppressible): There were no clocks found in the design.). Check vps_build/logs/06_qualify.log."
+    },
+    {
+      "time": "18:22:00",
+      "iso": "2026-12-08T18:22:00+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=wrap, strategy=default_fast, job=vps_b2f3f217b9."
+    },
+    {
+      "time": "18:20:29",
+      "iso": "2026-12-08T18:20:29+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [a9soc_fpga / run_20261208_160249_ef9acc] @ condition: Stage 'condition' failed with exit code 1 (Error     [condition-67081][01](suppressible): <chip.u_core.u_periph.u_ahb_dev.u_rom.core_sram.douta> doesn't have initialization file and will be optimized). Check vps_build/logs/05_condition.log."
+    },
+    {
+      "time": "18:08:44",
+      "iso": "2026-12-08T18:08:44+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=package, strategy=default_fast, job=vps_492260e4c6."
+    },
+    {
+      "time": "18:06:55",
+      "iso": "2026-12-08T18:06:55+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [a9soc_fpga / run_20261208_160249_ef9acc] @ rtlc: Stage 'rtlc' failed with exit code 1 (Fatal     [RTLC-7137]: File /data/tools/a9soc/design/mipi/src/gen/mipi.v, Line 216: No binding exists for instance u_dwc_mipi - no entity named dwc_mipi was found. Please check the analysis logs if this module was analyzed correctly.). Check vps_build/logs/03_rtlc.log."
+    },
+    {
+      "time": "18:00:21",
+      "iso": "2026-12-08T18:00:21+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=wrap, strategy=default_fast, job=vps_5992011a60."
+    },
+    {
+      "time": "17:38:05",
+      "iso": "2026-12-08T17:38:05+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [a9soc_fpga / run_20261208_160249_ef9acc] @ rtlc: Stage 'rtlc' failed with exit code 1 (Fatal     [RTLC-7137]: File /data/tools/a9soc/design/mipi/src/gen/mipi.v, Line 216: No binding exists for instance u_dwc_mipi - no entity named dwc_mipi was found. Please check the analysis logs if this module was analyzed correctly.). Check vps_build/logs/03_rtlc.log."
+    },
+    {
+      "time": "17:35:29",
+      "iso": "2026-12-08T17:35:29+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_160249_ef9acc]: target=wrap, strategy=default_fast, job=vps_7ec1f57b4a."
+    },
+    {
+      "time": "17:35:29",
+      "iso": "2026-12-08T17:35:29+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 1 clk, 1 rst, 4 pins."
+    },
+    {
+      "time": "17:31:33",
+      "iso": "2026-12-08T17:31:33+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 3 clk, 2 rst, 2 pins."
+    },
+    {
+      "time": "17:31:22",
+      "iso": "2026-12-08T17:31:22+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 3 clk, 2 rst, 2 pins."
+    },
+    {
+      "time": "17:30:44",
+      "iso": "2026-12-08T17:30:44+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 3 clk, 2 rst, 2 pins."
+    },
+    {
+      "time": "17:27:17",
+      "iso": "2026-12-08T17:27:17+08:00",
+      "level": "WARN",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160249_ef9acc]: 3 clk, 2 rst, 1 pins."
+    },
+    {
+      "time": "17:05:36",
+      "iso": "2026-12-08T17:05:36+08:00",
+      "level": "INFO",
+      "msg": "Saved run constraints [a9soc_fpga / run_20261208_160151_05fb66]: 1 clk, 2 rst, 0 pins."
+    },
+    {
+      "time": "16:16:24",
+      "iso": "2026-12-08T16:16:24+08:00",
+      "level": "PASS",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_161102_97d840] verilator/elab: PASS (Verilator lint/elaboration passed (shimmed 121 blackbox(es)))."
+    },
+    {
+      "time": "16:12:13",
+      "iso": "2026-12-08T16:12:13+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_161102_97d840]: 1 dummy, post_check=PASS."
+    },
+    {
+      "time": "16:09:52",
+      "iso": "2026-12-08T16:09:52+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_160719_f74bfc] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "16:08:30",
+      "iso": "2026-12-08T16:08:30+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_160719_f74bfc]: 1 dummy, post_check=PASS."
+    },
+    {
+      "time": "16:05:50",
+      "iso": "2026-12-08T16:05:50+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_160418_fe6b0b] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "16:05:30",
+      "iso": "2026-12-08T16:05:30+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_160418_fe6b0b]: 1 dummy, post_check=PASS."
+    },
+    {
+      "time": "16:04:17",
+      "iso": "2026-12-08T16:04:17+08:00",
+      "level": "PASS",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_160249_ef9acc] verilator/elab: PASS (Verilator lint/elaboration passed (shimmed 20 blackbox(es)))."
+    },
+    {
+      "time": "16:03:32",
+      "iso": "2026-12-08T16:03:32+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_160249_ef9acc]: 44 dummy, post_check=PASS."
+    },
+    {
+      "time": "16:02:49",
+      "iso": "2026-12-08T16:02:49+08:00",
+      "level": "PASS",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_160151_05fb66] verilator/elab: PASS (Verilator lint/elaboration passed (shimmed 1 blackbox(es)))."
+    },
+    {
+      "time": "16:02:29",
+      "iso": "2026-12-08T16:02:29+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_160151_05fb66]: 47 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:55:57",
+      "iso": "2026-12-08T15:55:57+08:00",
+      "level": "PASS",
+      "msg": "VPS Flow completed [a9soc_fpga / run_20261208_153437_216595]: target=rdc_check."
+    },
+    {
+      "time": "15:54:49",
+      "iso": "2026-12-08T15:54:49+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [a9soc_fpga / run_20261208_153437_216595]: target=rdc_check, strategy=default_fast, job=vps_80413ad90a."
+    },
+    {
+      "time": "15:53:59",
+      "iso": "2026-12-08T15:53:59+08:00",
+      "level": "PASS",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_153437_216595] verilator/elab: PASS (Verilator lint/elaboration passed (shimmed 52 blackbox(es)))."
+    },
+    {
+      "time": "15:37:28",
+      "iso": "2026-12-08T15:37:28+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify error [run_20261208_153437_216595]: can't concat str to bytes"
+    },
+    {
+      "time": "15:35:28",
+      "iso": "2026-12-08T15:35:28+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_153437_216595]: 32 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:33:31",
+      "iso": "2026-12-08T15:33:31+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_152812_3c2e46] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "15:30:21",
+      "iso": "2026-12-08T15:30:21+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_152812_3c2e46] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "15:29:13",
+      "iso": "2026-12-08T15:29:13+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_152812_3c2e46]: 31 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:27:00",
+      "iso": "2026-12-08T15:27:00+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_152540_4b7185] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "15:26:42",
+      "iso": "2026-12-08T15:26:42+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_152540_4b7185]: 31 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:23:24",
+      "iso": "2026-12-08T15:23:24+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc_fpga / run_20261208_152204_b43c58] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "15:23:04",
+      "iso": "2026-12-08T15:23:04+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc_fpga / run_20261208_152204_b43c58]: 7 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:21:36",
+      "iso": "2026-12-08T15:21:36+08:00",
+      "level": "INFO",
+      "msg": "RTL project registered: a9soc_fpga (top=chip, files=2271, instances=4725, leaves=4222)."
+    },
+    {
+      "time": "15:12:20",
+      "iso": "2026-12-08T15:12:20+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc / run_20261208_150441_62f0d6] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "15:07:48",
+      "iso": "2026-12-08T15:07:48+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc / run_20261208_150441_62f0d6]: 1 dummy, post_check=PASS."
+    },
+    {
+      "time": "14:43:19",
+      "iso": "2026-12-08T14:43:19+08:00",
+      "level": "PASS",
+      "msg": "RTL verify [a9soc / run_20261208_144246_7e169f] verilator/elab: PASS (Verilator lint/elaboration passed (shimmed 5 blackbox(es)))."
+    },
+    {
+      "time": "14:43:10",
+      "iso": "2026-12-08T14:43:10+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc / run_20261208_144246_7e169f]: 18 dummy, post_check=PASS."
+    },
+    {
+      "time": "14:41:18",
+      "iso": "2026-12-08T14:41:18+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc / run_20261208_143103_ec29aa] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "14:31:39",
+      "iso": "2026-12-08T14:31:39+08:00",
+      "level": "ERROR",
+      "msg": "RTL verify [a9soc / run_20261208_143103_ec29aa] verilator/elab: FAIL (Verilator lint failed (rc=1))."
+    },
+    {
+      "time": "14:31:23",
+      "iso": "2026-12-08T14:31:23+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc / run_20261208_143103_ec29aa]: 18 dummy, post_check=PASS."
+    },
+    {
+      "time": "14:20:24",
+      "iso": "2026-12-08T14:20:24+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [a9soc / run_20261208_141954_c71bbe]: 7 dummy, post_check=PASS."
+    },
+    {
+      "time": "14:19:34",
+      "iso": "2026-12-08T14:19:34+08:00",
+      "level": "INFO",
+      "msg": "RTL project registered: a9soc (top=chip, files=4328, instances=4331, leaves=4071)."
+    },
+    {
+      "time": "14:18:01",
+      "iso": "2026-12-08T14:18:01+08:00",
+      "level": "PASS",
+      "msg": "RELEASE DONE [FB2]: local redrun 2026.2 exited, scheduler & board locks verified clear."
+    },
+    {
+      "time": "14:17:27",
+      "iso": "2026-12-08T14:17:27+08:00",
+      "level": "INFO",
+      "msg": "RELEASE START [FB2]: sending quit to local redrun 2026.2 and releasing 118 reservation."
+    },
+    {
+      "time": "13:32:58",
+      "iso": "2026-12-08T13:32:58+08:00",
+      "level": "PASS",
+      "msg": "CLOCK PERIOD DONE [FB2]: clk_core 62.5 MHz -> 50.0 MHz (20.0 ns, running=True)."
+    },
+    {
+      "time": "13:32:46",
+      "iso": "2026-12-08T13:32:46+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 50 MHz (20 ns)."
+    },
+    {
+      "time": "13:32:35",
+      "iso": "2026-12-08T13:32:35+08:00",
+      "level": "PASS",
+      "msg": "CLOCK PERIOD DONE [FB2]: clk_core 25.0 MHz -> 62.5 MHz (16.0 ns, running=True)."
+    },
+    {
+      "time": "13:32:23",
+      "iso": "2026-12-08T13:32:23+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 62.5 MHz (16 ns)."
+    },
+    {
+      "time": "13:31:45",
+      "iso": "2026-12-08T13:31:45+08:00",
+      "level": "ERROR",
+      "msg": "CLOCK PERIOD FAILED [FB2]: clk_core -> redrun clk_period failed on FB2: Failed to set clock period"
+    },
+    {
+      "time": "13:31:42",
+      "iso": "2026-12-08T13:31:42+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 62.5 MHz (16 ns)."
+    },
+    {
+      "time": "13:31:31",
+      "iso": "2026-12-08T13:31:31+08:00",
+      "level": "PASS",
+      "msg": "CLOCK PERIOD DONE [FB2]: clk_core 10.0 MHz -> 25.0 MHz (40.0 ns, running=True)."
+    },
+    {
+      "time": "13:31:19",
+      "iso": "2026-12-08T13:31:19+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 25 MHz (40 ns)."
+    },
+    {
+      "time": "13:31:09",
+      "iso": "2026-12-08T13:31:09+08:00",
+      "level": "PASS",
+      "msg": "CLOCK PERIOD DONE [FB2]: clk_core 50.0 MHz -> 10.0 MHz (100.0 ns, running=True)."
+    },
+    {
+      "time": "13:30:57",
+      "iso": "2026-12-08T13:30:57+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 10 MHz (100 ns)."
+    },
+    {
+      "time": "13:30:10",
+      "iso": "2026-12-08T13:30:10+08:00",
+      "level": "ERROR",
+      "msg": "RCM MASTER PLL FAILED [FB2]: redrun clk_master failed on FB2: Error in rcm set_master_clock_freq command."
+    },
+    {
+      "time": "13:30:07",
+      "iso": "2026-12-08T13:30:07+08:00",
+      "level": "INFO",
+      "msg": "RCM MASTER PLL [FB2]: configuring master clock -> 250 MHz."
+    },
+    {
+      "time": "13:30:07",
+      "iso": "2026-12-08T13:30:07+08:00",
+      "level": "PASS",
+      "msg": "CLOCK CONTROL DONE [FB2]: run (running=True)."
+    },
+    {
+      "time": "13:29:56",
+      "iso": "2026-12-08T13:29:56+08:00",
+      "level": "INFO",
+      "msg": "CLOCK CONTROL [FB2]: run."
+    },
+    {
+      "time": "13:29:56",
+      "iso": "2026-12-08T13:29:56+08:00",
+      "level": "PASS",
+      "msg": "CLOCK CONTROL DONE [FB2]: step clk_core x10 (running=False)."
+    },
+    {
+      "time": "13:29:45",
+      "iso": "2026-12-08T13:29:45+08:00",
+      "level": "INFO",
+      "msg": "CLOCK CONTROL [FB2]: step clk_core x10."
+    },
+    {
+      "time": "13:29:35",
+      "iso": "2026-12-08T13:29:35+08:00",
+      "level": "PASS",
+      "msg": "CLOCK CONTROL DONE [FB2]: stop (running=False)."
+    },
+    {
+      "time": "13:29:24",
+      "iso": "2026-12-08T13:29:24+08:00",
+      "level": "INFO",
+      "msg": "CLOCK CONTROL [FB2]: stop."
+    },
+    {
+      "time": "13:29:24",
+      "iso": "2026-12-08T13:29:24+08:00",
+      "level": "PASS",
+      "msg": "CLOCK PERIOD DONE [FB2]: clk_core 25.0 MHz -> 50.0 MHz (20.0 ns, running=True)."
+    },
+    {
+      "time": "13:29:12",
+      "iso": "2026-12-08T13:29:12+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 50 MHz (20 ns)."
+    },
+    {
+      "time": "13:29:02",
+      "iso": "2026-12-08T13:29:02+08:00",
+      "level": "PASS",
+      "msg": "CLOCK PERIOD DONE [FB2]: clk_core 50.0 MHz -> 25.0 MHz (40.0 ns, running=True)."
+    },
+    {
+      "time": "13:28:49",
+      "iso": "2026-12-08T13:28:49+08:00",
+      "level": "INFO",
+      "msg": "CLOCK PERIOD [FB2]: adjusting clk_core -> 25 MHz (40 ns)."
+    },
+    {
+      "time": "13:28:02",
+      "iso": "2026-12-08T13:28:02+08:00",
+      "level": "PASS",
+      "msg": "PROGRAM DONE [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz running via local VPS-2026.2 redrun (pid=2138501, rid=250335756, clocks=1)."
+    },
+    {
+      "time": "13:27:53",
+      "iso": "2026-12-08T13:27:53+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Starting clocks (run) and de-asserting RST..."
+    },
+    {
+      "time": "13:26:46",
+      "iso": "2026-12-08T13:26:46+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Downloading PDI bitstream (download -v)..."
+    },
+    {
+      "time": "13:26:36",
+      "iso": "2026-12-08T13:26:36+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure via reservation rid=250335756."
+    },
+    {
+      "time": "13:26:25",
+      "iso": "2026-12-08T13:26:25+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Acquired 118 redreserve rid=250335756 (job_id=5, clock_map={'LOC_CLK1': 'LOC_CLK3'}) for local VPS-2026.2 redrun."
+    },
+    {
+      "time": "13:26:24",
+      "iso": "2026-12-08T13:26:24+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88)."
+    },
+    {
+      "time": "13:25:49",
+      "iso": "2026-12-08T13:25:49+08:00",
+      "level": "PASS",
+      "msg": "RELEASE DONE [FB2]: local redrun 2026.2 exited, scheduler & board locks verified clear."
+    },
+    {
+      "time": "13:25:16",
+      "iso": "2026-12-08T13:25:16+08:00",
+      "level": "INFO",
+      "msg": "RELEASE START [FB2]: sending quit to local redrun 2026.2 and releasing 118 reservation."
+    },
+    {
+      "time": "13:15:27",
+      "iso": "2026-12-08T13:15:27+08:00",
+      "level": "PASS",
+      "msg": "RESET DONE [FB2]: RST asserted and de-asserted (verified De-assert)."
+    },
+    {
+      "time": "13:15:25",
+      "iso": "2026-12-08T13:15:25+08:00",
+      "level": "INFO",
+      "msg": "RESET START [FB2]: assert/deassert RST via local redrun 2026.2."
+    },
+    {
+      "time": "13:11:05",
+      "iso": "2026-12-08T13:11:05+08:00",
+      "level": "PASS",
+      "msg": "RESET DONE [FB2]: RST asserted and de-asserted (verified De-assert)."
+    },
+    {
+      "time": "13:11:02",
+      "iso": "2026-12-08T13:11:02+08:00",
+      "level": "INFO",
+      "msg": "RESET START [FB2]: assert/deassert RST via local redrun 2026.2."
+    },
+    {
+      "time": "13:10:43",
+      "iso": "2026-12-08T13:10:43+08:00",
+      "level": "PASS",
+      "msg": "PROGRAM DONE [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz running via local VPS-2026.2 redrun (pid=2128944, rid=250325346, clocks=1)."
+    },
+    {
+      "time": "13:10:34",
+      "iso": "2026-12-08T13:10:34+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Starting clocks (run) and de-asserting RST..."
+    },
+    {
+      "time": "13:09:27",
+      "iso": "2026-12-08T13:09:27+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Downloading PDI bitstream (download -v)..."
+    },
+    {
+      "time": "13:09:16",
+      "iso": "2026-12-08T13:09:16+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure via reservation rid=250325346."
+    },
+    {
+      "time": "13:09:04",
+      "iso": "2026-12-08T13:09:04+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Acquired 118 redreserve rid=250325346 (job_id=5, clock_map={'LOC_CLK1': 'LOC_CLK3'}) for local VPS-2026.2 redrun."
+    },
+    {
+      "time": "13:09:01",
+      "iso": "2026-12-08T13:09:01+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d)."
+    },
+    {
+      "time": "13:07:58",
+      "iso": "2026-12-08T13:07:58+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\ndrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.\r\nInfo      [redrun-22009]: Acquiring License...\r\nInfo      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.\r\n@redrun> source web_program.tcl\r\nWEB_STAGE:configure\r\nInfo      [redrun-24276]: Message with ID '24486' suppressed.\r\nInfo      [redrun-22000]: Reservation clock map sent\r\nInfo      [redrun-22000]: Reservation motherboard index sent\r\nError     [redrun-22078]: File '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/profpga_temp.cfg' does not exist.\r\nWEB_ERROR:configure:Failed to set the configuration file\r\n@redrun> "
+    },
+    {
+      "time": "13:07:54",
+      "iso": "2026-12-08T13:07:54+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure via reservation rid=250324526."
+    },
+    {
+      "time": "13:07:42",
+      "iso": "2026-12-08T13:07:42+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Acquired 118 redreserve rid=250324526 (job_id=5, clock_map={'LOC_CLK1': 'LOC_CLK3'}) for local VPS-2026.2 redrun."
+    },
+    {
+      "time": "13:07:40",
+      "iso": "2026-12-08T13:07:40+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf)."
+    },
+    {
+      "time": "13:05:18",
+      "iso": "2026-12-08T13:05:18+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\n.\r\nWarning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.\r\nInfo      [redrun-22009]: Acquiring License...\r\nInfo      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.\r\n@redrun> source web_program.tcl\r\nWEB_STAGE:configure\r\nInfo      [redrun-24276]: Message with ID '24486' suppressed.\r\nError     [redrun-22200]: Error while verifying system consistency for the provided config file. Refer to logs /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130513_job_39e058ece9/redrt.out/logs/profpgacs_redsm_*.log for more details.\r\nWEB_ERROR:configure:Failed to set the configuration file\r\n@redrun> "
+    },
+    {
+      "time": "13:05:15",
+      "iso": "2026-12-08T13:05:15+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure via reservation rid=250323051."
+    },
+    {
+      "time": "13:05:14",
+      "iso": "2026-12-08T13:05:14+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Acquired 118 redreserve rid=250323051 (job_id=5, clock_map={'LOC_CLK1': 'LOC_CLK3'}) for local VPS-2026.2 redrun."
+    },
+    {
+      "time": "13:05:13",
+      "iso": "2026-12-08T13:05:13+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130513_job_39e058ece9)."
+    },
+    {
+      "time": "11:39:44",
+      "iso": "2026-12-08T11:39:44+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\n\r\n\r\n +-----------------------------------------------------------------------------------+\r\n +----------------                                                     --------------+\r\n +----------------                 RUNTIME EVENTS RECORD               --------------+\r\n +----------------                                                     --------------+\r\n +-----------------------------------------------------------------------------------+\r\n\r\nInfo      [redrun-22000]: Retrieved all detected endpoints.\r\n\t\tFor all detected endpoints information. Please refer: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redrt.out/logs/hal/hal_redrun_2095628_diag_*.log\r\nWEB_ERROR:download:Infrastructure errors are detected post downloading bitstreams.\r\n@redrun> "
+    },
+    {
+      "time": "11:36:58",
+      "iso": "2026-12-08T11:36:58+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Downloading PDI bitstream (download -v)..."
+    },
+    {
+      "time": "11:36:55",
+      "iso": "2026-12-08T11:36:55+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:36:44",
+      "iso": "2026-12-08T11:36:44+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg (MB-CS-4M-R1 @ 10.11.42.117:53537)."
+    },
+    {
+      "time": "11:36:41",
+      "iso": "2026-12-08T11:36:41+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e)."
+    },
+    {
+      "time": "11:36:06",
+      "iso": "2026-12-08T11:36:06+08:00",
+      "level": "PASS",
+      "msg": "FORCE CLEANUP DONE [FB2]: Job #5 cleared; FB2 is now AVAILABLE."
+    },
+    {
+      "time": "11:36:04",
+      "iso": "2026-12-08T11:36:04+08:00",
+      "level": "WARN",
+      "msg": "FORCE CLEANUP START [FB2]: killing board Job #5 (yang.su@fpga01, resources=['Fb2', 'Clk6', 'Sync6'])."
+    },
+    {
+      "time": "11:27:32",
+      "iso": "2026-12-08T11:27:32+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Downloading PDI bitstream (download -v)..."
+    },
+    {
+      "time": "11:27:29",
+      "iso": "2026-12-08T11:27:29+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:27:16",
+      "iso": "2026-12-08T11:27:16+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg (MB-CS-4M-R1 @ 10.11.42.117:53537)."
+    },
+    {
+      "time": "11:27:12",
+      "iso": "2026-12-08T11:27:12+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3)."
+    },
+    {
+      "time": "11:26:28",
+      "iso": "2026-12-08T11:26:28+08:00",
+      "level": "PASS",
+      "msg": "FORCE CLEANUP DONE [FB2]: Job #5 cleared; FB2 is now AVAILABLE."
+    },
+    {
+      "time": "11:26:26",
+      "iso": "2026-12-08T11:26:26+08:00",
+      "level": "WARN",
+      "msg": "FORCE CLEANUP START [FB2]: killing board Job #5 (yang.su@fpga01, resources=['Fb2', 'Clk6', 'Sync6'])."
+    },
+    {
+      "time": "11:21:08",
+      "iso": "2026-12-08T11:21:08+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\n0.Fb2'.\r\nInfo [2026-12-08_11:20:51] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.\r\nInfo [2026-12-08_11:20:52] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...\r\nInfo [2026-12-08_11:20:53] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...\r\nError     [redrun-22200]: Error while initializing arbitrator.\r\nError     [redrun-22200]: Failed to initialize arbitrator on session manager.\r\nError     [redrun-22200]: Error while initializing arbitrator.\r\nError     [redrun-22200]: Error while initializing hardware after downloading bitstreams\r\nError     [redrun-22200]: Error while removing bitstreams.\r\nInfo      [redrun-22000]: Closing Hardware Communication Server for profpga_cs...\r\nWEB_ERROR:download:Error while downloading bitstreams.\r\n@redrun> "
+    },
+    {
+      "time": "11:20:13",
+      "iso": "2026-12-08T11:20:13+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Downloading PDI bitstream (download -v)..."
+    },
+    {
+      "time": "11:20:08",
+      "iso": "2026-12-08T11:20:08+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:19:57",
+      "iso": "2026-12-08T11:19:57+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg (MB-CS-4M-R1 @ 10.11.42.117:53537)."
+    },
+    {
+      "time": "11:19:52",
+      "iso": "2026-12-08T11:19:52+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b)."
+    },
+    {
+      "time": "11:14:17",
+      "iso": "2026-12-08T11:14:17+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\nROFPGA_CS_HOME set to '/data/tools/PROFPGA_CS-2026.2/profpga_cs'.\r\nInfo      [redrun-22009]: Acquiring License...\r\nInfo      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.\r\n@redrun> source web_program.tcl\r\nWEB_STAGE:configure\r\nInfo      [redrun-24276]: Message with ID '24486' suppressed.\r\nWarning   [redrun-22030]: Reservation software is disabled, compile configuration will be used to connect with the hardware.\r\nError     [redrun-22200]: Error while verifying system compatibility for the provided config file. Refer to logs /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111401_job_5f7f6ad187/redrt.out/logs/profpgacs_redsm_*.log for more details.\r\nWEB_ERROR:configure:Failed to set the configuration file\r\n@redrun> "
+    },
+    {
+      "time": "11:14:14",
+      "iso": "2026-12-08T11:14:14+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:14:02",
+      "iso": "2026-12-08T11:14:02+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg -> 10.11.42.117:53537."
+    },
+    {
+      "time": "11:14:01",
+      "iso": "2026-12-08T11:14:01+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_111401_job_5f7f6ad187)."
+    },
+    {
+      "time": "11:11:56",
+      "iso": "2026-12-08T11:11:56+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\n      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.\r\n@redrun> source web_program.tcl\r\nWEB_STAGE:configure\r\nInfo      [redrun-24276]: Message with ID '24486' suppressed.\r\nInfo      [redrun-22000]: Acquiring reservation through scheduler...\r\nWarning   [redrun-81519]: The version of redreserve is newer than the version of redreserve-server. Either change your REDRESERVE_HOST to point to a newer server, or set RED_REDRESERVE_HOME to a RED_HOME whose version is '2025.3_1' or earlier.\r\nInternal Error [redrun-81426]: (RedSchedReservations.py:7998): 'RESERVE' failed: [Errno -2] Name or service not known.\r\nError     [redrun-28570]: Failed to make reservation via job scheduler.\r\nWEB_ERROR:configure:Failed to set the configuration file\r\n@redrun> "
+    },
+    {
+      "time": "11:11:34",
+      "iso": "2026-12-08T11:11:34+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:11:23",
+      "iso": "2026-12-08T11:11:23+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg -> 10.11.42.117:53537."
+    },
+    {
+      "time": "11:11:20",
+      "iso": "2026-12-08T11:11:20+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_111120_job_50b6f10c75)."
+    },
+    {
+      "time": "11:09:34",
+      "iso": "2026-12-08T11:09:34+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\nred/python/lib/python3.10/runpy.py\", line 196, in _run_module_as_main\r\n    return _run_code(code, main_globals, None,\r\n  File \"/data/tools/VPS-2026.2/shared/python/lib/python3.10/runpy.py\", line 86, in _run_code\r\n    exec(code, run_globals)\r\n  File \"/bata/redeng/bnr/Jenkins/red22-rel-2026x/src/runtime/redsched/RedSchedClient.py\", line 28, in <module>\r\n  File \"/bata/redeng/bnr/Jenkins/red22-rel-2026x/src/runtime/redsched/RedJobs.py\", line 16, in <module>\r\n  File \"/bata/redeng/bnr/Jenkins/red22-rel-2026x/src/runtime/redsched/RedSchedMonitor.py\", line 24, in <module>\r\nImportError: libOpenGL.so.0: cannot open shared object file: No such file or directory\r\nError     [redrun-28570]: Failed to make reservation via job scheduler.\r\nWEB_ERROR:configure:Failed to set the configuration file\r\n@redrun> "
+    },
+    {
+      "time": "11:09:32",
+      "iso": "2026-12-08T11:09:32+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:09:30",
+      "iso": "2026-12-08T11:09:30+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg -> 10.11.42.117:53537."
+    },
+    {
+      "time": "11:09:27",
+      "iso": "2026-12-08T11:09:27+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_110927_job_bdbe1097ae)."
+    },
+    {
+      "time": "11:07:58",
+      "iso": "2026-12-08T11:07:58+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Local redrun 2026.2 programming failed:\nronment $RED_HOME set to '/data/tools/VPS-2026.2'.\r\nWarning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay'.\r\nWarning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/data/tools/PROFPGA_CS-2026.2/profpga_cs'.\r\nInfo      [redrun-22009]: Acquiring License...\r\nInfo      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.\r\n@redrun> source web_program.tcl\r\nWEB_STAGE:configure\r\nInfo      [redrun-24276]: Message with ID '24486' suppressed.\r\nError     [redrun-22200]: Configuration Failed. Please set correct 'REDRESERVE_HOST'\r\nWEB_ERROR:configure:Failed to set the configuration file\r\n@redrun> "
+    },
+    {
+      "time": "11:07:56",
+      "iso": "2026-12-08T11:07:56+08:00",
+      "level": "INFO",
+      "msg": "[FB2] redrun 2026.2 configure -cfg redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg (10.11.42.117)."
+    },
+    {
+      "time": "11:07:54",
+      "iso": "2026-12-08T11:07:54+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg -> 10.11.42.117:53537."
+    },
+    {
+      "time": "11:07:51",
+      "iso": "2026-12-08T11:07:51+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_110751_job_fbe3fd4083)."
+    },
+    {
+      "time": "11:06:31",
+      "iso": "2026-12-08T11:06:31+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: Timed out waiting for local redrun 2026.2 @redrun> prompt:\nrun-22014]: Using VPS package library from environment $RED_HOME set to '/data/tools/VPS-2026.2'.\r\nWarning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay'.\r\nWarning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/data/tools/PROFPGA_CS-2026.2/profpga_cs'.\r\nInfo      [redrun-22009]: Acquiring License...\r\nInfo      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.\r\n\u001b[1;39;49m@redrun\u001b[0m> "
+    },
+    {
+      "time": "11:05:29",
+      "iso": "2026-12-08T11:05:29+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked VPS 2026.2 archive locally on fpga01; patched alt_FB2_minimal_hardware.red22.cfg -> 10.11.42.117:53537."
+    },
+    {
+      "time": "11:05:28",
+      "iso": "2026-12-08T11:05:28+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_110528_job_d18f578e10)."
+    },
+    {
+      "time": "11:05:27",
+      "iso": "2026-12-08T11:05:27+08:00",
+      "level": "PASS",
+      "msg": "Packaged VPS outputs [run_20261207_155237_4852e9] -> SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz (5801417 B), pushed_to_repo=True."
+    },
+    {
+      "time": "11:05:27",
+      "iso": "2026-12-08T11:05:27+08:00",
+      "level": "INFO",
+      "msg": "Uploaded archive SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz (5801417 bytes) to 118:/home/nuc/fpga_bitfile/yang.su/web_uploads/20261208_110523_SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz."
+    },
+    {
+      "time": "10:53:18",
+      "iso": "2026-12-08T10:53:18+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: --------\nCount  Type            Message ID          Summary                                                         \n----------------------------------------------------------------------------------------------------\n1      Fatal           redrun-22176        Incompatible Redcomp and runtime version.                       \n----------------------------------------------------------------------------------------------------\n\nRedrun finished with: \n      1 Fatal Error\n\u001bknuc@vhost2:~/fpga_bitfile/yang.su/web_runs/FB2_20261208_105206_job_80f7d58908\u001b\\[nuc@vhost2 FB2_20261208_105206_job_80f7d58908]$"
+    },
+    {
+      "time": "10:52:11",
+      "iso": "2026-12-08T10:52:11+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz and patched motherboard IP 10.11.42.117."
+    },
+    {
+      "time": "10:52:06",
+      "iso": "2026-12-08T10:52:06+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_105206_job_80f7d58908)."
+    },
+    {
+      "time": "10:51:59",
+      "iso": "2026-12-08T10:51:59+08:00",
+      "level": "PASS",
+      "msg": "Packaged VPS outputs [run_20261207_155237_4852e9] -> SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz (5801417 B), pushed_to_repo=True."
+    },
+    {
+      "time": "10:51:59",
+      "iso": "2026-12-08T10:51:59+08:00",
+      "level": "INFO",
+      "msg": "Uploaded archive SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz (5801417 bytes) to 118:/home/nuc/fpga_bitfile/yang.su/web_uploads/20261208_105135_SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz."
+    },
+    {
+      "time": "10:46:56",
+      "iso": "2026-12-08T10:46:56+08:00",
+      "level": "ERROR",
+      "msg": "PROGRAM FAILED [FB2]: --------\nCount  Type            Message ID          Summary                                                         \n----------------------------------------------------------------------------------------------------\n1      Fatal           redrun-22176        Incompatible Redcomp and runtime version.                       \n----------------------------------------------------------------------------------------------------\n\nRedrun finished with: \n      1 Fatal Error\n\u001bknuc@vhost2:~/fpga_bitfile/yang.su/web_runs/FB2_20261208_104539_job_f3cb7d2e1f\u001b\\[nuc@vhost2 FB2_20261208_104539_job_f3cb7d2e1f]$"
+    },
+    {
+      "time": "10:45:47",
+      "iso": "2026-12-08T10:45:47+08:00",
+      "level": "INFO",
+      "msg": "[FB2] Unpacked SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz and patched motherboard IP 10.11.42.117."
+    },
+    {
+      "time": "10:45:39",
+      "iso": "2026-12-08T10:45:39+08:00",
+      "level": "INFO",
+      "msg": "PROGRAM START [FB2]: SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz -> RA0_MB0_FB2 (work_dir=/home/nuc/fpga_bitfile/yang.su/web_runs/FB2_20261208_104539_job_f3cb7d2e1f)."
+    },
+    {
+      "time": "10:44:58",
+      "iso": "2026-12-08T10:44:58+08:00",
+      "level": "PASS",
+      "msg": "Packaged VPS outputs [run_20261207_155237_4852e9] -> SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz (25716 B), pushed_to_repo=True."
+    },
+    {
+      "time": "10:44:58",
+      "iso": "2026-12-08T10:44:58+08:00",
+      "level": "INFO",
+      "msg": "Uploaded archive SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz (25716 bytes) to 118:/home/nuc/fpga_bitfile/yang.su/web_uploads/20261208_104442_SOC2_run_20261207_155237_4852e9_redcomp.out.tar.gz."
+    },
+    {
+      "time": "10:20:00",
+      "iso": "2026-12-08T10:20:00+08:00",
+      "level": "PASS",
+      "msg": "STALE CLEANUP DONE [FB1]: Job #4 cleared; FB1 is now AVAILABLE."
+    },
+    {
+      "time": "10:19:51",
+      "iso": "2026-12-08T10:19:51+08:00",
+      "level": "INFO",
+      "msg": "STALE CLEANUP START [FB1]: killing board Job #4 (nuc@vhost2, resources=['Fb1', 'Clk3', 'Sync3'])."
+    },
+    {
+      "time": "10:19:38",
+      "iso": "2026-12-08T10:19:38+08:00",
+      "level": "PASS",
+      "msg": "FORCE CLEANUP DONE [FB2]: Job #5 cleared; FB2 is now AVAILABLE."
+    },
+    {
+      "time": "10:19:36",
+      "iso": "2026-12-08T10:19:36+08:00",
+      "level": "WARN",
+      "msg": "FORCE CLEANUP START [FB2]: killing board Job #5 (xinjie.xie@fpga2, resources=['Fb2', 'Clk0', 'Sync0'])."
+    },
+    {
+      "time": "18:09:29",
+      "iso": "2026-12-07T18:09:29+08:00",
+      "level": "PASS",
+      "msg": "Attached build artifacts [run_20261207_155237_4852e9]: status=pdi_ready."
+    },
+    {
+      "time": "18:06:42",
+      "iso": "2026-12-07T18:06:42+08:00",
+      "level": "PASS",
+      "msg": "VPS Flow completed [SOC2 / run_20261207_155237_4852e9]: PDI=RA0_MB0_FA1.pdi."
+    },
+    {
+      "time": "16:00:14",
+      "iso": "2026-12-07T16:00:14+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [SOC2 / run_20261207_155237_4852e9]: target=package, strategy=default_fast, job=vps_c072a08c80."
+    },
+    {
+      "time": "15:58:34",
+      "iso": "2026-12-07T15:58:34+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [SOC2 / run_20261207_155237_4852e9] @ spnr: Stage 'spnr' failed with exit code 1. Check vps_build/logs/13_spnr.log."
+    },
+    {
+      "time": "15:57:04",
+      "iso": "2026-12-07T15:57:04+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [SOC2 / run_20261207_155237_4852e9]: target=package, strategy=default_fast, job=vps_d370a58d15."
+    },
+    {
+      "time": "15:55:25",
+      "iso": "2026-12-07T15:55:25+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [SOC2 / run_20261207_155237_4852e9] @ qualify: Stage 'qualify' failed with exit code 1 (Error     [qualify-31291][01](suppressible): SDC clock <clk_io> does not reach any clock pin in the design.). Check vps_build/logs/06_qualify.log."
+    },
+    {
+      "time": "15:52:37",
+      "iso": "2026-12-07T15:52:37+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [SOC2 / run_20261207_155237_4852e9]: target=package, strategy=default_fast, job=vps_7491b7fd01."
+    },
+    {
+      "time": "15:52:37",
+      "iso": "2026-12-07T15:52:37+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [SOC2 / run_20261207_155237_4852e9]: 3 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:52:37",
+      "iso": "2026-12-07T15:52:37+08:00",
+      "level": "INFO",
+      "msg": "Saved constraints [SOC2]: 2 clk, 1 rst, 18 pins."
+    },
+    {
+      "time": "15:50:25",
+      "iso": "2026-12-07T15:50:25+08:00",
+      "level": "WARN",
+      "msg": "Saved constraints [SOC2]: 2 clk, 1 rst, 18 pins."
+    },
+    {
+      "time": "15:47:23",
+      "iso": "2026-12-07T15:47:23+08:00",
+      "level": "ERROR",
+      "msg": "VPS Flow failed [SOC2 / run_20261207_154434_c5d521] @ qualify: Stage 'qualify' failed with exit code 1. Check vps_build/logs/06_qualify.log."
+    },
+    {
+      "time": "15:44:35",
+      "iso": "2026-12-07T15:44:35+08:00",
+      "level": "INFO",
+      "msg": "VPS Flow build started [SOC2 / run_20261207_154434_c5d521]: target=package, strategy=default_fast, job=vps_6183cc19ec."
+    },
+    {
+      "time": "15:44:35",
+      "iso": "2026-12-07T15:44:35+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [SOC2 / run_20261207_154434_c5d521]: 3 dummy, post_check=PASS."
+    },
+    {
+      "time": "15:44:34",
+      "iso": "2026-12-07T15:44:34+08:00",
+      "level": "INFO",
+      "msg": "Saved constraints [SOC2]: 2 clk, 1 rst, 1 pins."
+    },
+    {
+      "time": "15:43:51",
+      "iso": "2026-12-07T15:43:51+08:00",
+      "level": "INFO",
+      "msg": "Saved constraints [SOC2]: 2 clk, 1 rst, 1 pins."
+    },
+    {
+      "time": "15:15:02",
+      "iso": "2026-12-07T15:15:02+08:00",
+      "level": "INFO",
+      "msg": "Saved constraints [SOC2]: 2 clk, 1 rst, 1 pins."
+    },
+    {
+      "time": "14:39:31",
+      "iso": "2026-12-07T14:39:31+08:00",
+      "level": "PASS",
+      "msg": "RTL workspace generated [SOC2 / run_20261207_143931_8b18bf]: 3 dummy, post_check=PASS."
+    },
+    {
+      "time": "14:33:36",
+      "iso": "2026-12-07T14:33:36+08:00",
+      "level": "INFO",
+      "msg": "RTL project registered: SOC2 (top=soc2_top, leaves=11)."
+    },
+    {
+      "time": "16:09:40",
+      "iso": "2026-12-04T16:09:40+08:00",
+      "level": "INFO",
+      "msg": "FPGA Control backend initialized (live bridge to fpga-118)."
+    }
+  ]
+}

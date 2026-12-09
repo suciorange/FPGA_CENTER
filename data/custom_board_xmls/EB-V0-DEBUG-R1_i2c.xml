@@ -1,0 +1,9 @@
+<BOARD
+  name="EB-V0-DEBUG-R1"
+>
+  <I2C_TREE>
+    <SUBNET>
+      <DEVICE   name="IDPROM"  address="0x50" ictype="m24c02"   mandatory="true"  />    
+    </SUBNET>
+  </I2C_TREE>
+</BOARD>

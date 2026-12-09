@@ -1,0 +1,9 @@
+22 serialization::archive 19 0 0 1 1 1 1 32 RedRTLDBLite::NetlistDesignScope 1 0
+0 0 0 0 0 3 4 1 0
+1 8 soc2_top 0 0 0 2 0 0 0 4
+2 8 clk_core 7 33 RedRTLDBLite::NetlistScalarObject 1 0
+3 1 0
+4 9 4 2 4
+5 6 clk_io 7
+6
+7 9 4 5 0 0 0 0

@@ -1,0 +1,105 @@
+11:05:29: #####################################################################
+#    Veloce Prototyping System
+#    redsm
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+11:05:29: Unix Server: Listening through file 'redrt.out/redsm/outputs/unSF'
+11:05:29: TCP Server: Listening on port '53534'
+11:05:29: : Trace     [redsm-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+
+11:05:29: : Trace     [redsm-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+
+11:05:29: : Trace     [redsm-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+
+11:05:29: : Trace     [redsm-unk  ]: : All FPGAs PCIeEnabled = true
+
+11:05:29: : Trace     [redsm-unk  ]: : Loaded 14 valid event IDs from db.
+
+11:05:29: : Trace     [redsm-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+
+11:05:29: : Trace     [redsm-unk  ]: : No memory cluster information in wrap database for compile_dir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110528_job_d18f578e10/redcomp.out
+
+11:05:29: : Trace     [redsm-unk  ]: : Mig cluster is present 0
+
+Info      [redsm-28500][01]: VPS runtime session started.
+11:05:29: Unix Server: Listening through file 'redrt.out/redsm/outputs/unSF'
+11:05:29: Unix Server: Packet(ID: 97) received from Unix client. Packet data: 
+11:05:29: : Platform handle absent.
+11:05:29: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22009 Acquiring License...
+Info      [redsm-22009][03]: Acquiring License...
+11:05:29: : Trace     [redsm-unk  ]: : No licenses needs to be checked out from wrap db.
+
+11:05:29: Unix Server: Sending packet(ID: 98) to Unix client. Packet data: 
+11:05:29: Unix Server: Packet(ID: 118) received from Unix client. Packet data: 
+11:05:29: : Platform handle absent.
+11:05:29: : Trace     [redsm-unk  ]: : Instantiating SMPlatform
+
+
+11:05:29: : Trace     [redsm-unk  ]: : Instantiating SkywalkerPlatform
+
+
+11:05:29: : Trace     [redsm-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/libruntime_apps.so]
+
+11:05:29: : Trace     [redsm-unk  ]: : dlopen successful
+
+11:05:29: : Trace     [redsm-unk  ]: : Successfully initialised symbol table for apps library.
+
+11:05:29: : Trace     [redsm-unk  ]: : Object of RedRuntimeApps.
+
+11:05:29: : Trace     [redsm-unk  ]: : Info: HAL library is giving preference to RPATH
+
+11:05:29: Unix Server: Sending packet(ID: 119) to Unix client. Packet data: 
+11:05:29: Unix Server: Packet(ID: 120) received from Unix client. Packet data: 
+11:05:29: Unix Server: Sending packet(ID: 44) to Unix client. Packet data: 1
+11:05:29: Unix Server: Sending packet(ID: 121) to Unix client. Packet data: 
+11:05:29: Unix Server: Packet(ID: 45) received from Unix client. Packet data: 
+11:05:29: Unix Server: Packet(ID: 12) received from Unix client. Packet data: -pid 2083119 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110528_job_d18f578e10/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110528_job_d18f578e10/redrt.out
+11:05:29: : Registering client
+11:05:29: : Client is registered on unix socket
+11:05:29: : Client name redrun and pid 2083119
+11:05:29: Unix Server: Sending packet(ID: 13) to Unix client. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110528_job_d18f578e10/redcomp.out
+11:05:29: Unix Server: Packet(ID: 24) received from Unix client. Packet data: 
+11:05:29: Unix Server: Sending packet(ID: 86) to Unix client. Packet data: 0
+11:05:29: Unix Server: Sending packet(ID: 25) to Unix client. Packet data: 0
+11:05:29: Unix Server: Packet(ID: 26) received from Unix client. Packet data: 
+11:05:29: Unix Server: Sending packet(ID: 27) to Unix client. Packet data: 1
+11:06:29: Unix Server: Packet(ID: 4) received from Unix client. Packet data: 
+11:06:29: : Marking exit in progress... 139828968552192
+11:06:29: Unix Server: Sending packet(ID: 5) to Unix client. Packet data: 
+11:06:29: : Trace     [redsm-unk  ]: : Cannot close arbitrator because redarb process is not running.
+
+11:06:29: : Resetting exit status 139828968552192
+11:06:29: : Connected client name [redrun], hostname [fpga01], pid [2083119]
+11:06:29: : No. of active connections [1]
+11:06:29: : Waiting for the clients to exit, attempts exhausted [0]
+11:06:30: : Marking exit in progress... 139829112379264
+Info      [redsm-28512][01]: Cleaning session manager database...
+
+11:06:31: PSTAT:     62.39s |         0.45s |           0.43s |     372 +     345 MB |     35 +     29 MB |   45.99 |               62.39s | <Perfstat initiated in session manager.>
+11:06:31: ===============================================================
+redsm runtime statistics:
+-- Memory usage : virtual memory size       = 372.184 MB
+                : peak virtual memory size  = 436.184 MB
+                : resident set size         = 35.4922 MB
+                : peak resident set size    = 35.4922 MB
+-- Process time : Wall time                 = 62.3856 second(s)
+                : CPU time                  = 0.45 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redsm finished with: 
+      3 Info Messages
+11:06:31: PSTAT:     62.39s |         0.45s |           0.43s |     372 +     345 MB |     35 +     29 MB |   45.99 |               62.39s | <redsm/end>

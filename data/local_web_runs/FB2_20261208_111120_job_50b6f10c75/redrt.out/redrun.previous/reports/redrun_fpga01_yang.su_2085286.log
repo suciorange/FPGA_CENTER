@@ -1,0 +1,48 @@
+#####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/data/tools/VPS-2026.2'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/data/tools/PROFPGA_CS-2026.2/profpga_cs'.
+Info      [redrun-22009]: Acquiring License...
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+Info      [redrun-22000]: Acquiring reservation through scheduler...
+Warning   [redrun-81519]: The version of redreserve is newer than the version of redreserve-server. Either change your REDRESERVE_HOST to point to a newer server, or set RED_REDRESERVE_HOME to a RED_HOME whose version is '2025.3_1' or earlier.
+Internal Error [redrun-81426]: (RedSchedReservations.py:7998): 'RESERVE' failed: [Errno -2] Name or service not known.
+Error     [redrun-28570]: Failed to make reservation via job scheduler.
+WEB_ERROR:configure:Failed to set the configuration file
+===============================================================
+redrun runtime statistics:
+-- Memory usage : virtual memory size       = 223.129 MB
+                : peak virtual memory size  = 287.129 MB
+                : resident set size         = 39.6992 MB
+                : peak resident set size    = 39.6992 MB
+-- Process time : Wall time                 = 33.1378 second(s)
+                : CPU time                  = 0.57 second(s)
+===============================================================
+Info      [redrun-20008]: Cleaning up ...
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+1      Warning         redrun-24060        Executable path not found.                                      
+2      Warning         redrun-24217        VPS package override warning.                                   
+1      Error           redrun-28570        Failure in job reservation.                                     
+----------------------------------------------------------------------------------------------------
+
+Redrun finished with: 
+      10 Info Messages, 3 Warnings, 1 Error

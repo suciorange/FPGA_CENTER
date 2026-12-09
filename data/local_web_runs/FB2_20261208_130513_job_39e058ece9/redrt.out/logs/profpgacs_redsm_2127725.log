@@ -1,0 +1,8 @@
+Info [2026-12-08_13:05:15] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130513_job_39e058ece9/redcomp.out/outputs/minimal_hardware.red22.cfg
+Error [2026-12-08_13:05:15] [profpgacs]:Unable to find 'EB-V0-DEBUG-R1.xml' in known locations
+Error [2026-12-08_13:05:15] [profpgacs]:Failed to read XML data for extension 'RA0_MB0_FA1_DEBUG' of type 'EB-V0-DEBUG-R1': File with given name doesn't exist. (EInexistingFile)
+Error [2026-12-08_13:05:15] [profpgacs]:Failed to read XML data for the extensions of the FPGA module 'rack_0.motherboard_0.Fa1': File with given name doesn't exist. (EInexistingFile)
+Error [2026-12-08_13:05:15] [profpgacs]:Failed to read board data of fpga modules of the motherboard 'motherboard_0'.
+Error [2026-12-08_13:05:15] [profpgacs]:Failed to read board data of the motherboard 'rack_0.motherboard_0'. Error: File with given name doesn't exist. (EInexistingFile)
+Error [2026-12-08_13:05:15] [profpgacs]:Failed to read board files for one or more boards. Error: File with given name doesn't exist. (EInexistingFile)
+Error [2026-12-08_13:05:15] [profpgacs]:Failed to parse config from '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130513_job_39e058ece9/redcomp.out/outputs/minimal_hardware.red22.cfg': File with given name doesn't exist. (EInexistingFile)

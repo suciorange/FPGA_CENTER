@@ -1,0 +1,4 @@
+Log opened
+Info: [2026-12-08_11:14:14] LibProfpgaCS handle created for pid:2086415
+Error: [2026-12-08_11:14:15] Failed to check compatibility for file /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111401_job_5f7f6ad187/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg. Error: Motherboard object is incomplete. (EInvalidMotherboard)
+Calling destructor. Instance count: 0

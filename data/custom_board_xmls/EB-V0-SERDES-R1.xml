@@ -1,0 +1,41 @@
+
+<BOARD
+  name = "EB-V0-SERDES-R1"
+  type = "EB"
+  size = "A1A1"
+  revision_high ="1"
+ revision_low ="0"
+  vendor ="Aowei"
+  order_code ="298370"
+  board_status ="active"
+  product ="Aowei proFPGA CS serdes brd"
+  description ="Serdes Board"
+  idprom_version = "2"
+  provides_pvio = "0"
+  is_interconnection_board = "0"
+  >
+  <CONNECTORS>
+    <BA1V0>
+      <VOLTAGE 
+        min_voltage = "1200"
+        def_voltage = "1200"
+        max_voltage = "1200"
+      />
+      <LATENCY
+        io_max_latency = "0"
+        io_min_latency = "0"
+        mgt_rx_max_latency = "0"
+        mgt_rx_min_latency = "0"
+        mgt_tx_max_latency = "0"
+        mgt_tx_min_latency = "0"
+      />
+      <SIGNAL_QUANTITY
+        clkio_quantity = "5"
+        io_quantity = "89"
+        mgt_rx_lanes = "0"
+        mgt_tx_lanes = "0"
+      />
+    </BA1V0>
+  </CONNECTORS>
+</BOARD>
+

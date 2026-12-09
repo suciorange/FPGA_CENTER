@@ -1,0 +1,177 @@
+
+# Infrastructure settings
+add_station -name "FPGA_XGMAC_FREERUN_200M" -clock {"FPGA_XGMAC_FREERUN_200M"} -width 1024 -depth 4096
+add_station -name "PAD_OSC_XIN" -clock {"PAD_OSC_XIN"} -width 512 -depth 1024
+
+
+
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxbyteisaligned} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxbyteisaligned} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxbyteisaligned} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxbyteisaligned} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxcommadet} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxcommadet} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxcommadet} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxcommadet} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_TX0_ch_txrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_TX0_ch_txrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_TX0_ch_txrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_TX0_ch_txrate} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_TX0_ch_txbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_TX0_ch_txbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_TX0_ch_txbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_TX0_ch_txbufstatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_TX0_ch_txdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_TX0_ch_txdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_TX0_ch_txdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_TX0_ch_txdata} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxbyterealign} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxbyterealign} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxbyterealign} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxbyterealign} -station FPGA_XGMAC_FREERUN_200M
+
+
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_TX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_TX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_TX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_TX_clr_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF0_rst_all_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF1_rst_all_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF2_rst_all_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF3_rst_all_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_rst_rx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_rst_rx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_rst_rx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_rst_rx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_rst_rx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_rst_rx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_rst_rx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_rst_rx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF0_rst_tx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF1_rst_tx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF2_rst_tx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF3_rst_tx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_rst_tx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_rst_tx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_rst_tx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_rst_tx_done_out} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_rst_tx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_rst_tx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_rst_tx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_rst_tx_pll_and_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+
+
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch0_iloresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch1_iloresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch2_iloresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch3_iloresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch0_phystatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch1_phystatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch2_phystatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch3_phystatus} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch0_loopback} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch1_loopback} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch2_loopback} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch3_loopback} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_TX0_ch_txpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF0_RX0_ch_rxpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_TX0_ch_txpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF1_RX0_ch_rxpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_TX0_ch_txpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF2_RX0_ch_rxpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_TX0_ch_txpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.INTF3_RX0_ch_rxpmaresetdone} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gt_powergood} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF0_rst_rx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF1_rst_rx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF2_rst_rx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.gtwiz_INTF3_rst_rx_datapath_in} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_hsclk0_lcplllock} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_hsclk1_lcplllock} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_hsclk0_rplllock} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_hsclk1_rplllock} -station FPGA_XGMAC_FREERUN_200M
+
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX0_outclk_freq_125m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX0_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.RX0_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX1_outclk_freq_125m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX1_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.RX1_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX2_outclk_freq_125m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX2_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.RX2_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX3_outclk_freq_125m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.TX3_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+#add_probe {FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.RX3_usrclk_freq_62p5m_valid} -station FPGA_XGMAC_FREERUN_200M
+
+
+
+
+
+
+
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp0_cfg_dat"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp0_start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp0_cfg_dat"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp0_start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp2_cfg_dat"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp2_start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp2_cfg_dat"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp2_start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.state"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.psen"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.step_count"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.step_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.wait_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.done_signal"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.done"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.psdone"} -station PAD_OSC_XIN
+
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.state"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.psen"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.step_count"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.step_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.wait_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.done_signal"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.done"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.psdone"} -station PAD_OSC_XIN   
+
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.state"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.psen"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.step_count"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.step_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.wait_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.done_signal"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.done"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_rx.u_phase_shift.u_phase_ctrl.psdone"} -station PAD_OSC_XIN
+
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.state"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.psen"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.step_count"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.step_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.start"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.wait_cnt"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.done_signal"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.done"} -station PAD_OSC_XIN
+add_probe {"FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.u_dly_chain_tx.u_phase_shift.u_phase_ctrl.psdone"} -station PAD_OSC_XIN    
+
+

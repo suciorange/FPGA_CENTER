@@ -1,0 +1,3 @@
+Info      [redarb-22000]: Unix Server: Unix Acceptor created through file redrt.out/redsm/outputs/redarb/unSF
+Info      [redarb-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 15000
+Info      [redarb-24966]: FPGA_REQUIRED set to 1, and processing in threads 1

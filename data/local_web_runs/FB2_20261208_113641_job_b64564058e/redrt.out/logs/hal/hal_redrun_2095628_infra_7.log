@@ -1,0 +1,80 @@
+Log opened
+Info: [2026-12-08_11:39:07] Current Host -> fpga01(192.168.122.1)
+Info: [2026-12-08_11:39:07] Blade: RA0_MB0 -> Host: fpga01 -> SM Backend: RED_ARBITRATOR -> Current Backend: RED_ARBITRATOR
+Info: [2026-12-08_11:39:07] No backend configuration discrepancies detected. Using default SM backend logic for all blades.
+Info: [2026-12-08_11:39:07] Final bladeBackendMap:
+Info: [2026-12-08_11:39:07]    Blade: RA0_MB0, Final Backend: RED_ARBITRATOR
+Info: [2026-12-08_11:39:07] Required endpoints -> 4
+Info: [2026-12-08_11:39:07] Retrieving endpoints via PCIe...
+Info: [2026-12-08_11:39:07] No endpoints found
+Info: [2026-12-08_11:39:07] Retrieving endpoints via Hardware Server...
+Error: [2026-12-08_11:39:07] No endpoints found. Proceeding to search via abstract...
+Info: [2026-12-08_11:39:07] Retrieving endpoints via Arbitrator...
+Info: [2026-12-08_11:39:07] Abstract open with cache settings is enabled...
+Info: [2026-12-08_11:39:09] Abstract open done successfully...
+Info: [2026-12-08_11:39:09] endpoints found
+Info: [2026-12-08_11:39:09] Found 4 endpoint(s).
+Info: [2026-12-08_11:39:09] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Info: [2026-12-08_11:39:10] Static Name: RA0_MB0_FA1, Backened: RED_ARBITRATOR
+Info: [2026-12-08_11:39:10] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Info: [2026-12-08_11:39:10] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Info: [2026-12-08_11:39:10] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Endpoint Information 
+	CHIP TYPE:    1
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x5
+	SLR ID:       0
+	JOB ID:       0x5
+	REGF:         USER_APB0, USER_APB1, USER_APB2, USER_APB3, USER_APB4, USER_APB5, USER_APB6, USER_APB7, CDIV
+	BLKF:         CDIV
+
+Endpoint Information 
+	CHIP TYPE:    13
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x5
+	SLR ID:       0x1
+	JOB ID:       0x5
+	REGF:         CDIV
+	BLKF:         CDIV
+
+Endpoint Information 
+	CHIP TYPE:    13
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x5
+	SLR ID:       0x2
+	JOB ID:       0x5
+	REGF:         CDIV
+	BLKF:         CDIV
+
+Endpoint Information 
+	CHIP TYPE:    13
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x5
+	SLR ID:       0x3
+	JOB ID:       0x5
+	REGF:         CDIV
+	BLKF:         CDIV
+
+Info: [2026-12-08_11:39:10] Static Name: RA0_MB0_FA1_SLR1, Backened: RED_ARBITRATOR
+Info: [2026-12-08_11:39:10] Static Name: RA0_MB0_FA1_SLR2, Backened: RED_ARBITRATOR
+Info: [2026-12-08_11:39:10] Static Name: RA0_MB0_FA1_SLR3, Backened: RED_ARBITRATOR
+Info: [2026-12-08_11:39:10] Found all endpoints -> 4
+Info: [2026-12-08_11:39:10] Regf opened on areg 3584 dreg 3588 index 7
+Info: [2026-12-08_11:39:10] regf opened on endpoint: Fpga name 0_0_5, static Fpga name RA0_MB0_FA1
+Info: [2026-12-08_11:39:10] Adding module for: RA0_MB0_FA1
+Info: [2026-12-08_11:39:10] Vdb entry not found for ep Fpga name RA0_MB0_FA1_SLR1
+Info: [2026-12-08_11:39:10] Vdb entry not found for ep Fpga name RA0_MB0_FA1_SLR2
+Info: [2026-12-08_11:39:10] Vdb entry not found for ep Fpga name RA0_MB0_FA1_SLR3
+Info: [2026-12-08_11:39:10] Scanning Done
+Info: [2026-12-08_11:39:14] Calling JSHPI closeHardware...
+Info: [2026-12-08_11:39:14] Closing HPI board ...
+Info: [2026-12-08_11:39:14] Going to release regf resources
+Calling destructor. Instance count: 6

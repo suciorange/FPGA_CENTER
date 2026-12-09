@@ -1,0 +1,640 @@
+#####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.
+Info      [redrun-22009]: Acquiring License...
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+@redrun> source web_program.tcl
+WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+Info      [redrun-22000]: Reservation clock map sent
+Info      [redrun-22000]: Reservation motherboard index sent
+Warning   [redrun-24724]: RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+Info      [redrun-22005]: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg created.
+WEB_STAGE:download
+Info      [redrun-22000]: Starting Hardware Communication Server for profpga_cs...
+Info [2026-12-08_13:26:46] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+cat: standard output: Bad file descriptor
+/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/os3fp/bin/rtlcwrapper: line 114: echo: write error: Bad file descriptor
+Info [2026-12-08_13:26:47] [profpgacs]:Resource reservation succeeded for job '0x5'
+Info      [redrun-22000]: ProfpgaCS hardware reservation successful for jobId 5
+Info [2026-12-08_13:26:47] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+Info [2026-12-08_13:26:47] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-08_13:26:47] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_13:26:47] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_13:26:48] [profpgacs]:All boards connected successfully.
+Warning [2026-12-08_13:26:48] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+Warning [2026-12-08_13:26:48] [profpgacs]:Please consider a firmware update to '2026.2'.
+Info [2026-12-08_13:26:48] [profpgacs]:Checking System compatibility
+Info [2026-12-08_13:26:48] [profpgacs]:Checking resource usability
+Info [2026-12-08_13:26:49] [profpgacs]:Checking mandatory reservation
+Info [2026-12-08_13:26:49] [profpgacs]:Resource usability check succeed
+Info [2026-12-08_13:26:49] [profpgacs]:Disable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_13:26:49] [profpgacs]:Programming ref clock generators for motherboard  'rack_0.motherboard_0'
+Warning [2026-12-08_13:26:49] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0. Please specify clk_0_source in ref_clk if you want to configure it.
+Warning [2026-12-08_13:26:49] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0. Please specify clk_1_source in ref_clk if you want to configure it.
+Warning [2026-12-08_13:26:49] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0. Please specify clk_2_source in ref_clk if you want to configure it.
+Info [2026-12-08_13:26:50] [profpgacs]:Enable 12V for site 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_13:26:50] [profpgacs]:Enabling PSU_AUX_RUN signal for 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_13:26:50] [profpgacs]:Programming local clock generator rack_0.motherboard_0.Fb2...
+Warning [2026-12-08_13:26:53] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0.Fb2. Please specify clk_0_source in ref_clk if you want to configure it.
+Warning [2026-12-08_13:26:53] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0.Fb2. Please specify clk_1_source in ref_clk if you want to configure it.
+Warning [2026-12-08_13:26:53] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0.Fb2. Please specify clk_2_source in ref_clk if you want to configure it.
+Info [2026-12-08_13:26:53] [profpgacs]:Programming ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+Info [2026-12-08_13:26:53] [profpgacs]:Successfully programmed ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+Info [2026-12-08_13:26:53] [profpgacs]:Using following bitstream file for programming infrastructure FPGA: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/fw/bitfiles/FM-CS-XCVP1902-R2_IF_FPGA.bit
+ 12.0 [=======>                                                       ] 23.9 [==============>                                                ] 35.9 [======================>                                        ] 47.8 [=============================>                                 ] 59.8 [=====================================>                         ] 71.7 [============================================>                  ] 83.7 [===================================================>           ] 95.6 [===========================================================>   ]100.0 [==============================================================>]
+Info [2026-12-08_13:26:57] [profpgacs]:Configuration complete(done pin of fpga high) after 10000 ms
+Info [2026-12-08_13:26:57] [profpgacs]:Enable reference clocks for FPGA rack_0.motherboard_0.Fb2...
+Info [2026-12-08_13:27:00] [profpgacs]:Configure boot mode of user fpga 'rack_0.motherboard_0.Fb2'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB1V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB2V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB3V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1200' for connector 'TB1V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB2V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB3V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD1V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD3V0'
+Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH1V0'
+Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH2V0'
+Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1800' for connector 'TJ3V0'
+Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK1V0'
+Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK2V0'
+Info [2026-12-08_13:27:01] [profpgacs]:Powering up user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_13:27:02] [profpgacs]:Program master clocks for motherboard 'rack_0.motherboard_0'
+Info [2026-12-08_13:27:02] [profpgacs]:  Motherboard 'rack_0.motherboard_0': programm master clock 'Clk3' for 20000000 Hz
+Info [2026-12-08_13:27:03] [profpgacs]:Configure crossbars for motherboard 'rack_0.motherboard_0'
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No setting defined for distributed clock 'Clk3'. Skipping crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:04] [profpgacs]:No sync setting defined for sync 'Sync0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:04] [profpgacs]:No sync setting defined for sync 'Sync1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:04] [profpgacs]:No sync setting defined for sync 'Sync2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:04] [profpgacs]:No setting defined for distributed sync 'Sync3'. Skipping crossbar configuration.
+Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_13:27:06] [profpgacs]:Program user fpga 'rack_0.motherboard_0.Fb2' with bitstream /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out/outputs/./generated_bitstreams/RA0_MB0_FA1.pdi ... 
+  3.4 [==>                                                            ]  6.9 [====>                                                          ] 10.3 [======>                                                        ] 13.7 [========>                                                      ] 17.2 [==========>                                                    ] 20.6 [============>                                                  ] 24.0 [==============>                                                ] 27.5 [=================>                                             ] 30.9 [===================>                                           ] 34.3 [=====================>                                         ] 37.8 [=======================>                                       ] 41.2 [=========================>                                     ] 44.7 [===========================>                                   ] 48.1 [=============================>                                 ] 51.5 [===============================>                               ] 55.0 [==================================>                            ] 58.4 [====================================>                          ] 61.8 [======================================>                        ] 65.3 [========================================>                      ] 68.7 [==========================================>                    ] 72.1 [============================================>                  ] 75.6 [==============================================>                ] 79.0 [================================================>              ] 82.4 [===================================================>           ] 85.9 [=====================================================>         ] 89.3 [=======================================================>       ] 92.7 [=========================================================>     ] 96.2 [===========================================================>   ] 99.6 [=============================================================> ]100.0 [==============================================================>]
+Info [2026-12-08_13:27:14] [profpgacs]:FPGA configuration successful
+Info [2026-12-08_13:27:14] [profpgacs]:Wait for DONE bit on 'rack_0.motherboard_0.Fb2' to get high ... 
+Info [2026-12-08_13:27:16] [profpgacs]:Update IDs (job_id = 5 motherboard_id = 0 fpga_id = 4) for FPGA module 'rack_0.motherboard_0.Fb2'.
+Info [2026-12-08_13:27:17] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.
+Info [2026-12-08_13:27:17] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_13:27:17] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info      [redrun-22000]: Waiting for hardware server response from blade: RA0_MB0
+Info      [redrun-22000]: Opening connection to platform profpga_cs ...
+Info      [redrun-20087]: Design now downloads with clocks stopped by default. To start the clocks follow up this command with 'run' or 'run xx'.
+WEB_STAGE:clocks_and_reset
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_PROGRAM_COMPLETE clocks=1 RST=De-assert
+@redrun> source web_clk_query_1c37b21a.tcl
+WEB_TCL_BEGIN_1c37b21a
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_1c37b21a
+@redrun> source web_clk_query_42766658.tcl
+WEB_TCL_BEGIN_42766658
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_42766658
+@redrun> source web_clk_period_87548bb6.tcl
+WEB_TCL_BEGIN_87548bb6
+Info      [redrun-24267]: Configured period: 40.000000
+			  Divider up: 10
+			  Divider down: 10
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|40.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_87548bb6
+@redrun> source web_clk_query_c6928695.tcl
+WEB_TCL_BEGIN_c6928695
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|40.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_c6928695
+@redrun> source web_clk_period_d2f68de4.tcl
+WEB_TCL_BEGIN_d2f68de4
+Info      [redrun-24267]: Configured period: 20.000000
+			  Divider up: 5
+			  Divider down: 5
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_d2f68de4
+@redrun> source web_clk_stop_1dc17fdf.tcl
+WEB_TCL_BEGIN_1dc17fdf
+WEB_CLK_RUNNING=0
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @     0.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_1dc17fdf
+@redrun> source web_clk_query_8acb6dc0.tcl
+WEB_TCL_BEGIN_8acb6dc0
+WEB_CLK_RUNNING=0
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @     0.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_8acb6dc0
+@redrun> source web_clk_step_597b2ae7.tcl
+WEB_TCL_BEGIN_597b2ae7
+WEB_CLK_RUNNING=0
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @     0.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_597b2ae7
+@redrun> source web_clk_run_2104da00.tcl
+WEB_TCL_BEGIN_2104da00
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_2104da00
+@redrun> source web_clk_master_04c96ae9.tcl
+WEB_TCL_BEGIN_04c96ae9
+Error     [redrun-24398]: Feature rcm config_pll is not supported for current platform.
+WEB_TCL_ERR_04c96ae9:Error in rcm set_master_clock_freq command.
+@redrun> source web_clk_query_8e413364.tcl
+WEB_TCL_BEGIN_8e413364
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_8e413364
+@redrun> source web_clk_period_32965fba.tcl
+WEB_TCL_BEGIN_32965fba
+Info      [redrun-24267]: Configured period: 100.000000
+			  Divider up: 25
+			  Divider down: 25
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|100.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    10.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_32965fba
+@redrun> source web_clk_query_d3645469.tcl
+WEB_TCL_BEGIN_d3645469
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|100.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    10.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_d3645469
+@redrun> source web_clk_period_848cd3ed.tcl
+WEB_TCL_BEGIN_848cd3ed
+Info      [redrun-24267]: Configured period: 40.000000
+			  Divider up: 10
+			  Divider down: 10
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|40.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_848cd3ed
+@redrun> source web_clk_query_8e0b077d.tcl
+WEB_TCL_BEGIN_8e0b077d
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|40.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_8e0b077d
+@redrun> source web_clk_period_173975d2.tcl
+WEB_TCL_BEGIN_173975d2
+Error     [redrun-24370](suppressible): The requested period, 16.00000, cannot be configured into clock "clk_core", as it is less than the one achieved during compilation (20.00000). Please provide a higher value or use the force flag.
+WEB_TCL_ERR_173975d2:Failed to set clock period
+@redrun> source web_clk_query_294abe33.tcl
+WEB_TCL_BEGIN_294abe33
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|40.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_294abe33
+@redrun> source web_clk_period_6c0a3dc0.tcl
+WEB_TCL_BEGIN_6c0a3dc0
+Info      [redrun-24267]: Configured period: 16.000000
+			  Divider up: 4
+			  Divider down: 4
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|16.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    62.50 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_6c0a3dc0
+@redrun> source web_clk_query_b830e57b.tcl
+WEB_TCL_BEGIN_b830e57b
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|16.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    62.50 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_b830e57b
+@redrun> source web_clk_period_76ac8ef0.tcl
+WEB_TCL_BEGIN_76ac8ef0
+Info      [redrun-24267]: Configured period: 20.000000
+			  Divider up: 5
+			  Divider down: 5
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_76ac8ef0
+@redrun> source web_clk_query_5b637a06.tcl
+WEB_TCL_BEGIN_5b637a06
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_5b637a06
+@redrun> source web_clk_query_757f0a80.tcl
+WEB_TCL_BEGIN_757f0a80
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_757f0a80
+@redrun> source web_clk_query_14f216e7.tcl
+WEB_TCL_BEGIN_14f216e7
+WEB_CLK_RUNNING=1
+WEB_CLK_LIST=clk_core
+WEB_CLK_ITEM=clk_core|20.000000|20.000000
+WEB_RCM_MASTER=500.000000
+WEB_REPORT_CLOCKS_BEGIN
+ -----------------------------------------------------------------------------------
+ Number of clocks in FPGA RA0_MB0_FA1: 1
+ -----------------------------------------------------------------------------------
+                                clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+WEB_REPORT_CLOCKS_END
+WEB_REPORT_RCM_BEGIN
+
+Group name: red_ratiochronous_group
+RCM master clock frequency: 500.000000
+Ref clock frequency: 20.000000
+RCM group presence in FPGA: 
+	RA0_MB0_FA1
+Clocks in group: 
+	clk_core
+WEB_REPORT_RCM_END
+WEB_TCL_DONE_14f216e7
+@redrun> source web_clk_query_29473269.tcl
+WEB_TCL_BEGIN_29473269
+quit
+Error     [redrun-22114]: Signal SIGTERM(Program Terminated) received.
+Warning   [redrun-22030]: Interrupt received. Waiting for the current operation to finish before starting cleanup.

@@ -1,0 +1,9 @@
+{
+   "servers" : [
+      {
+         "ipAddress" : "10.10.42.153",
+         "portAddress" : "14000"
+      }
+   ],
+   "vps_version" : "2026.2"
+}

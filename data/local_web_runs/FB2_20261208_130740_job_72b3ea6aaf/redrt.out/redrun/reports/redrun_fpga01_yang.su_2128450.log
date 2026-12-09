@@ -1,0 +1,47 @@
+#####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.
+Info      [redrun-22009]: Acquiring License...
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+Info      [redrun-22000]: Reservation clock map sent
+Info      [redrun-22000]: Reservation motherboard index sent
+Error     [redrun-22078]: File '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/profpga_temp.cfg' does not exist.
+WEB_ERROR:configure:Failed to set the configuration file
+===============================================================
+redrun runtime statistics:
+-- Memory usage : virtual memory size       = 223.312 MB
+                : peak virtual memory size  = 287.312 MB
+                : resident set size         = 40.2617 MB
+                : peak resident set size    = 40.2617 MB
+-- Process time : Wall time                 = 14.6223 second(s)
+                : CPU time                  = 0.26 second(s)
+===============================================================
+Info      [redrun-20008]: Cleaning up ...
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+1      Warning         redrun-24060        Executable path not found.                                      
+2      Warning         redrun-24217        VPS package override warning.                                   
+1      Error           redrun-22078        File does not exist.                                            
+----------------------------------------------------------------------------------------------------
+
+Redrun finished with: 
+      11 Info Messages, 3 Warnings, 1 Error

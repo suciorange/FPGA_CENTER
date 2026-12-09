@@ -1,0 +1,25 @@
+Info      [redarb-22000]: Unix Server: Unix Acceptor created through file redrt.out/redsm/outputs/redarb/unSF
+Info      [redarb-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 15000
+Info      [redarb-24966]: FPGA_REQUIRED set to 1, and processing in threads 1
+Error     [redarb-22087]: Failed to open file : /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg Error: Failed to parse config file. (EParseConfigFile). Error in Arbitrator. Please contact support.
+Error     [redarb-22087]: Failed to scan the given Module.. Error in Arbitrator. Please contact support.
+Info      [redarb-24966]: Arbitrator process complete. Exiting the process....
+===============================================================
+redarb_mmi runtime statistics:
+-- Memory usage : virtual memory size       = 291.863 MB
+                : peak virtual memory size  = 291.863 MB
+                : resident set size         = 17.2188 MB
+                : peak resident set size    = 17.2188 MB
+-- Process time : Wall time                 = 54.2471 second(s)
+                : CPU time                  = 0.41 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+2      Error           redarb-22087        Error with Arbitrator process.                                  
+----------------------------------------------------------------------------------------------------
+
+Redarb finished with: 
+      4 Info Messages, 2 Errors

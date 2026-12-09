@@ -1,0 +1,35 @@
+Info      [redhwserver-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 14000
+11:36:58: : Trace : Generating ip/port vdb file for hwserver...
+
+11:36:58: : Trace : Successfully generated ip/port vdb file: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redrt.out/redsm/outputs/hwendpointinfo/ipportinfo/RA0_MB0.vdb
+
+11:37:35: : Trace : Executing hardware server initialization...
+
+11:37:35: : Trace : Skipping hardware scan: connection is abstract ...
+
+11:39:31: : Trace : Exiting hardware server: RA0_MB0
+
+11:39:31: Exiting from server.
+11:39:31: : No. of active connections [1]
+11:39:32: : All connections closed. No active connection.
+11:39:32: PSTAT:    154.27s |         0.54s |           2.04s |     127 +      92 MB |     10 +      2 MB |   19.11 |              154.27s | <Perfstat initiated in Redrun.>
+11:39:32: ===============================================================
+redhwserver runtime statistics:
+-- Memory usage : virtual memory size       = 126.676 MB
+                : peak virtual memory size  = 190.676 MB
+                : resident set size         = 10.3789 MB
+                : peak resident set size    = 10.3789 MB
+-- Process time : Wall time                 = 154.266 second(s)
+                : CPU time                  = 0.54 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redhwserver finished with: 
+      2 Info Messages
+11:39:32: PSTAT:    154.27s |         0.54s |           2.04s |     127 +      92 MB |     10 +      2 MB |   19.11 |              154.27s | <hwServer/end>

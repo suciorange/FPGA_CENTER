@@ -1,0 +1,11 @@
+{
+   "fpgas" : [
+      {
+         "blade_id" : 0,
+         "fpga_id" : 5,
+         "fpga_name" : "RA0_MB0_FA1",
+         "module_id" : 0
+      }
+   ],
+   "vps_version" : "2026.2"
+}

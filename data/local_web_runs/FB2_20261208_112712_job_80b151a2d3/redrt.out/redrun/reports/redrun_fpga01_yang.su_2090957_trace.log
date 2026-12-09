@@ -1,0 +1,207 @@
+11:27:16: #####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+11:27:16: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+11:27:16: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.
+11:27:16: : Trace     [redrun-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+11:27:16: : Trace     [redrun-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+11:27:16: : Trace     [redrun-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+11:27:16: : Trace     [redrun-unk  ]: : All FPGAs PCIeEnabled = true
+11:27:16: : Trace     [redrun-unk  ]: : Loaded 14 valid event IDs from db.
+11:27:16: : Trace     [redrun-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+11:27:16: : Trace     [redrun-unk  ]: : Instantiating SkywalkerPlatform
+11:27:16: : Trace     [redrun-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/libruntime_apps.so]
+11:27:16: : Trace     [redrun-unk  ]: : dlopen successful
+11:27:16: : Trace     [redrun-unk  ]: : Successfully initialised symbol table for B10apps library.
+11:27:16: : Trace     [redrun-unk  ]: : Info: HAL library is giving preference to RPATH
+11:27:17: : Trace     [redrun-unk  ]: : Connecting with session using unix socket through file redrt.out/redsm/outputs/unSF
+11:27:17: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 97) to Unix server. Packet data: 
+11:27:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22009 Acquiring License...
+Info      [redrun-22009]: Acquiring License...
+11:27:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 98) received from Unix server. Packet data: 
+11:27:17: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 118) to Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process RedSched closed.
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 119) received from Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 120) to Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 1
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 121) received from Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 12) to Unix server. Packet data: -pid 2090957 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 13) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 24) to Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 86) received from Unix server. Packet data: 0
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 25) received from Unix server. Packet data: 0
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 26) to Unix server. Packet data: 
+11:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 27) received from Unix server. Packet data: 1
+11:27:27: : Trace     [redrun-unk  ]: : Memory split support is enabled.
+11:27:27: : Trace     [redrun-unk  ]: : Env RED_COMPILE_DIR is: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out
+11:27:29: WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 91) to Unix server. Packet data: -type no_type -id 24486
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 94) received from Unix server. Packet data: 
+11:27:29: : Trace     [redrun-unk  ]: : Timimg check is enabled for test.
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 16) to Unix server. Packet data: 
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 49) received from Unix server. Packet data: 22030 Reservation software is disabled, compile configuration will be used to connect with the hardware.
+Warning   [redrun-22030]: Reservation software is disabled, compile configuration will be used to connect with the hardware.
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 146) received from Unix server. Packet data: 
+11:27:29: : Trace     [redrun-unk  ]: : Bitstream programming info packet received
+11:27:29: : Trace     [redrun-unk  ]: : Bitstream info: cfgFile[/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg] syncEventsCfgFile[] useReserveHw[0] jobId[5]
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 65) received from Unix server. Packet data: -platform 2 -jobid 5
+11:27:29: : Trace     [redrun-unk  ]: : Job Info packet received
+11:27:29: : Trace     [redrun-unk  ]: : FPGA SIR base addresses file set to /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/fpga_sir_base_addresses.txt
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 2
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+11:27:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 49) received from Unix server. Packet data: 24724 RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+Warning   [redrun-24724]: RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+11:27:32: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 17) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg|/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg|true|
+Info      [redrun-22005]: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg created.
+11:27:32: WEB_STAGE:download
+11:27:32: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 134) to Unix server. Packet data: 3600
+11:27:32: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Starting Hardware Communication Server for profpga_cs...
+Info      [redrun-22000]: Starting Hardware Communication Server for profpga_cs...
+11:27:32: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 135) received from Unix server. Packet data: 
+11:27:32: : Trace     [redrun-unk  ]: : Loading job ...
+11:27:32: : Trace     [redrun-unk  ]: : Using profpga_cs reservation timeout 30
+11:27:32: Info [2026-12-08_11:27:32] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+11:27:33: Info [2026-12-08_11:27:33] [profpgacs]:Resource reservation succeeded for job '0x5'
+Info      [redrun-22000]: ProfpgaCS hardware reservation successful for jobId 5
+11:27:33: Info [2026-12-08_11:27:33] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+11:27:33: Info [2026-12-08_11:27:33] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+11:27:33: Info [2026-12-08_11:27:33] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+11:27:33: Info [2026-12-08_11:27:33] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+11:27:34: Info [2026-12-08_11:27:34] [profpgacs]:All boards connected successfully.
+11:27:34: Warning [2026-12-08_11:27:34] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+11:27:34: Warning [2026-12-08_11:27:34] [profpgacs]:Please consider a firmware update to '2026.2'.
+11:27:34: Info [2026-12-08_11:27:34] [profpgacs]:Checking System compatibility
+11:27:34: Info [2026-12-08_11:27:34] [profpgacs]:Checking resource usability
+11:27:35: Info [2026-12-08_11:27:35] [profpgacs]:Checking mandatory reservation
+11:27:35: Info [2026-12-08_11:27:35] [profpgacs]:Resource usability check succeed
+11:27:35: Info [2026-12-08_11:27:35] [profpgacs]:Disable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+11:27:35: Info [2026-12-08_11:27:35] [profpgacs]:Programming ref clock generators for motherboard  'rack_0.motherboard_0'
+11:27:35: Warning [2026-12-08_11:27:35] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0. Please specify clk_0_source in ref_clk if you want to configure it.
+11:27:35: Warning [2026-12-08_11:27:35] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0. Please specify clk_1_source in ref_clk if you want to configure it.
+11:27:35: Warning [2026-12-08_11:27:35] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0. Please specify clk_2_source in ref_clk if you want to configure it.
+11:27:36: Info [2026-12-08_11:27:36] [profpgacs]:Enable 12V for site 'rack_0.motherboard_0.Fb2'...
+11:27:36: Info [2026-12-08_11:27:36] [profpgacs]:Enabling PSU_AUX_RUN signal for 'rack_0.motherboard_0.Fb2'...
+11:27:36: Info [2026-12-08_11:27:36] [profpgacs]:Programming local clock generator rack_0.motherboard_0.Fb2...
+11:27:40: Warning [2026-12-08_11:27:40] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0.Fb2. Please specify clk_0_source in ref_clk if you want to configure it.
+11:27:40: Warning [2026-12-08_11:27:40] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0.Fb2. Please specify clk_1_source in ref_clk if you want to configure it.
+11:27:40: Warning [2026-12-08_11:27:40] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0.Fb2. Please specify clk_2_source in ref_clk if you want to configure it.
+11:27:40: Info [2026-12-08_11:27:40] [profpgacs]:Programming ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+11:27:40: Info [2026-12-08_11:27:40] [profpgacs]:Successfully programmed ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+11:27:41: Info [2026-12-08_11:27:41] [profpgacs]:Using following bitstream file for programming infrastructure FPGA: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/fw/bitfiles/FM-CS-XCVP1902-R2_IF_FPGA.bit
+11:27:44: Info [2026-12-08_11:27:44] [profpgacs]:Configuration complete(done pin of fpga high) after 10000 ms
+11:27:45: Info [2026-12-08_11:27:45] [profpgacs]:Enable reference clocks for FPGA rack_0.motherboard_0.Fb2...
+11:27:48: Info [2026-12-08_11:27:48] [profpgacs]:Configure boot mode of user fpga 'rack_0.motherboard_0.Fb2'
+11:27:48: Info [2026-12-08_11:27:48] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB1V0'
+11:27:48: Info [2026-12-08_11:27:48] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB2V0'
+11:27:48: Info [2026-12-08_11:27:48] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB3V0'
+11:27:48: Info [2026-12-08_11:27:48] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB1V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB2V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB3V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD1V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD3V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH1V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH2V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1800' for connector 'TJ3V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK1V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK2V0'
+11:27:49: Info [2026-12-08_11:27:49] [profpgacs]:Powering up user FPGA 'rack_0.motherboard_0.Fb2'...
+11:27:50: Info [2026-12-08_11:27:50] [profpgacs]:Program master clocks for motherboard 'rack_0.motherboard_0'
+11:27:51: Info [2026-12-08_11:27:51] [profpgacs]:  Motherboard 'rack_0.motherboard_0': programm master clock 'Clk6' for 20000000 Hz
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:Configure crossbars for motherboard 'rack_0.motherboard_0'
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No clock setting defined for clock 'Clk0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No clock setting defined for clock 'Clk1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No clock setting defined for clock 'Clk2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No clock setting defined for clock 'Clk3' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No clock setting defined for clock 'Clk4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No clock setting defined for clock 'Clk5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:52: Info [2026-12-08_11:27:52] [profpgacs]:No setting defined for distributed clock 'Clk6'. Skipping crossbar configuration.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:No clock setting defined for clock 'Clk7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+11:27:53: Info [2026-12-08_11:27:53] [profpgacs]:Clock crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No sync setting defined for sync 'Sync0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No sync setting defined for sync 'Sync1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No sync setting defined for sync 'Sync2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No sync setting defined for sync 'Sync3' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No sync setting defined for sync 'Sync4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No sync setting defined for sync 'Sync5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:54: Info [2026-12-08_11:27:54] [profpgacs]:No setting defined for distributed sync 'Sync6'. Skipping crossbar configuration.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:No sync setting defined for sync 'Sync7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+11:27:55: Info [2026-12-08_11:27:55] [profpgacs]:Sync crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+11:27:56: Info [2026-12-08_11:27:56] [profpgacs]:Program user fpga 'rack_0.motherboard_0.Fb2' with bitstream /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/./generated_bitstreams/RA0_MB0_FA1.pdi ... 
+11:28:07: Info [2026-12-08_11:28:07] [profpgacs]:FPGA configuration successful
+11:28:08: Info [2026-12-08_11:28:08] [profpgacs]:Wait for DONE bit on 'rack_0.motherboard_0.Fb2' to get high ... 
+11:28:10: Info [2026-12-08_11:28:10] [profpgacs]:Update IDs (job_id = 5 motherboard_id = 0 fpga_id = 5) for FPGA module 'rack_0.motherboard_0.Fb2'.
+11:28:11: Info [2026-12-08_11:28:11] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.
+11:28:12: Info [2026-12-08_11:28:12] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...
+11:28:12: Info [2026-12-08_11:28:12] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+11:28:12: : Trace     [redrun-unk  ]: : Programmed bitstreams against Job ID 5
+11:28:12: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 136) to Unix server. Packet data: 
+11:28:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 137) received from Unix server. Packet data: 
+11:28:16: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 140) to Unix server. Packet data: 
+11:28:16: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+Info      [redrun-22000]: Waiting for hardware server response from blade: RA0_MB0
+11:29:57: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+Info      [redrun-22000]: Waiting for hardware server response from blade: RA0_MB0
+11:31:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+Info      [redrun-22000]: Waiting for hardware server response from blade: RA0_MB0
+11:32:36: : Trace     [redrun-unk  ]: : Posix: Inside RedRT Signal handler. Signal Received : 1
+
+Error     [redrun-22114]: Signal SIGHUP(Hangup) received.
+Error     [redrun-20028]: Signal SIGHUP(Hangup) received.
+11:32:36: : Skipping close due to non-zero return status: 1
+11:32:36: PSTAT:    319.37s |         1.61s |           2.42s |     956 +     919 MB |     52 +     43 MB |   33.50 |              319.37s | <Perfstat initiated in Redrun.>
+11:32:36: ===============================================================
+redrun runtime statistics:
+-- Memory usage : virtual memory size       = 955.691 MB
+                : peak virtual memory size  = 1019.69 MB
+                : resident set size         = 52.2461 MB
+                : peak resident set size    = 56.4805 MB
+-- Process time : Wall time                 = 319.366 second(s)
+                : CPU time                  = 1.61 second(s)
+===============================================================
+Info      [redrun-20008]: Cleaning up ...
+11:32:36: : auto_out_dir 0 preserve_out_dir 0 return_status 1 redlogger_exit_status 1
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+1      Warning         redrun-24060        Executable path not found.                                      
+2      Warning         redrun-24217        VPS package override warning.                                   
+1      Warning         redrun-22030        VPS runtime general warning message.                            
+1      Warning         redrun-24724        Connected through remote host.                                  
+1      Error           redrun-22114        Received a signal during runtime.                               
+1      Error           redrun-20028        Received a signal during runtime.                               
+----------------------------------------------------------------------------------------------------
+
+Redrun finished with: 
+      15 Info Messages, 5 Warnings, 2 Errors
+11:32:36: PSTAT:    319.37s |         1.61s |           2.42s |     956 +     919 MB |     52 +     44 MB |   33.50 |              319.37s | <redrun/end>

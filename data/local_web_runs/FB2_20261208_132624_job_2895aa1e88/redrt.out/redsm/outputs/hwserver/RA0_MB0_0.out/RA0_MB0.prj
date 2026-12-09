@@ -1,0 +1,6 @@
+RTLC_OPTIONS = -fpga_prototype_flow -acceptance_level medium -distributed
+VELCOMP_MACH_LIST = /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwserver/machlist/RA0_MB0.txt
+GLOB_PLATFORM = RED
+VELCOMP_NO_MACHINE_TIMEOUT = 1
+VELCOMP_DISTRIB_FLOW = machlist
+GLOB_APP_MODE = legacy

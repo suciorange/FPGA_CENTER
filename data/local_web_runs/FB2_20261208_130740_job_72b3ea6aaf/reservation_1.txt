@@ -1,0 +1,49 @@
+{
+  "expiration_time": "2026/12/09 00:07:42",
+  "job_id": 5,
+  "reservation_id": "250324526",
+  "reserved_chassis": [
+    {
+      "cable_map": {},
+      "chip_backends": {
+        "MB0/FB2": {
+          "pcie_addr": null,
+          "tcp_port": "53537"
+        }
+      },
+      "clock_map": {
+        "LOC_CLK1": "LOC_CLK3"
+      },
+      "clocks": [
+        "LOC_CLK3"
+      ],
+      "fpgas": [
+        [
+          "MB0",
+          [
+            "MB0/FB2"
+          ]
+        ]
+      ],
+      "fpgas_map": {
+        "MB0/FA1": "MB0/FB2"
+      },
+      "ipaddr": "system0",
+      "master_motherboard": 0,
+      "mb_map": {
+        "MB0": "MB0"
+      },
+      "motherboard_backends": {
+        "MB0": {
+          "backend": "tcp",
+          "host": null,
+          "pcie_addr": null,
+          "tcp_ipaddr": "10.11.42.117",
+          "tcp_port": "40004",
+          "type": "MB-CS-4M-R1"
+        }
+      }
+    }
+  ],
+  "start_time": "2026/12/08 00:07:42"
+}

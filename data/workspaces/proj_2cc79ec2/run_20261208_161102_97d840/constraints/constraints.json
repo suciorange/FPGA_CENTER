@@ -1,0 +1,51 @@
+{
+  "top_module": "chip",
+  "config": {
+    "hardware_profile": {
+      "phd_path": "",
+      "fpga_slot": "RA0_MB0_FA1",
+      "board_tcl": ""
+    },
+    "clocks": [],
+    "resets": [
+      {
+        "name": "RST",
+        "port": "RSTN",
+        "clock": "",
+        "active": "low"
+      },
+      {
+        "name": "RST_1",
+        "port": "PHY_SCAN_RST",
+        "clock": "",
+        "active": "high"
+      }
+    ],
+    "pin_assignments": [],
+    "io_delays": [],
+    "extra_rdc_lines": [],
+    "extra_xdc_lines": [],
+    "external_files": {
+      "rdc_files": [],
+      "xdc_files": [],
+      "pre_link_tcl": [],
+      "post_link_tcl": []
+    }
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "coverage": {
+      "total_top_ports": 620,
+      "total_top_bits": 620,
+      "clock_count": 0,
+      "reset_count": 2,
+      "assigned_ports": 0,
+      "disconnected_ports": 0,
+      "unassigned_ports": 620
+    }
+  },
+  "rdc_file": "constraints/chip.rdc",
+  "xdc_file": "constraints/chip_backend.xdc"
+}

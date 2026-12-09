@@ -1,0 +1,9 @@
+SYMBOL REG FuncCoverSet
+SYMBOL REG FuncCoverEnableSet
+SYMBOL REG FuncCoverResetSet
+SYMBOL REG ZinCoverSet
+SYMBOL REG ZinCoverEnableSet
+SYMBOL REG CodeCoverSet1
+SYMBOL REG CodeCoverEnableSet
+SYMBOL REG TestPlusArgsLocalVarSet
+SYMBOL REG ValuePlusArgsLocalVarSet

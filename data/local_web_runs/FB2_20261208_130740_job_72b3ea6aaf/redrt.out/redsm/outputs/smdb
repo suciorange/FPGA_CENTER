@@ -1,0 +1,13 @@
+{
+   "compiledir" : [
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redcomp.out"
+   ],
+   "exitinprogress" : true,
+   "host" : "10.10.42.153",
+   "hostname" : "fpga01",
+   "pid" : 2128550,
+   "port" : 53534,
+   "timestamp" : "Tue Dec  8 13:07:42 2026\n",
+   "unixserverfile" : "/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redrt.out/redsm/outputs/unSF",
+   "vps_version" : "2026.2"
+}

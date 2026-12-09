@@ -1,0 +1,576 @@
+#-----------------------------------------------------------
+#-- redpart assignments rdc file. --
+#-- Veloce Prototyping System version: 2025.3_1
+#-- Veloce Prototyping System build: 5859307
+#-- Time: Tue Dec  1 18:52:34 2026
+#-----------------------------------------------------------
+#
+# (ITER 1) (1 PARTS) UNQUALIFIED=0 MAX_ASYNC=0 INT_CUT=0 MAX_ED=0 SOED=0 SOSED(sqrt)=0.0 TR_SOSED(sqrt)=0.0 TR_UNQUALIFIED_SOSED(sqrt)=0.0 HIGHLY_CONNECTED_FPGA=0
+# 
+# ----------------- Combinational Hops Histogram ----------------
+# ------------------------------------------------------------
+# | Hops  |  Pi->Po |  Pi->FF |  FF->FF |  FF->Po |   PATHS  |
+# |-------|---------|---------|---------|---------|----------|
+# |     1 |       0 |       5 |       0 |       3 |        8 |
+# |-------|---------|---------|---------|---------|----------|
+# | TOTAL |       0 |       5 |       0 |       3 |        8 |
+# ------------------------------------------------------------
+#   USED/MAX MATRIX
+# +============+===================+===================+===================+===================+===================+===================+===================+
+# | Part \ Res |lut                |lutram             |reg                |bram               |dsp                |uram               |DDR                |
+# |            |   Use/Max         |   Use/Max         |   Use/Max         |   Use/Max         |   Use/Max         |   Use/Max         |   Use/Max         |
+# +------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------+
+# |RA0_MB0_FA1 |  2525476/8460288  |     3172/4230144  |  1409634/16920576 |    794.5/6808.0   |       22/6864     |       97/2200     |      1.0/3.0      |
+# |            |     29.85%        |     0.07%         |     8.33%         |     11.67%        |     0.32%         |     4.41%         |     33.33%        |
+# +------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+-------------------+
+# |    TOTAL   |  2525476/8460288  |     3172/4230144  |  1409634/16920576 |    794.5/6808.0   |       22/6864     |       97/2200     |      1.0/3.0      |
+# +============+===================+===================+===================+===================+===================+===================+===================+
+#   DIRECTED CONNECTIVITY MATRIX
+# +-------------+-------------+-------------+
+# | Drv \ Rcv   | RA0_MB0_FA1 | Interface   |
+# +-------------+-------------+-------------+
+# | RA0_MB0_FA1 |           0 |          72 |
+# | Interface   |          10 |           0 |
+# +-------------+-------------+-------------+
+#   CONNECTIONS / (TARGET MATRIX CONNECTIONS) OR [TARGET MATRIX DISTANCE]
+# +-------------+-------------+-------------+
+# | From \ To   | RA0_MB0_FA1 | Interface   |
+# +-------------+-------------+-------------+
+# | RA0_MB0_FA1 |             |          82 |
+# |             |             |             |
+# | Interface   |          82 |             |
+# +-------------+-------------+-------------+
+# |  MAX        |           0 |          82 |
+# +-------------+-------------+-------------+
+# |  TOTAL      |           0 |          82 |
+# +-------------+-------------+-------------+
+#   DIRECTED UNQUALIFIED SIGNALS
+# +-------------+-------------+-------------+
+# | Drv \ Rcv   | RA0_MB0_FA1 | Interface   |
+# +-------------+-------------+-------------+
+# | RA0_MB0_FA1 |           0 |           0 |
+# | Interface   |           0 |           0 |
+# +-------------+-------------+-------------+
+#   UN-DIRECTED UNQUALIFIED SIGNALS
+# +-------------+-------------+-------------+
+# | From \ To   | RA0_MB0_FA1 | Interface   |
+# +-------------+-------------+-------------+
+# | RA0_MB0_FA1 |             |           0 |
+# |             |             |             |
+# | Interface   |           0 |             |
+# +-------------+-------------+-------------+
+# |  MAX        |           0 |           0 |
+# +-------------+-------------+-------------+
+# |  TOTAL      |           0 |           0 |
+# +-------------+-------------+-------------+
+# 
+
+# Pin assignment PAD_CAN0_RX
+set_assignment [get_cells -netlist PAD_CAN0_RX_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_CAN0_TX
+set_assignment [get_cells -netlist PAD_CAN0_TX_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_CAN_STB
+set_assignment [get_cells -netlist PAD_CAN_STB_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO0
+set_assignment [get_cells -netlist PAD_GP_IO0_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO10
+set_assignment [get_cells -netlist PAD_GP_IO10_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO11
+set_assignment [get_cells -netlist PAD_GP_IO11_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO12_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO13_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO14_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO15_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO16_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO17_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_GP_IO18
+set_assignment [get_cells -netlist PAD_GP_IO18_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO19
+set_assignment [get_cells -netlist PAD_GP_IO19_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO1
+set_assignment [get_cells -netlist PAD_GP_IO1_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO20
+set_assignment [get_cells -netlist PAD_GP_IO20_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_GP_IO21_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_GP_IO2
+set_assignment [get_cells -netlist PAD_GP_IO2_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO3
+set_assignment [get_cells -netlist PAD_GP_IO3_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO4
+set_assignment [get_cells -netlist PAD_GP_IO4_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO5
+set_assignment [get_cells -netlist PAD_GP_IO5_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO6
+set_assignment [get_cells -netlist PAD_GP_IO6_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO7
+set_assignment [get_cells -netlist PAD_GP_IO7_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO8
+set_assignment [get_cells -netlist PAD_GP_IO8_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_GP_IO9
+set_assignment [get_cells -netlist PAD_GP_IO9_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_I2C0_SCL
+set_assignment [get_cells -netlist PAD_I2C0_SCL_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_I2C0_SDA
+set_assignment [get_cells -netlist PAD_I2C0_SDA_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_I2C1_SCL
+set_assignment [get_cells -netlist PAD_I2C1_SCL_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_I2C1_SDA
+set_assignment [get_cells -netlist PAD_I2C1_SDA_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_I2C2_SCL
+set_assignment [get_cells -netlist PAD_I2C2_SCL_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_I2C2_SDA
+set_assignment [get_cells -netlist PAD_I2C2_SDA_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_JTAG_TCK
+set_assignment [get_cells -netlist PAD_JTAG_TCK_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD_redUniq_2
+
+
+
+# Pin assignment PAD_JTAG_TDI
+set_assignment [get_cells -netlist PAD_JTAG_TDI_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_JTAG_TDO
+set_assignment [get_cells -netlist PAD_JTAG_TDO_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_JTAG_TMS
+set_assignment [get_cells -netlist PAD_JTAG_TMS_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_JTAG_TRST_N
+set_assignment [get_cells -netlist PAD_JTAG_TRST_N_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_PCIEX1_CLKREQ_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_PCIEX2_CLKREQ_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_PWR_EN_CPU_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_PWR_EN_NPU_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_CS0_N_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_CS1_N_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_HOLD_N_IO3_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_LB_DQS_IN_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_LB_DQS_OUT_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_SCK_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_SI_IO0_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_SO_IO1_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_QSPI_WP_N_IO2_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_RGMII0_RXC
+set_assignment [get_cells -netlist PAD_RGMII0_RXC_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD_redUniq_1
+
+
+
+# Pin assignment PAD_RGMII0_RXD0
+set_assignment [get_cells -netlist PAD_RGMII0_RXD0_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_RXD1
+set_assignment [get_cells -netlist PAD_RGMII0_RXD1_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_RXD2
+set_assignment [get_cells -netlist PAD_RGMII0_RXD2_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_RXD3
+set_assignment [get_cells -netlist PAD_RGMII0_RXD3_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_RXDV
+set_assignment [get_cells -netlist PAD_RGMII0_RXDV_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_TXC
+set_assignment [get_cells -netlist PAD_RGMII0_TXC_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_TXD0
+set_assignment [get_cells -netlist PAD_RGMII0_TXD0_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_TXD1
+set_assignment [get_cells -netlist PAD_RGMII0_TXD1_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_TXD2
+set_assignment [get_cells -netlist PAD_RGMII0_TXD2_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_TXD3
+set_assignment [get_cells -netlist PAD_RGMII0_TXD3_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII0_TXEN
+set_assignment [get_cells -netlist PAD_RGMII0_TXEN_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_RXC
+set_assignment [get_cells -netlist PAD_RGMII1_RXC_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD_redUniq_1
+
+
+
+# Pin assignment PAD_RGMII1_RXD0
+set_assignment [get_cells -netlist PAD_RGMII1_RXD0_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_RXD1
+set_assignment [get_cells -netlist PAD_RGMII1_RXD1_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_RXD2
+set_assignment [get_cells -netlist PAD_RGMII1_RXD2_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_RXD3
+set_assignment [get_cells -netlist PAD_RGMII1_RXD3_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_RXDV
+set_assignment [get_cells -netlist PAD_RGMII1_RXDV_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_TXC
+set_assignment [get_cells -netlist PAD_RGMII1_TXC_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_TXD0
+set_assignment [get_cells -netlist PAD_RGMII1_TXD0_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_TXD1
+set_assignment [get_cells -netlist PAD_RGMII1_TXD1_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_TXD2
+set_assignment [get_cells -netlist PAD_RGMII1_TXD2_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_TXD3
+set_assignment [get_cells -netlist PAD_RGMII1_TXD3_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_RGMII1_TXEN
+set_assignment [get_cells -netlist PAD_RGMII1_TXEN_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_CLK_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_CMD_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA0_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA1_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA2_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA3_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA4_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA5_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA6_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DATA7_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_DQS_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_LBDQS_IN_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_LBDQS_OUT_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC0_RSTN_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_SDEMMC_CD_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_SMI0_MDC
+set_assignment [get_cells -netlist PAD_SMI0_MDC_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SMI0_MDIO
+set_assignment [get_cells -netlist PAD_SMI0_MDIO_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SMI1_MDC
+set_assignment [get_cells -netlist PAD_SMI1_MDC_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SMI1_MDIO
+set_assignment [get_cells -netlist PAD_SMI1_MDIO_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SPI0_CS0_N
+set_assignment [get_cells -netlist PAD_SPI0_CS0_N_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_SPI0_CS1_N_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_SPI0_RXD
+set_assignment [get_cells -netlist PAD_SPI0_RXD_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SPI0_SCLK_O
+set_assignment [get_cells -netlist PAD_SPI0_SCLK_O_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SPI0_TXD
+set_assignment [get_cells -netlist PAD_SPI0_TXD_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SPI1_CS0_N
+set_assignment [get_cells -netlist PAD_SPI1_CS0_N_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_SPI1_CS1_N_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_SPI1_RXD
+set_assignment [get_cells -netlist PAD_SPI1_RXD_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SPI1_SCLK_O
+set_assignment [get_cells -netlist PAD_SPI1_SCLK_O_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_SPI1_TXD
+set_assignment [get_cells -netlist PAD_SPI1_TXD_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_UART0_CTS
+set_assignment [get_cells -netlist PAD_UART0_CTS_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_UART0_RTS
+set_assignment [get_cells -netlist PAD_UART0_RTS_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_UART0_RX
+set_assignment [get_cells -netlist PAD_UART0_RX_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+
+# Pin assignment PAD_UART0_TX
+set_assignment [get_cells -netlist PAD_UART0_TX_redTSC_IOPAD] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_IOPAD
+
+
+set_assignment -soft [get_cells -netlist PAD_UART1_CTS_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART1_RTS_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART1_RX_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART1_TX_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART2_CTS_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART2_RTS_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART2_RX_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+set_assignment -soft [get_cells -netlist PAD_UART2_TX_redTSC_redTSC_RSLV_PDN] -targets [get_fpgas RA0_MB0_FA1]; #redTSC_RSLV_PDN
+
+
+# Pin assignment PAD_X4_PMA0_CLK_N
+# Pin assignment PAD_SPI0_RXD
+# Pin assignment PAD_SPI0_TXD
+# Pin assignment PAD_SPI0_SCLK_O
+# Pin assignment PAD_SPI0_CS0_N
+# Pin assignment PAD_SPI1_CS0_N
+# Pin assignment PAD_SPI1_RXD
+# Pin assignment PAD_SPI1_TXD
+# Pin assignment PAD_SPI1_SCLK_O
+# Pin assignment PAD_UART0_TX
+# Pin assignment PAD_UART0_RX
+# Pin assignment PAD_UART0_CTS
+# Pin assignment PAD_UART0_RTS
+# Pin assignment PAD_CAN0_TX
+# Pin assignment PAD_CAN0_RX
+# Pin assignment PAD_CAN_STB
+# Pin assignment PAD_JTAG_TCK
+# Pin assignment PAD_JTAG_TRST_N
+# Pin assignment PAD_JTAG_TMS
+# Pin assignment PAD_JTAG_TDI
+# Pin assignment PAD_JTAG_TDO
+# Pin assignment PAD_I2C0_SCL
+# Pin assignment PAD_I2C0_SDA
+# Pin assignment PAD_I2C1_SCL
+# Pin assignment PAD_I2C1_SDA
+# Pin assignment PAD_I2C2_SCL
+# Pin assignment PAD_I2C2_SDA
+# Pin assignment PAD_GP_IO0
+# Pin assignment PAD_GP_IO1
+# Pin assignment PAD_GP_IO2
+# Pin assignment PAD_GP_IO3
+# Pin assignment PAD_GP_IO4
+# Pin assignment PAD_GP_IO5
+# Pin assignment PAD_GP_IO6
+# Pin assignment PAD_GP_IO7
+# Pin assignment PAD_GP_IO8
+# Pin assignment PAD_GP_IO9
+# Pin assignment PAD_GP_IO10
+# Pin assignment PAD_GP_IO11
+# Pin assignment PAD_GP_IO18
+# Pin assignment PAD_GP_IO19
+# Pin assignment PAD_GP_IO20
+# Pin assignment PAD_SMI0_MDC
+# Pin assignment PAD_SMI0_MDIO
+# Pin assignment PAD_RGMII0_RXD0
+# Pin assignment PAD_RGMII0_RXD1
+# Pin assignment PAD_RGMII0_RXD2
+# Pin assignment PAD_RGMII0_RXD3
+# Pin assignment PAD_RGMII0_RXDV
+# Pin assignment PAD_RGMII0_RXC
+# Pin assignment PAD_RGMII0_TXD0
+# Pin assignment PAD_RGMII0_TXD1
+# Pin assignment PAD_RGMII0_TXD2
+# Pin assignment PAD_RGMII0_TXD3
+# Pin assignment PAD_RGMII0_TXC
+# Pin assignment PAD_RGMII0_TXEN
+# Pin assignment PAD_SMI1_MDC
+# Pin assignment PAD_SMI1_MDIO
+# Pin assignment PAD_RGMII1_RXD0
+# Pin assignment PAD_RGMII1_RXD1
+# Pin assignment PAD_RGMII1_RXD2
+# Pin assignment PAD_RGMII1_RXD3
+# Pin assignment PAD_RGMII1_RXDV
+# Pin assignment PAD_RGMII1_RXC
+# Pin assignment PAD_RGMII1_TXD0
+# Pin assignment PAD_RGMII1_TXD1
+# Pin assignment PAD_RGMII1_TXD2
+# Pin assignment PAD_RGMII1_TXD3
+# Pin assignment PAD_RGMII1_TXC
+# Pin assignment PAD_RGMII1_TXEN
+# Pin assignment FPGA_MMCM_DONE
+set_assignment [get_cells -netlist u0_DUT] -targets [get_fpgas RA0_MB0_FA1]; #RV9200V100
+
+

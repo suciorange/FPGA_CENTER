@@ -1,0 +1,20 @@
+#NET axi_slave_example.rresp_m
+#NET axi_slave_example.awlen_m
+#NET axi_slave_example.wdata_m
+#NET axi_slave_example.awregion_m
+#NET FPGA_TOP.u0_DUT.u0_stg_ss.u0_dw_rgmii_gmac.crg_clk_tx_i_div
+#NET FPGA_TOP.u0_DUT.u0_periph_ss.u0_periph_ss0.u0_efuse_ctrl.u0_op.u0_efuse.fuse_data
+#NET FPGA_TOP.u0_periph_ss.u0_periph_ss0.u0_efuse_ctrl.u0_op.efuse_4k.u0_efuse.fuse_data
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp0_start
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp0_cfg_dat
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp0_start
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp0_cfg_dat
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp2_start
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_gmac_mtl.drp2_cfg_dat
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp2_start
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_dw_rgmii_mtl_dma.drp2_cfg_dat
+
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch0_loopback
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch1_loopback
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch2_loopback
+NET FPGA_TOP.u0_DUT.u0_hsio_ss.u0_cdns_torrent_phy_x4_pcs.U_XGMAC_4LANE_example_top.QUAD0_ch3_loopback

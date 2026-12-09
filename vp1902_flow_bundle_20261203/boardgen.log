@@ -1,0 +1,30 @@
+-----------------------------------------------------------
+redboardgen
+Veloce Prototyping System version: 2025.3_1
+Veloce Prototyping System build: 5859307
+	           Unpublished work. Copyright 2025 Siemens
+	       This material contains trade secrets or otherwise
+	confidential information owned by Siemens Industry Software Inc.
+	  or its affiliates (collectively, "SISW"), or its licensors.
+	 Access to and use of this information is strictly limited as
+	 set forth in the Customer's applicable agreements with SISW.
+Time: Wed Sep 23 19:57:46 2026
+-----------------------------------------------------------
+Warning   [boardgen-80353][01]: No size specified for the DDR4 extension board <DDR4_1> on rack <0>, motherboard <0> and FPGA <FA1>. As a result the default size of 32 GB will be used for this board.
+Warning   [boardgen-80370][01]: Clock distribution coverage is non exhaustive: The motherboard <RA0_MB0> is not covered by a static or a dynamic clock distributor. The motherboard cannot be used for a multi-blade design.
+Info      [boardgen-80200][00]: The extension boards have been renamed by profpga_cs_builder. Do not refer to the names given in the tcl when working on the PHD
+Info      [boardgen-80200][00]: Generating cfg file from tcl file with profpga_cs_builder boardgen/outputs/profpga_cs_project.tcl
+Info      [boardgen-80200][07]: Generating PHD file from cfg file boardgen/outputs/profpga_cs_project/profpga_cs_project.cfg
+Info      [boardgen-30283][74]: Validation of the PHD's hierarchy succeeded!
+Info      [boardgen-30283][77]: Validation of the PHD's custom rules succeeded!
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+1      Warning         boardgen-80353      Default DDR4 extension board size.                              
+1      Warning         boardgen-80370      Clock distribution coverage is non exhaustive.                  
+----------------------------------------------------------------------------------------------------
+
+Boardgen finished with: 
+      5 Info Messages, 2 Warnings

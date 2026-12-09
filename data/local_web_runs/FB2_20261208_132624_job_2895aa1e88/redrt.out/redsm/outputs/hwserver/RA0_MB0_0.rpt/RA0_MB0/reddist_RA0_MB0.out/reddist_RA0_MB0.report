@@ -1,0 +1,36 @@
+
+
+**********************************************************
+
+Date:	Tue Dec  8 13:26:46 2026
+Dtask Host:	fpga01
+Command: 
+
+**********************************************************
+
+10 Longest Task Times: 
+
+#1# RA0_MB0.task fpga01 55 mins. cst: 0 Idx: 1
+
+
+Distributed Task:(rtlc_wrapper) Time Histogram: (total: 1)
+
+       above 20 mins:	1
+       10 - 20 mins:	0
+       5 - 10 mins:	0
+       3 - 5 mins:	0
+       2 - 3 mins:	0
+       1 - 2 mins:	0
+       0 - 1 mins:	0
+*****************************************
+Machine Statistics:  C(complete)  F(fail) 
+-----------------------------
+farm	 Task: C/F
+-----------------------------
+fpga01	1/0
+
+*****************************************
+
+Overall Running Time: 55 minutes.
+
+Dtask Exit at: Tue Dec  8 14:21:17 2026

@@ -1,0 +1,38 @@
+Info [2026-12-08_13:26:36] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out/outputs/minimal_hardware.red22.cfg
+Info [2026-12-08_13:26:36] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-08_13:26:36] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_13:26:36] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_13:26:37] [profpgacs]:All boards connected successfully.
+Info [2026-12-08_13:26:37] [profpgacs]:Checking System compatibility
+Info [2026-12-08_13:27:27] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+Info [2026-12-08_13:27:27] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-08_13:27:27] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_13:27:27] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_13:27:27] [profpgacs]:All boards connected successfully.
+Warning [2026-12-08_13:27:27] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+Warning [2026-12-08_13:27:27] [profpgacs]:Please consider a firmware update to '2026.2'.
+Info [2026-12-08_13:27:27] [profpgacs]:Checking System compatibility
+Info [2026-12-08_13:27:28] [profpgacs]:Checking resource usability
+Info [2026-12-08_13:27:28] [profpgacs]:Checking mandatory reservation
+Info [2026-12-08_13:27:28] [profpgacs]:Resource usability check succeed
+Error [2026-12-08_14:19:01] [profpgacs]:Network: Connection timed out.
+Error [2026-12-08_14:19:01] [profpgacs]:Network: Failed to receive data size: Operation canceled
+Error [2026-12-08_14:19:01] [profpgacs]:Failed to receive response. Error: Connection timed out
+Error [2026-12-08_14:19:01] [profpgacs]:Error receiving response for command 'ProfpgaCmdCustomCall'. Error : Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:19:01] [profpgacs]:Failed to send/execute custom call 'CustomCallAddAccessLog': Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:19:01] [profpgacs]:Failed to add log. Error: Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:19:01] [profpgacs]:Failed to add access log before disconnecting from the motherboard 'rack_0.motherboard_0'
+Error [2026-12-08_14:20:01] [profpgacs]:Network: Connection timed out.
+Error [2026-12-08_14:20:01] [profpgacs]:Network: Failed to receive data size: Operation canceled
+Error [2026-12-08_14:20:01] [profpgacs]:Failed to receive response. Error: Connection timed out
+Error [2026-12-08_14:20:01] [profpgacs]:Error receiving response for command 'ProfpgaCmdSystemCall'. Error : Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:20:01] [profpgacs]:Failed to send/execute system call 'echo 0': Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:20:01] [profpgacs]:Failed to send pipe cleaning command: Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:20:01] [profpgacs]:Failed to send pipe cleaning message for FPGA module 'rack_0.motherboard_0.Fb2': Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:21:01] [profpgacs]:Network: Connection timed out.
+Error [2026-12-08_14:21:01] [profpgacs]:Network: Failed to receive data size: Operation canceled
+Error [2026-12-08_14:21:01] [profpgacs]:Failed to receive response. Error: Connection timed out
+Error [2026-12-08_14:21:01] [profpgacs]:Error receiving response for command 'ProfpgaCmdSystemCall'. Error : Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:21:01] [profpgacs]:Failed to send/execute system call 'echo 0': Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:21:01] [profpgacs]:Failed to send pipe cleaning command: Failed to receive data. (ENetworkRecvFailed)
+Error [2026-12-08_14:21:01] [profpgacs]:Failed to send pipe cleaning message for 'rack_0.motherboard_0' of type 'MB-CS-4M-R1': Failed to receive data. (ENetworkRecvFailed)

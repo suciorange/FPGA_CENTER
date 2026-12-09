@@ -1,0 +1,13 @@
+Info      [redhwserver-94553]: Limit for all messages set to '-1'
+Info      [redhwserver-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 14000
+Exiting from server.
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redhwserver finished with: 
+      2 Info Messages

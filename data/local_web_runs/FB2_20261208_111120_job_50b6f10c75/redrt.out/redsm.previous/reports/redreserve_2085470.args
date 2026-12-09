@@ -1,0 +1,62 @@
+##################### COMMAND LINE ######################
+/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/python3/RedSchedClient.pyc -request system0:RA0_MB0_FB2 -tool_name redrun -job_file redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg -reservation_file /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111120_job_50b6f10c75/redrt.out/redsm/outputs/reservation_1.txt -out_dir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111120_job_50b6f10c75/redrt.out -design_path /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111120_job_50b6f10c75/redrt.out -server 10.11.42.118:56024 -platform skywalker -out_job_file /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111120_job_50b6f10c75/redrt.out/redsm/outputs/profpga_temp.cfg -enable_perfstat -update_parent_process_name redrun -update_parent_process_pid 2085286 -include_args
+
+##################### PLATFORM DETAILS ######################
+Linux-4.18.0-193.el8.x86_64-x86_64-with-glibc2.28
+
+##################### ENVIRONMENT DETAILS ######################
+AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP=1
+ANTIGRAVITY_AGENT=1
+ANTIGRAVITY_AGENTAPI_EXE=/home/rvsilicon.cn/yang.su/.antigravity-hub-server/bin/2.38.0-x64/language_server
+ANTIGRAVITY_APP_DATA_DIR=/home/rvsilicon.cn/yang.su/.gemini/antigravity
+ANTIGRAVITY_CONVERSATION_ID=4d382569-83ae-4767-b903-deeb9c8c87da
+ANTIGRAVITY_CSRF_TOKEN=8897573a-a2e3-4347-8e10-6d82478cf004
+ANTIGRAVITY_ENABLE_CREDENTIAL_IMPORT=1
+ANTIGRAVITY_LS_ADDRESS=localhost:34231
+ANTIGRAVITY_LS_VERSION=hub-2.38.0
+ANTIGRAVITY_PROJECT_ID=e95217bc-7d4e-4739-bc2f-ef93e47f8bdc
+ANTIGRAVITY_SOURCE_METADATA={"tool":{"conversationId":"4d382569-83ae-4767-b903-deeb9c8c87da", "stepIndex":895, "toolCall":{"id":"call_16182998770652513881", "name":"run_command", "argumentsJson":"{\"BypassSandbox\":true,\"CommandLine\":\"python3.8 server.py\",\"IsDaemon\":true,\"WaitMsBeforeAsync\":1500,\"toolSummary\":\"Web server startup\"}"}}, "conversationId":"4d382569-83ae-4767-b903-deeb9c8c87da", "stepIndex":895, "rootConversationId":"4d382569-83ae-4767-b903-deeb9c8c87da", "contentKind":"CONTENT_KIND_CONVERSATION"}
+ANTIGRAVITY_TRAJECTORY_ID=645d8a2e-221a-4066-9c6b-1fd986ef320a
+ANTIGRAVITY_VSCODE_HOST=1
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/301146/bus
+GIT_EDITOR=false
+GIT_PAGER=cat
+HISTCONTROL=ignoredups
+HISTSIZE=1000
+HOME=/home/rvsilicon.cn/yang.su
+HOSTNAME=fpga01
+LANG=en_US.UTF-8
+LD_LIBRARY_PATH=/data/tools/PROFPGA_CS-2026.2/profpga_cs/lib/linux/x86_64/el8:/data/tools/VPS-2026.2/debug/runtime/x86_64/lib:/data/tools/VPS-2026.2/jshpi/lib:/data/tools/VPS-2026.2/os3fp/lib/amd64.linux:/data/tools/VPS-2026.2/os3fp/TBX_25_0_0-VPS-18/lib/linux64_el30_gnu122:/usr/local/lib64
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LOGNAME=yang.su
+MAIL=/var/spool/mail/yang.su
+MGLS_HOME=/data/tools/VPS-2026.2/license/salt/salt_2.6.0/salt_sdk/lnx64
+MGLS_LICENSE_FILE=27017@10.10.51.5
+PAGER=cat
+PATH=/data/tools/VPS-2026.2/bin:/data/tools/VPS-2026.2/partitioner/bin:/data/tools/PROFPGA_CS-2026.2/profpga_cs/bin/linux/x86_64/el8:/data/tools/PROFPGA_CS-2026.2/runtime/bin:/home/rvsilicon.cn/yang.su/.gemini/antigravity/bin:/home/rvsilicon.cn/yang.su/.local/bin:/home/rvsilicon.cn/yang.su/bin:/home/rvsilicon.cn/yang.su/.local/bin:/home/rvsilicon.cn/yang.su/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+PROFPGA_CS=/data/tools/PROFPGA_CS-2026.2/profpga_cs
+PWD=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111120_job_50b6f10c75
+PYTHONPATH=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/python3
+RED22_TRACE=true
+REDRESERVE_HOST=10.11.42.118:56024
+RED_DISABLE_OS_CHECK=1
+RED_FPGA_REQUIRED=1
+RED_HOME=/data/tools/VPS-2026.2
+RED_PROFPGA_CS_HOME=/data/tools/PROFPGA_CS-2026.2/profpga_cs
+RED_RUNTIME_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay
+RUNTIME_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay
+SALT_LICENSE_SERVER=27017@10.10.51.5
+SHELL=/bin/bash
+SHLVL=2
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SSH_CONNECTION=10.11.11.90 58987 10.10.42.153 22
+TCL_LIBRARY=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/tcl/tcl8.6
+TERM=dumb
+USER=yang.su
+VELOCE_HOME=/data/tools/VPS-2026.2/os3fp
+VMW_DISABLE_OS_CHECK=1
+VMW_HOME=/data/tools/VPS-2026.2/os3fp
+XDG_DATA_DIRS=/home/rvsilicon.cn/yang.su/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+XDG_RUNTIME_DIR=/run/user/301146
+XDG_SESSION_ID=353
+_=/data/tools/VPS-2026.2/shared/python/python3.10

@@ -1,0 +1,33 @@
+Info      [redhwserver-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 14000
+13:26:47: : Trace : Generating ip/port vdb file for hwserver...
+
+13:26:47: : Trace : Successfully generated ip/port vdb file: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/ipportinfo/RA0_MB0.vdb
+
+13:27:22: : Trace : Executing hardware server initialization...
+
+13:27:22: : Trace : Skipping hardware scan: connection is abstract ...
+
+Info      [redhwserver-22000]: Received signal: 15 (Terminated). Hence, proceeding the closing hardware server...
+14:21:17: Exiting from server.
+14:21:17: : All connections closed. No active connection.
+14:21:17: PSTAT:   3270.23s |         1.48s |          57.98s |     127 +      92 MB |     11 +      2 MB |   14.72 |             3270.23s | <Perfstat initiated in Redrun.>
+14:21:17: ===============================================================
+redhwserver runtime statistics:
+-- Memory usage : virtual memory size       = 126.676 MB
+                : peak virtual memory size  = 190.676 MB
+                : resident set size         = 10.9141 MB
+                : peak resident set size    = 10.9141 MB
+-- Process time : Wall time                 = 3270.23 second(s)
+                : CPU time                  = 1.48 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redhwserver finished with: 
+      3 Info Messages
+14:21:17: PSTAT:   3270.23s |         1.48s |          57.98s |     127 +      92 MB |     11 +      2 MB |   14.72 |             3270.23s | <hwServer/end>

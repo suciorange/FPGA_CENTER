@@ -1,0 +1,14 @@
+RTLC_OPTIONS =  -enable_red_param_dsp  -allow_ISL   -allow_4ST   -allow_CVD   -allow_GSD   -allow_IAD   -allow_mdr_on_reg   -allow_UFO   -allow_IVM   -fpga_allow_MDR   -fpga_enable_force   -enable_mdr_localization   -enable_presv_alias_flow   -fpga_congestion_opt   -fpga_new_bbox_flow   -fpga_force_parammem   -fpga_enable_med_def    -no_flatten_mod axi4_slave_sm   -no_flatten_mod vps_axi4_slave_sm   -no_flatten_mod axi4_slave_x4_sm   -no_flatten_mod vps_axi4_slave_x4_sm   -no_flatten_mod ddr3_sm   -no_flatten_mod ddr3_sm_unidirect   -no_flatten_mod vps_ddr3_sm   -no_flatten_mod ddr4_sm   -no_flatten_mod ddr4_sm_unidirect   -no_flatten_mod vps_ddr4_sm   -no_flatten_mod lpddr3_sm   -no_flatten_mod lpddr3_sm_unidirect   -no_flatten_mod vps_lpddr3_sm   -no_flatten_mod veloce_lpddr4_sm   -no_flatten_mod lpddr4x1_sm_unidirect   -no_flatten_mod vps_lpddr4x1_sm   -no_flatten_mod mgc_lpddr4_x1_fp   -no_flatten_mod lpddr4x2_sm   -no_flatten_mod lpddr4x2_sm_unidirect   -no_flatten_mod vps_lpddr4x2_sm   -no_flatten_mod mgc_lpddr4_x2_fp   -no_flatten_mod lpddr4x4_sm   -no_flatten_mod lpddr4x4_sm_unidirect   -no_flatten_mod vps_lpddr4x4_sm   -no_flatten_mod mgc_lpddr4_x4_fp   -no_flatten_mod veloce_lpddr5_sm   -no_flatten_mod vps_lpddr5x1_sm   -no_flatten_mod mgc_lpddr5_x1_fp   -no_flatten_mod lpddr5x2_sm   -no_flatten_mod vps_lpddr5x2_sm   -no_flatten_mod mgc_lpddr5_x2_fp   -no_flatten_mod snor_sm   -no_flatten_mod snor_sm_unidirect   -no_flatten_mod vps_snor_sm   -no_flatten_mod strataflash_sm   -no_flatten_mod strataflash_sm_unidirect   -no_flatten_mod vps_strataflash_sm   -no_flatten_mod veloce_emmc_sm   -no_flatten_mod veloce_emmc_core   -no_flatten_mod RED_VFIFO   -disable_alm_aware_synth   -tangled_congestion_opt   -enable_xilinx_lut_cost   -vps_auto_clk_bind   -localized_tbx   -enable_fpga_init_support   -red_enable_ltwt_get   -enable_stable_naming   -en_new_plusargs_arch   -en_lshift_div_opt   -enable_div_radix_four   -red_enable_replay   -enable_fpga_inst_spec_flatten   -red_enable_rst_with_velclockgen   -vps_on_veloce_prep   -fpga_advisor_opt_flow   -fpga_enable_mac_mad   -ignore_initial_block_for_mod red_sm_clk_generator   -write_init_mem_info   -relax_meminit_file_check   -relative_readmem_path   
+GLOB_PLATFORM = RED
+COMP_DISABLE_LARGE_JOBS_ON_DISTRIB = 1
+GLOB_NUM_BOARDS = 1
+GLOB_ROOT = soc2_top
+RTLC_OPT_FLOW = capAndperf
+RTLC_ADVISOR_OPTIONS = -no_auto_dissolve -disable_aggr_flattening -fpga_advisor_opt_flow
+RTLC_FPGA_TARGET_TECH = Versal
+GLOB_DESIGN_LANGUAGE_IS_VLOG = 1
+GLOB_VELOCE_APP_MODE = red_ice_tbx
+COMP_COMODEL_PARTITION_FILE = _red_veloce.med/multiComodelPartition.txt
+RTLC_LIB_LIST_FILE = veloce.map
+GLOB_APP_MODE = TBX
+GLOB_DESIGN_LANGUAGE = verilog

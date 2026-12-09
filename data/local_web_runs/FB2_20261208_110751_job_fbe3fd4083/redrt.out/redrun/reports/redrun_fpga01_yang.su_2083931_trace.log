@@ -1,0 +1,89 @@
+11:07:54: #####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+11:07:54: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/tcl/tcl8.6
+11:07:54: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/tcl/tcl8.6
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/data/tools/VPS-2026.2'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/data/tools/PROFPGA_CS-2026.2/profpga_cs'.
+11:07:55: : Trace     [redrun-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+11:07:55: : Trace     [redrun-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+11:07:55: : Trace     [redrun-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+11:07:55: : Trace     [redrun-unk  ]: : All FPGAs PCIeEnabled = true
+11:07:55: : Trace     [redrun-unk  ]: : Loaded 14 valid event IDs from db.
+11:07:55: : Trace     [redrun-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+11:07:55: : Trace     [redrun-unk  ]: : Instantiating SkywalkerPlatform
+11:07:55: : Trace     [redrun-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_runtime_overlay/lib.linux64_gnu122/libruntime_apps.so]
+11:07:55: : Trace     [redrun-unk  ]: : dlopen successful
+11:07:55: : Trace     [redrun-unk  ]: : Successfully initialised symbol table for B10apps library.
+11:07:55: : Trace     [redrun-unk  ]: : Info: HAL library is giving preference to RPATH
+11:07:55: : Trace     [redrun-unk  ]: : Connecting with session using unix socket through file redrt.out/redsm/outputs/unSF
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 97) to Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22009 Acquiring License...
+Info      [redrun-22009]: Acquiring License...
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 98) received from Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 118) to Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 119) received from Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 120) to Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 1
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 121) received from Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 12) to Unix server. Packet data: -pid 2083931 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110751_job_fbe3fd4083/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110751_job_fbe3fd4083/redrt.out
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 13) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110751_job_fbe3fd4083/redcomp.out
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 24) to Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 86) received from Unix server. Packet data: 0
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 25) received from Unix server. Packet data: 0
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 26) to Unix server. Packet data: 
+11:07:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 27) received from Unix server. Packet data: 1
+11:07:55: : Trace     [redrun-unk  ]: : Memory split support is enabled.
+11:07:55: : Trace     [redrun-unk  ]: : Env RED_COMPILE_DIR is: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_110751_job_fbe3fd4083/redcomp.out
+11:07:56: WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+11:07:56: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 91) to Unix server. Packet data: -type no_type -id 24486
+11:07:56: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 94) received from Unix server. Packet data: 
+11:07:56: : Trace     [redrun-unk  ]: : Timimg check is enabled for test.
+11:07:56: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 16) to Unix server. Packet data: 
+11:07:56: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 50) received from Unix server. Packet data: 22200 Configuration Failed. Please set correct 'REDRESERVE_HOST'
+Error     [redrun-22200]: Configuration Failed. Please set correct 'REDRESERVE_HOST'
+11:07:56: WEB_ERROR:configure:Failed to set the configuration file
+11:07:56: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 4) to Unix server. Packet data: 
+11:07:56: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 5) received from Unix server. Packet data: 
+11:07:58: : waitSMClose: reaped process redsm
+11:07:58: : Skipping close due to non-zero return status: 0
+11:07:58: PSTAT:      3.26s |         0.18s |           0.06s |     223 +     187 MB |     41 +     32 MB |   48.10 |                3.26s | <Perfstat initiated in Redrun.>
+11:07:58: ===============================================================
+redrun runtime statistics:
+-- Memory usage : virtual memory size       = 223.113 MB
+                : peak virtual memory size  = 287.113 MB
+                : resident set size         = 40.5312 MB
+                : peak resident set size    = 40.5312 MB
+-- Process time : Wall time                 = 3.25603 second(s)
+                : CPU time                  = 0.18 second(s)
+===============================================================
+Info      [redrun-20008]: Cleaning up ...
+11:07:58: : auto_out_dir 0 preserve_out_dir 0 return_status 0 redlogger_exit_status 1
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+1      Warning         redrun-24060        Executable path not found.                                      
+2      Warning         redrun-24217        VPS package override warning.                                   
+1      Error           redrun-22200        Runtime General Error.                                          
+----------------------------------------------------------------------------------------------------
+
+Redrun finished with: 
+      9 Info Messages, 3 Warnings, 1 Error
+11:07:58: PSTAT:      3.26s |         0.19s |           0.06s |     223 +     187 MB |     41 +     32 MB |   48.10 |                3.26s | <redrun/end>

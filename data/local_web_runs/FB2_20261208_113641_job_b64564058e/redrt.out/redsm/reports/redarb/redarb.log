@@ -1,0 +1,23 @@
+Info      [redarb-22000]: Unix Server: Unix Acceptor created through file redrt.out/redsm/outputs/redarb/unSF
+Info      [redarb-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 15000
+Info      [redarb-24966]: FPGA_REQUIRED set to 1, and processing in threads 1
+Info      [redarb-24966]: Arbitrator process complete. Exiting the process....
+===============================================================
+redarb_mmi runtime statistics:
+-- Memory usage : virtual memory size       = 501.141 MB
+                : peak virtual memory size  = 573.004 MB
+                : resident set size         = 22.9492 MB
+                : peak resident set size    = 29.2969 MB
+-- Process time : Wall time                 = 165.403 second(s)
+                : CPU time                  = 0.64 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redarb finished with: 
+      4 Info Messages

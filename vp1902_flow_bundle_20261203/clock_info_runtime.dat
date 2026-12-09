@@ -1,0 +1,6 @@
+fpga:RA0_MB0_FA1     type:1     idx:0     clock_name:FPGA_SEC_10M
+fpga:RA0_MB0_FA1     type:1     idx:1     clock_name:FPGA_XGMAC_FREERUN_200M
+fpga:RA0_MB0_FA1     type:1     idx:2     clock_name:PAD_OSC_XIN
+fpga:RA0_MB0_FA1     type:1     idx:3     clock_name:clk_rgmii_drp
+fpga:RA0_MB0_FA1     type:1     idx:4     clock_name:u0_pll_cpu_FPGA_REF_CLK
+fpga:RA0_MB0_FA1     type:1     idx:5     clock_name:u0_pll_sys_FPGA_REF_CLK

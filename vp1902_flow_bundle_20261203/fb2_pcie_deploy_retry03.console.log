@@ -1,0 +1,201 @@
+yang.su@192.168.21.15's password: 
+[H[2J		[1;32myang.su,[0m  JumpServer 开源堡垒机
+
+	1) 输入 [1;32m部分IP，主机名，备注[0m 进行搜索登录(如果唯一).
+	2) 输入 [1;32m/ + IP，主机名，备注[0m 进行搜索，如：/192.168.
+	3) 输入 [1;32mp[0m 进行显示您有权限的资产.
+	4) 输入 [1;32mg[0m 进行显示您有权限的节点.
+	5) 输入 [1;32mh[0m 进行显示您有权限的主机.
+	6) 输入 [1;32md[0m 进行显示您有权限的数据库.
+	7) 输入 [1;32mk[0m 进行显示您有权限的Kubernetes.
+	8) 输入 [1;32mr[0m 进行刷新最新的机器和节点信息.
+	9) 输入 [1;32ms[0m 进行中文-English-日本語语言切换.
+	10) 输入 [1;32m?[0m 进行显示帮助.
+	11) 输入 [1;32mq[0m 进行退出.
+Opt> p
+[H[2J  [1;32mID[0m | [1;32m名称  [0m | [1;32m地址         [0m | [1;32m平台         [0m | [1;32m组织          [0m | [1;32m备注         [0m  
+-----+--------+---------------+---------------+----------------+----------------
+  1  | fpga   | 192.168.21.31 | Linux         | Default        |                
+  2  | fpga2  | 192.168.21.32 | Linux         | Default        |                
+[32m页码：1，每页行数：16，总页数：1，总数量：2[0m
+[32m提示：输入资产ID直接登录，二级搜索使用 // + 字段，如：//192 上一页：b 下一页：n[0m
+[32m搜索：[0m
+[Host]> 2
+username: yang.su
+yang.su's password: 
+开始连接到 user()@192.168.21.32  0.00.0
+]2;ssh://@192.168.21.32Activate the web console with: systemctl enable --now cockpit.socket
+
+Register this system with Red Hat Insights: insights-client --register
+Create an account or view all your systems at https://red.ht/insights-dashboard
+Last login: Tue Dec  1 21:10:29 2026 from 192.168.21.15
+yang.su@fpga2:~>>__FPGA2_LOGIN_CONFIRMED__
+source /fpga/vp1902_redreserve.csh; echo __STEP_SOURCE_ENV_${status}__
+[VP1902] REDRESERVE_HOST=vhost2:56024
+[VP1902] Querying current reservations...
+             res                   job     running               start                      systems                    fpga                user                     comment                 
+------------------------------   -------   -------   ------------------------------   --------------------   -------------------------   --------   ----------------------------------------
+__STEP_SOURCE_ENV_0__
+yang.su@fpga2:~>>hostname; whoami; echo __STEP_FPGA2_IDENTITY_${status}__
+fpga2
+yang.su
+__STEP_FPGA2_IDENTITY_0__
+yang.su@fpga2:~>>set WORK = /fpga/ysu/pcie_fb2_`date +%Y%m%d_%H%M%S`; echo __STEP_SET_WORK_${status}__
+__STEP_SET_WORK_0__
+yang.su@fpga2:~>>echo __WORK_PATH__${WORK}__
+__WORK_PATH__/fpga/ysu/pcie_fb2_20261201_212235__
+yang.su@fpga2:~>>REMOTE_WORK=/fpga/ysu/pcie_fb2_20261201_212235
+mkdir "$WORK"; echo __STEP_MKDIR_WORK_${status}__
+__STEP_MKDIR_WORK_0__
+yang.su@fpga2:~>>cd "$WORK"; echo __STEP_CD_WORK_${status}__
+__STEP_CD_WORK_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>test -r "/run_db.nobkup/RV9200V100/netflow/ysu/PCIE/pcie_vp1902_pdi_build/run_eth_min_pcie_20261201/pdi_run_retry05/redcomp.out/redcomp.outputs.20261202_092956.tar.gz"; echo __STEP_CHECK_SHARED_ARCHIVE_${status}__
+__STEP_CHECK_SHARED_ARCHIVE_1__
+yang.su@fpga2:pcie_fb2_20261201_212235>>__SHARED_ARCHIVE_UNAVAILABLE__ using base64 transfer
+stty -echo; echo __STEP_TTY_ECHO_OFF_${status}__
+__STEP_TTY_ECHO_OFF_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>yang.su@fpga2:pcie_fb2_20261201_212235>>__STEP_TTY_ECHO_ON_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>sha256sum redcomp.out.tar.gz; echo __STEP_ARCHIVE_SHA256_${status}__
+b9033dcbbfa9001a1a9dfd369760c637a52071622762b79b7f9bfa26b241a094  redcomp.out.tar.gz
+__STEP_ARCHIVE_SHA256_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>tar -xzf redcomp.out.tar.gz; echo __STEP_EXTRACT_ARCHIVE_${status}__
+__STEP_EXTRACT_ARCHIVE_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>test -s redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg && test -s redcomp.out/outputs/generated_bitstreams/RA0_MB0_FA1.pdi; echo __STEP_CHECK_REQUIRED_FILES_${status}__
+__STEP_CHECK_REQUIRED_FILES_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>sha256sum redcomp.out/outputs/generated_bitstreams/RA0_MB0_FA1.pdi; echo __STEP_PDI_SHA256_${status}__
+b315d1ccfa5e06d35f46f9e6f0cf1abd24ebee86267047316e5872f4c9ed1067  redcomp.out/outputs/generated_bitstreams/RA0_MB0_FA1.pdi
+__STEP_PDI_SHA256_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>python3 -c 'from pathlib import Path; src=Path("redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg"); text=src.read_text(); assert text.count("fpga_id = 5;") == 1; Path("redcomp.out/outputs/fb2_jobid6.red22.cfg").write_text(text.replace("fpga_id = 5;", "fpga_id = 6;"))'; echo __STEP_CREATE_JOBID_CONFIG_${status}__
+__STEP_CREATE_JOBID_CONFIG_0__
+yang.su@fpga2:pcie_fb2_20261201_212235>>redrun
+#####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2025.3_1
+#    Build: 5859307
+#    Unpublished work. Copyright 2025 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/tool/Mentor/VPS/2025.3'.
+Info      [redrun-22009]: Acquiring License...
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+[1;39;49m@redrun[0m> __REDRUN_READY__
+
+__REDRUN_STEP_CONFIGURE_FB2_START__
+configure -cfg redcomp.out/outputs/fb2_jobid6.red22.cfg -system system0 -location RA0_MB0_FB2
+Info      [redrun-22000]: Acquiring reservation through scheduler...
+Info      [redreserve-81439]: Wrote reservation file '/fpga/ysu/pcie_fb2_20261201_212235/redrt.out/redsm/outputs/reservation_1.txt'
+Info      [redrun-22000]: Reservation clock map sent
+Info      [redrun-22000]: Reservation motherboard index sent
+Warning   [redrun-24724]: RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+Info      [redrun-22000]: Arbitrator is launched successfully
+Info      [redrun-22005]: /fpga/ysu/pcie_fb2_20261201_212235/redrt.out/redsm/outputs/redrun_profpga_temp.cfg created.
+[1;39;49m@redrun[0m> __REDRUN_STEP_CONFIGURE_FB2_END__
+
+__REDRUN_STEP_DOWNLOAD_FB2_ONCE_START__
+download -v -t 900 -init_timeout 180
+Info      [redrun-22000]: Starting hardware server
+Info      [redrun-22000]: Opening connection to platform profpga_cs ...
+Info      [redrun-22000]: Downloading bitstream ...
+Info [2026-12-01_21:32:37] [profpgacs]:Successfully parsed config file /fpga/ysu/pcie_fb2_20261201_212235/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-01_21:32:37] [profpgacs]:Resource reservation succeeded for job '0x5'
+Info      [redrun-22000]: ProfpgaCS hardware reservation successful for jobId 5
+Info [2026-12-01_21:32:37] [profpgacs]:Using libprofpga_cs of version 1.5832759 built at Oct 31 2025 01:12:45
+Info [2026-12-01_21:32:37] [profpgacs]:Successfully parsed config file /fpga/ysu/pcie_fb2_20261201_212235/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+Info [2026-12-01_21:32:37] [profpgacs]:All boards connected successfully.
+Info [2026-12-01_21:32:37] [profpgacs]:Checking System compatibility
+Info [2026-12-01_21:32:38] [profpgacs]:Checking resource usability
+Info [2026-12-01_21:32:38] [profpgacs]:Resource usability check succeed
+Info [2026-12-01_21:32:38] [profpgacs]:Disable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-01_21:32:38] [profpgacs]:Programming ref clock generators for motherboard  'rack_0.motherboard_0'
+Warning [2026-12-01_21:32:38] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0. Please specify clk_0_source in ref_clk if you want to configure it.
+Warning [2026-12-01_21:32:38] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0. Please specify clk_1_source in ref_clk if you want to configure it.
+Warning [2026-12-01_21:32:38] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0. Please specify clk_2_source in ref_clk if you want to configure it.
+Info [2026-12-01_21:32:38] [profpgacs]:Enable 12V for site 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-01_21:32:38] [profpgacs]:Enabling PSU_AUX_RUN signal for 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-01_21:32:39] [profpgacs]:Programming local clock generator rack_0.motherboard_0.Fb2...
+Warning [2026-12-01_21:32:39] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0.Fb2. Please specify clk_0_source in ref_clk if you want to configure it.
+Warning [2026-12-01_21:32:39] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0.Fb2. Please specify clk_1_source in ref_clk if you want to configure it.
+Warning [2026-12-01_21:32:39] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0.Fb2. Please specify clk_2_source in ref_clk if you want to configure it.
+Info [2026-12-01_21:32:39] [profpgacs]:Programming ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+Info [2026-12-01_21:32:39] [profpgacs]:Successfully programmed ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+Info [2026-12-01_21:32:39] [profpgacs]:Using following bitstream file for programming infrastructure FPGA: /tool/Mentor/VPS/2025.3/profpga_cs/fw/bitfiles/FM-CS-XCVP1902-R2_IF_FPGA.bit
+ 11.9 [=======>                                                       ] 23.7 [==============>                                                ] 35.6 [======================>                                        ] 47.4 [=============================>                                 ] 59.3 [====================================>                          ] 71.1 [============================================>                  ] 83.0 [===================================================>           ] 94.8 [==========================================================>    ]100.0 [==============================================================>]
+Info [2026-12-01_21:32:43] [profpgacs]:Configuration complete(done pin of fpga high) after 10000 ms
+Info [2026-12-01_21:32:43] [profpgacs]:Enable reference clocks for FPGA rack_0.motherboard_0.Fb2...
+Info [2026-12-01_21:32:45] [profpgacs]:Configure boot mode of user fpga 'rack_0.motherboard_0.Fb2'
+Info [2026-12-01_21:32:45] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB1V0'
+Info [2026-12-01_21:32:45] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB2V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB3V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB1V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB2V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB3V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD1V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD3V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH1V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH2V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1800' for connector 'TJ3V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK1V0'
+Info [2026-12-01_21:32:46] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK2V0'
+Info [2026-12-01_21:32:46] [profpgacs]:Powering up user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-01_21:32:47] [profpgacs]:Program master clocks for motherboard 'rack_0.motherboard_0'
+Info [2026-12-01_21:32:47] [profpgacs]:  Motherboard 'rack_0.motherboard_0': programm master clock 'Clk2' for 20000000 Hz
+Info [2026-12-01_21:32:47] [profpgacs]:Configure crossbars for motherboard 'rack_0.motherboard_0'
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No setting defined for distributed clock 'Clk2'. Skipping crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk3' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No clock setting defined for clock 'Clk7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Clock crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No setting defined for distributed sync 'Sync2'. Skipping crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync3' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:No sync setting defined for sync 'Sync7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:47] [profpgacs]:Sync crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-01_21:32:48] [profpgacs]:Program user fpga 'rack_0.motherboard_0.Fb2' with bitstream /fpga/ysu/pcie_fb2_20261201_212235/redcomp.out/outputs/./generated_bitstreams/RA0_MB0_FA1.pdi ... 
+  0.4 [>                                                              ]  0.8 [>                                                              ]  1.2 [>                                                              ]  1.6 [>                                                              ]  1.9 [=>                                                             ]  2.3 [=>                                                             ]  2.7 [=>                                                             ]  3.1 [=>                                                             ]  3.5 [==>                                                            ]  3.9 [==>                                                            ]  4.3 [==>                                                            ]  4.7 [==>                                                            ]  5.0 [===>                                                           ]  5.4 [===>                                                           ]  5.8 [===>                                                           ]  6.2 [===>                                                           ]  6.6 [====>                                                          ]  7.0 [====>                                                          ]  7.4 [====>                                                          ]  7.8 [====>                                                          ]  8.1 [=====>                                                         ]  8.5 [=====>                                                         ]  8.9 [=====>                                                         ]  9.3 [=====>                                                         ]  9.7 [======>                                                        ] 10.1 [======>                                                        ] 10.5 [======>                                                        ] 10.9 [======>                                                        ] 11.2 [======>                                                        ] 11.6 [=======>                                                       ] 12.0 [=======>                                                       ] 12.4 [=======>                                                       ] 12.8 [=======>                                                       ] 13.2 [========>                                                      ] 13.6 [========>                                                      ] 14.0 [========>                                                      ] 14.3 [========>                                                      ] 14.7 [=========>                                                     ] 15.1 [=========>                                                     ] 15.5 [=========>                                                     ] 15.9 [=========>                                                     ] 16.3 [==========>                                                    ] 16.7 [==========>                                                    ] 17.1 [==========>                                                    ] 17.4 [==========>                                                    ] 17.8 [===========>                                                   ] 18.2 [===========>                                                   ] 18.6 [===========>                                                   ] 19.0 [===========>                                                   ] 19.4 [============>                                                  ] 19.8 [============>                                                  ] 20.2 [============>                                                  ] 20.5 [============>                                                  ] 20.9 [============>                                                  ] 21.3 [=============>                                                 ] 21.7 [=============>                                                 ] 22.1 [=============>                                                 ] 22.5 [=============>                                                 ] 22.9 [==============>                                                ] 23.3 [==============>                                                ] 23.6 [==============>                                                ] 24.0 [==============>                                                ] 24.4 [===============>                                               ] 24.8 [===============>                                               ] 25.2 [===============>                                               ] 25.6 [===============>                                               ] 26.0 [================>                                              ] 26.4 [================>                                              ] 26.7 [================>                                              ] 27.1 [================>                                              ] 27.5 [=================>                                             ] 27.9 [=================>                                             ] 28.3 [=================>                                             ] 28.7 [=================>                                             ] 29.1 [==================>                                            ] 29.5 [==================>                                            ] 29.9 [==================>                                            ] 30.2 [==================>                                            ] 30.6 [==================>                                            ] 31.0 [===================>                                           ] 31.4 [===================>                                           ] 31.8 [===================>                                           ] 32.2 [===================>                                           ] 32.6 [====================>                                          ] 33.0 [====================>                                          ] 33.3 [====================>                                          ] 33.7 [====================>                                          ] 34.1 [=====================>                                         ] 34.5 [=====================>                                         ] 34.9 [=====================>                                         ] 35.3 [=====================>                                         ] 35.7 [======================>                                        ] 36.1 [======================>                                        ] 36.4 [======================>                                        ] 36.8 [======================>                                        ] 37.2 [=======================>                                       ] 37.6 [=======================>                                       ] 38.0 [=======================>                                       ] 38.4 [=======================>                                       ] 38.8 [========================>                                      ] 39.2 [========================>                                      ] 39.5 [========================>                                      ] 39.9 [========================>                                      ] 40.3 [========================>                                      ] 40.7 [=========================>                                     ] 41.1 [=========================>                                     ] 41.5 [=========================>                                     ] 41.9 [=========================>                                     ] 42.3 [==========================>                                    ] 42.6 [==========================>                                    ] 43.0 [==========================>                                    ] 43.4 [==========================>                                    ] 43.8 [===========================>                                   ] 44.2 [===========================>                                   ] 44.6 [===========================>                                   ] 45.0 [===========================>                                   ] 45.4 [============================>                                  ] 45.7 [============================>                                  ] 46.1 [============================>                                  ] 46.5 [============================>                                  ] 46.9 [=============================>                                 ] 47.3 [=============================>                                 ] 47.7 [=============================>                                 ] 48.1 [=============================>                                 ] 48.5 [==============================>                                ] 48.8 [==============================>                                ] 49.2 [==============================>                                ] 49.6 [==============================>                                ] 50.0 [===============================>                               ] 50.4 [===============================>                               ] 50.8 [===============================>                               ] 51.2 [===============================>                               ] 51.6 [===============================>                               ] 51.9 [================================>                              ] 52.3 [================================>                              ] 52.7 [================================>                              ] 53.1 [================================>                              ] 53.5 [=================================>                             ] 53.9 [=================================>                             ] 54.3 [=================================>                             ] 54.7 [=================================>                             ] 55.0 [==================================>                            ] 55.4 [==================================>                            ] 55.8 [==================================>                            ] 56.2 [==================================>                            ] 56.6 [===================================>                           ] 57.0 [===================================>                           ] 57.4 [===================================>                           ] 57.8 [===================================>                           ] 58.1 [====================================>                          ] 58.5 [====================================>                          ] 58.9 [====================================>                          ] 59.3 [====================================>                          ] 59.7 [=====================================>                         ] 60.1 [=====================================>                         ] 60.5 [=====================================>                         ] 60.9 [=====================================>                         ] 61.3 [=====================================>                         ] 61.6 [======================================>                        ] 62.0 [======================================>                        ] 62.4 [======================================>                        ] 62.8 [======================================>                        ] 63.2 [=======================================>                       ] 63.6 [=======================================>                       ] 64.0 [=======================================>                       ] 64.4 [=======================================>                       ] 64.7 [========================================>                      ] 65.1 [========================================>                      ] 65.5 [========================================>                      ] 65.9 [========================================>                      ] 66.3 [=========================================>                     ] 66.7 [=========================================>                     ] 67.1 [=========================================>                     ] 67.5 [=========================================>                     ] 67.8 [==========================================>                    ] 68.2 [==========================================>                    ] 68.6 [==========================================>                    ] 69.0 [==========================================>                    ] 69.4 [===========================================>                   ] 69.8 [===========================================>                   ] 70.2 [===========================================>                   ] 70.6 [===========================================>                   ] 70.9 [===========================================>                   ] 71.3 [============================================>                  ] 71.7 [============================================>                  ] 72.1 [============================================>                  ] 72.5 [============================================>                  ] 72.9 [=============================================>                 ] 73.3 [=============================================>                 ] 73.7 [=============================================>                 ] 74.0 [=============================================>                 ] 74.4 [==============================================>                ] 74.8 [==============================================>                ] 75.2 [==============================================>                ] 75.6 [==============================================>                ] 76.0 [===============================================>               ] 76.4 [===============================================>               ] 76.8 [===============================================>               ] 77.1 [===============================================>               ] 77.5 [================================================>              ] 77.9 [================================================>              ] 78.3 [================================================>              ] 78.7 [================================================>              ] 79.1 [=================================================>             ] 79.5 [=================================================>             ] 79.9 [=================================================>             ] 80.2 [=================================================>             ] 80.6 [=================================================>             ] 81.0 [==================================================>            ] 81.4 [==================================================>            ] 81.8 [==================================================>            ] 82.2 [==================================================>            ] 82.6 [===================================================>           ] 83.0 [===================================================>           ] 83.3 [===================================================>           ] 83.7 [===================================================>           ] 84.1 [====================================================>          ] 84.5 [====================================================>          ] 84.9 [====================================================>          ] 85.3 [====================================================>          ] 85.7 [=====================================================>         ] 86.1 [=====================================================>         ] 86.4 [=====================================================>         ] 86.8 [=====================================================>         ] 87.2 [======================================================>        ] 87.6 [======================================================>        ] 88.0 [======================================================>        ] 88.4 [======================================================>        ] 88.8 [=======================================================>       ] 89.2 [=======================================================>       ] 89.6 [=======================================================>       ] 89.9 [=======================================================>       ] 90.3 [========================================================>      ] 90.7 [========================================================>      ] 91.1 [========================================================>      ] 91.5 [========================================================>      ] 91.9 [========================================================>      ] 92.3 [=========================================================>     ] 92.7 [=========================================================>     ] 93.0 [=========================================================>     ] 93.4 [=========================================================>     ] 93.8 [==========================================================>    ] 94.2 [==========================================================>    ] 94.6 [==========================================================>    ] 95.0 [==========================================================>    ] 95.4 [===========================================================>   ] 95.8 [===========================================================>   ] 96.1 [===========================================================>   ] 96.5 [===========================================================>   ] 96.9 [============================================================>  ] 97.3 [============================================================>  ] 97.7 [============================================================>  ] 98.1 [============================================================>  ] 98.5 [=============================================================> ] 98.9 [=============================================================> ] 99.2 [=============================================================> ] 99.6 [=============================================================> ]100.0 [==============================================================>]
+Info [2026-12-01_21:33:48] [profpgacs]:FPGA configuration successful
+Info [2026-12-01_21:33:48] [profpgacs]:Wait for DONE bit on 'rack_0.motherboard_0.Fb2' to get high ... 
+Info [2026-12-01_21:33:50] [profpgacs]:Update IDs (job_id = 5 motherboard_id = 0 fpga_id = 4) for FPGA module 'rack_0.motherboard_0.Fb2'.
+Info [2026-12-01_21:33:50] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.
+Info [2026-12-01_21:33:51] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-01_21:33:51] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info      [redrun-22000]: Retrieving FPGA information from hardware...
+Error     [redrun-24242](suppressible): Feedback errors are reported in instance 'CLUSTER_0_1_MIG' for signal 'mmcm_locked' on FPGA 'RA0_MB0_FA1'.
+Error     [redrun-24242](suppressible): Feedback errors are reported in instance 'CLUSTER_0_1_MIG' for signal 'init_calib_complete' on FPGA 'RA0_MB0_FA1'.
+Error     [redrun-24242](suppressible): Feedback errors are reported in instance 'CLUSTER_0_1_MEM_INIT' for signal 'memory_init_complete_output' on FPGA 'RA0_MB0_FA1'.
+Error     [redrun-24242](suppressible): Feedback errors are reported in instance 'U_RED_MACRO_RED_MACRO_SKYWALKER' for signal 'events_record_init_done' on FPGA 'RA0_MB0_FA1'.
+
+ +-----------------------------------------------------------------------------------+
+ +----------------                                                     --------------+
+ +----------------                 RUNTIME EVENTS RECORD               --------------+
+ +----------------                                                     --------------+
+ +-----------------------------------------------------------------------------------+
+
+Error     [redrun-20026]: Infrastructure errors are detected post downloading bitstreams.
+[1;39;49m@redrun[0m> __REDRUN_STEP_DOWNLOAD_FB2_ONCE_END__
+__FB2_DEPLOY_FAILED__ DOWNLOAD_FB2_ONCE: redrun reported an error
+SSH_EXIT_STATUS=0 SIGNAL_STATUS=None

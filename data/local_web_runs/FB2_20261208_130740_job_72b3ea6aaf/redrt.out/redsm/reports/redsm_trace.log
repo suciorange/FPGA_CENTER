@@ -1,0 +1,124 @@
+13:07:42: #####################################################################
+#    Veloce Prototyping System
+#    redsm
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+13:07:42: Unix Server: Listening through file 'redrt.out/redsm/outputs/unSF'
+13:07:42: TCP Server: Listening on port '53534'
+13:07:42: : Trace     [redsm-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+
+13:07:42: : Trace     [redsm-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+
+13:07:42: : Trace     [redsm-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+
+13:07:42: : Trace     [redsm-unk  ]: : All FPGAs PCIeEnabled = true
+
+13:07:42: : Trace     [redsm-unk  ]: : Loaded 14 valid event IDs from db.
+
+13:07:42: : Trace     [redsm-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+
+13:07:42: : Trace     [redsm-unk  ]: : No memory cluster information in wrap database for compile_dir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redcomp.out
+
+13:07:42: : Trace     [redsm-unk  ]: : Mig cluster is present 0
+
+13:07:42: Unix Server: Listening through file 'redrt.out/redsm/outputs/unSF'
+Info      [redsm-28500][01]: VPS runtime session started.
+13:07:43: Unix Server: Packet(ID: 97) received from Unix client. Packet data: 
+13:07:43: : Platform handle absent.
+13:07:43: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22009 Acquiring License...
+Info      [redsm-22009][03]: Acquiring License...
+13:07:43: : Trace     [redsm-unk  ]: : No licenses needs to be checked out from wrap db.
+
+13:07:43: Unix Server: Sending packet(ID: 98) to Unix client. Packet data: 
+13:07:43: Unix Server: Packet(ID: 118) received from Unix client. Packet data: 
+13:07:43: : Platform handle absent.
+13:07:43: : Trace     [redsm-unk  ]: : Instantiating SMPlatform
+
+
+13:07:43: : Trace     [redsm-unk  ]: : Instantiating SkywalkerPlatform
+
+
+13:07:43: : Trace     [redsm-unk  ]: : Reservation host:10.11.42.118:56024 is picked from REDRESERVE_HOST
+
+13:07:43: : Trace     [redsm-unk  ]: : Reservation file:/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/reservation_1.txt is picked from REDRESERVE_RESERVATION_FILE
+
+13:07:53: Warning   [redreserve-81519]: The version of redreserve is newer than the version of redreserve-server. Either change your REDRESERVE_HOST to point to a newer server, or set RED_REDRESERVE_HOME to a RED_HOME whose version is '2025.3_1' or earlier.
+13:07:53: Internal Error [redreserve-81446]: (RedSchedServer.py:673): Unrecognized command 'REDSCHED_CMD_UPDATE_RESERVATION_DATA' from user yang.su@10.10.42.153.
+13:07:53: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: Process RedSched closed.
+13:07:53: 
+13:07:53: : Trace     [redsm-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/libruntime_apps.so]
+
+13:07:53: : Trace     [redsm-unk  ]: : dlopen successful
+
+13:07:53: : Trace     [redsm-unk  ]: : Successfully initialised symbol table for apps library.
+
+13:07:53: : Trace     [redsm-unk  ]: : Object of RedRuntimeApps.
+
+13:07:53: : Trace     [redsm-unk  ]: : Info: HAL library is giving preference to RPATH
+
+13:07:53: Unix Server: Sending packet(ID: 119) to Unix client. Packet data: 
+13:07:53: Unix Server: Packet(ID: 120) received from Unix client. Packet data: 
+13:07:53: Unix Server: Sending packet(ID: 44) to Unix client. Packet data: 1
+13:07:53: Unix Server: Sending packet(ID: 121) to Unix client. Packet data: 
+13:07:53: Unix Server: Packet(ID: 45) received from Unix client. Packet data: 
+13:07:53: Unix Server: Packet(ID: 12) received from Unix client. Packet data: -pid 2128450 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redrt.out
+13:07:53: : Registering client
+13:07:53: : Client is registered on unix socket
+13:07:53: : Client name redrun and pid 2128450
+13:07:53: Unix Server: Sending packet(ID: 13) to Unix client. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redcomp.out
+13:07:53: Unix Server: Packet(ID: 24) received from Unix client. Packet data: 
+13:07:53: Unix Server: Sending packet(ID: 86) to Unix client. Packet data: 0
+13:07:53: Unix Server: Sending packet(ID: 25) to Unix client. Packet data: 0
+13:07:53: Unix Server: Packet(ID: 26) received from Unix client. Packet data: 
+13:07:53: Unix Server: Sending packet(ID: 27) to Unix client. Packet data: 1
+13:07:54: Unix Server: Packet(ID: 91) received from Unix client. Packet data: -type no_type -id 24486
+Info      [redsm-24276][01]: Message with ID '24486' suppressed.
+13:07:54: Unix Server: Sending packet(ID: 94) to Unix client. Packet data: 
+13:07:54: Unix Server: Packet(ID: 16) received from Unix client. Packet data: 
+13:07:54: : Trace     [redsm-unk  ]: : checkReserveJob
+
+13:07:54: : Trace     [redsm-unk  ]: : Opened reservation file [/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/reservation_1.txt]
+
+13:07:54: : Trace     [redsm-unk  ]: : [RA0_MB0] motherboard is being mapped to [RA0_MB0] motherboard
+
+13:07:54: : Trace     [redsm-unk  ]: : [RA0_MB0_CLK1] clock is being mapped to [LOC_CLK3] clock which is generating on [RA0_MB0]
+
+13:07:54: : Trace     [redsm-unk  ]: : [RA0_MB0_FA1] fpga is being mapped to [RA0_MB0_FB2] fpga 
+
+13:07:54: : Trace     [redsm-unk  ]: : Reservation params: redsched_host[10.11.42.118:56024] rid[250324526] job_id[5] system[system0] host[system0] location[] -chassis[0]
+
+13:07:54: Unix Server: Sending packet(ID: 126) to Unix client. Packet data: -source RA0_MB0_CLK1 -value 3 -generator RA0_MB0
+13:07:54: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22000 Reservation clock map sent
+13:07:54: Unix Server: Sending packet(ID: 127) to Unix client. Packet data: 0
+13:07:54: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22000 Reservation motherboard index sent
+13:07:54: : Trace     [redsm-unk  ]: : RESERVATION: cfg file name [/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/profpga_temp.cfg]
+
+13:07:54: Unix Server: Sending packet(ID: 50) to Unix client. Packet data: 22078 File '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/profpga_temp.cfg' does not exist.
+13:07:54: : Trace     [redsm-unk  ]: : Compile blade: RA0_MB0, Reserved blade: RA0_MB0
+
+13:07:54: : Trace     [redsm-unk  ]: : Blade: RA0_MB0 had empty host, updated host to: fpga01 and set backend to RED_ARBITRATOR..
+
+13:07:54: : Trace     [redsm-unk  ]: : Added FPGA 'RA0_MB0_FA1' (Relocated: RA0_MB0_FB2) to CompileBlade 'RA0_MB0'.
+
+13:07:54: : Trace     [redsm-unk  ]: : Compile Blade 'RA0_MB0' FPGAs (1) mapped to Runtime Blade 'RA0_MB0' on Host 'fpga01'.
+
+13:07:54: Unix Server: Sending packet(ID: 128) to Unix client. Packet data: compile_fpga RA0_MB0_FA1 host_name fpga01
+13:07:54: : Trace     [redsm-unk  ]: : Host information: compile_fpga RA0_MB0_FA1 host_name fpga01 is sent to clients.
+
+13:07:55: Unix Server: Packet(ID: 4) received from Unix client. Packet data: 
+13:07:55: : Marking exit in progress... 140711943173888
+13:07:55: Unix Server: Sending packet(ID: 5) to Unix client. Packet data: 
+13:07:55: : Trace     [redsm-unk  ]: : Cannot close arbitrator because redarb process is not running.
+
+13:07:55: : Resetting exit status 140711943173888
+13:07:55: : Connected client name [redrun], hostname [fpga01], pid [2128450]
+13:07:55: : No. of active connections [1]
+13:07:55: : Waiting for the clients to exit, attempts exhausted [0]
+13:07:56: : Marking exit in progress... 140712012310400

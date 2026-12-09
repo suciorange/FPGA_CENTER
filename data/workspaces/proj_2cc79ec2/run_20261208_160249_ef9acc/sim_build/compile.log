@@ -1,0 +1,24 @@
+[verilator-adapt] Auto-shimmed 20 blackbox module(s) for lint: DLY_UNIT, Dmac, GTECH_FD2, GTECH_FD4, GTECH_NOR2, GTECH_NOT, bc_2, cdns_async_fifo, cdns_qspi_flash_ctrl_blk, dwc_mipi, dwc_sdmmc, dwc_usb2_top, gis_ctg_and, gis_sync2, gis_synch_ctg_and ...
+
+%Warning-REDEFMACRO: /data/tools/a9soc/design/ahb_bus/src/DW_ahb_cc_constants.v:37:26: Redefining existing define: 'USE_FOUNDATION', with different value: '1'
+                     /data/tools/a9soc/design/axi_x2x_64b128b/src/DW_axi_x2x_cc_constants.v:1499:1: ... Location of previous definition, with value: '0'
+                     ... For warning description see https://verilator.org/warn/REDEFMACRO?v=5.054
+                     ... Use "/* verilator lint_off REDEFMACRO */" and lint_on around source to disable this message.
+%Warning-WIDTHCONCAT: /data/tools/a9soc/design/sysc/src/gen/sys_clk_div_en.v:101:30: Unsized numbers/parameters not allowed in replications.
+                                                                                   : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_sysc.u_clk_gen.u_mipitx_clkdiv'
+  101 |          cnt <= {RATIO_WIDTH{'h0}};
+      |                              ^~~
+                      ... For warning description see https://verilator.org/warn/WIDTHCONCAT?v=5.054
+                      ... Use "/* verilator lint_off WIDTHCONCAT */" and lint_on around source to disable this message.
+%Warning-WIDTHCONCAT: /data/tools/a9soc/design/sysc/src/gen/sys_clk_div_en.v:103:30: Unsized numbers/parameters not allowed in replications.
+                                                                                   : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_sysc.u_clk_gen.u_mipitx_clkdiv'
+  103 |          cnt <= {RATIO_WIDTH{'h0}};
+      |                              ^~~
+%Warning-WIDTHCONCAT: /data/tools/a9soc/design/sysc/src/gen/sys_clk_div_en.v:109:125: Unsized numbers/parameters not allowed in replications.
+                                                                                    : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_sysc.u_clk_gen.u_mipitx_clkdiv'
+  109 |    assign togpulse = (cnt[RATIO_WIDTH-1:0] == (ratio[RATIO_WIDTH-1:1] + ratio[0])) || (cnt[RATIO_WIDTH-1:0] == {RATIO_WIDTH{'h0}});
+      |                                                                                                                             ^~~
+-Info: Command Line disabled gate optimization with -fno-gate.  This may cause ordering problems.
+- V e r i l a t i o n   R e p o r t: Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261207
+- Verilator: Built from 1006.696 MB sources in 379 modules, into 86.314 MB in 670 C++ files needing 0.000 MB
+- Verilator: Walltime 26.245 s (elab=3.788, cvt=17.790, bld=0.000); cpu 26.094 s on 1 threads; allocated 810.805 MB

@@ -1,0 +1,9 @@
+Log opened
+Info: [2026-12-08_13:26:36] LibProfpgaCS handle created for pid:2138601
+Info: [2026-12-08_13:30:08] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:08] Sending event 245 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:08] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:08] Sending event 244 for clock index 3 and event mask 0
+Info: [2026-12-08_14:18:01] Calling JSHPI closeHardware...
+Info: [2026-12-08_14:18:01] Closing HPI board ...
+Calling destructor. Instance count: 0

@@ -1,0 +1,1419 @@
+[verilator-adapt] Auto-shimmed 1 blackbox module(s) for lint: bc_2
+
+%Warning-REDEFMACRO: /data/tools/a9soc/design/ahb_bus/src/DW_ahb_cc_constants.v:37:26: Redefining existing define: 'USE_FOUNDATION', with different value: '1'
+                     /data/tools/a9soc/design/axi_x2x_64b128b/src/DW_axi_x2x_cc_constants.v:1499:1: ... Location of previous definition, with value: '0'
+                     ... For warning description see https://verilator.org/warn/REDEFMACRO?v=5.054
+                     ... Use "/* verilator lint_off REDEFMACRO */" and lint_on around source to disable this message.
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:232:32: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  232 |                 bmi_dout[31:0] <=32'h0;
+      |                                ^~
+                  ... For warning description see https://verilator.org/warn/COMBDLY?v=5.054
+                  ... Use "/* verilator lint_off COMBDLY */" and lint_on around source to disable this message.
+                  *** See https://verilator.org/warn/COMBDLY?v=5.054 before disabling this,
+                  else you may end up with different sim results.
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:236:39: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  236 |                         bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                       ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:238:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  238 |                         bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:240:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  240 |                         bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:242:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  242 |                         bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:246:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  246 |                 if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:248:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |                 if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:249:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |                 if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:250:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |                 if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:251:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |                 if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:252:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  252 |                 if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:253:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  253 |                 if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:254:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  254 |                 if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:256:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  256 |                 if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:258:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  258 |                 if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:259:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  259 |                 if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:260:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  260 |                 if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:262:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |                 if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:263:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |                 if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:264:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  264 |                 if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:265:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  265 |                 if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:266:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  266 |                 if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:270:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  270 |                 if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:272:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  272 |                 if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:275:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |                 if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:276:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |                 if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:277:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |                 if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:278:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |                 if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:279:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  279 |                 if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:280:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  280 |                 if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioa_config.v:281:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  281 |                 if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:229:28: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  229 |             bmi_dout[31:0] <=32'h0;
+      |                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:233:35: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  233 |                     bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                   ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:235:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  235 |                     bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:237:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  237 |                     bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:239:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  239 |                     bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:243:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  243 |             if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:245:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  245 |             if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:246:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  246 |             if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:247:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  247 |             if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:248:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |             if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:249:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |             if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:250:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |             if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:251:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |             if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:253:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  253 |             if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:255:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  255 |             if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:256:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  256 |             if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:257:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  257 |             if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:259:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  259 |             if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:260:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  260 |             if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:261:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  261 |             if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:262:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |             if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:263:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |             if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:267:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  267 |             if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:269:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  269 |             if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:272:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  272 |             if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:273:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  273 |             if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:274:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  274 |             if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:275:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |             if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:276:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |             if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:277:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |             if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiob_config.v:278:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiob_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |             if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:231:32: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  231 |                 bmi_dout[31:0] <=32'h0;
+      |                                ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:235:39: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  235 |                         bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                       ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:237:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  237 |                         bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:239:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  239 |                         bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:241:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  241 |                         bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:245:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  245 |                 if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:247:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  247 |                 if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:248:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |                 if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:249:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |                 if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:250:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |                 if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:251:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |                 if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:252:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  252 |                 if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:253:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  253 |                 if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:255:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  255 |                 if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:257:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  257 |                 if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:258:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  258 |                 if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:259:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  259 |                 if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:261:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  261 |                 if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:262:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |                 if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:263:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |                 if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:264:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  264 |                 if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:265:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  265 |                 if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:269:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  269 |                 if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:271:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  271 |                 if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:274:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  274 |                 if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:275:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |                 if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:276:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |                 if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:277:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |                 if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:278:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |                 if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:279:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  279 |                 if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioc_config.v:280:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioc_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  280 |                 if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:230:28: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  230 |             bmi_dout[31:0] <=32'h0;
+      |                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:234:35: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  234 |                     bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                   ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:236:33: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  236 |                     bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:238:33: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  238 |                     bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:240:33: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  240 |                     bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:244:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  244 |             if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:246:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  246 |             if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:247:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  247 |             if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:248:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  248 |             if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:249:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  249 |             if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:250:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  250 |             if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:251:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  251 |             if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:252:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  252 |             if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:254:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  254 |             if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:256:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  256 |             if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:257:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  257 |             if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:258:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  258 |             if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:260:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  260 |             if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:261:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  261 |             if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:262:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  262 |             if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:263:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  263 |             if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:264:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  264 |             if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:268:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  268 |             if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:270:57: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  270 |             if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:273:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  273 |             if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:274:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  274 |             if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:275:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  275 |             if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:276:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  276 |             if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:277:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  277 |             if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:278:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  278 |             if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpio_config.v:279:56: Non-blocking assignment '<=' in combinational logic process
+                                                                        : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiod_config_0'
+                                                                        : ... This will be executed as a blocking assignment '='!
+  279 |             if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:231:28: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  231 |             bmi_dout[31:0] <=32'h0;
+      |                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:235:35: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  235 |                     bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                   ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:237:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  237 |                     bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:239:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  239 |                     bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:241:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  241 |                     bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:245:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  245 |             if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:247:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  247 |             if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:248:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |             if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:249:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |             if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:250:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |             if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:251:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |             if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:252:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  252 |             if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:253:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  253 |             if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:255:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  255 |             if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:257:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  257 |             if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:258:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  258 |             if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:259:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  259 |             if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:261:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  261 |             if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:262:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |             if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:263:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |             if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:264:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  264 |             if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:265:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  265 |             if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:269:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  269 |             if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:271:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  271 |             if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:274:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  274 |             if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:275:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |             if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:276:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |             if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:277:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |             if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:278:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |             if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:279:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  279 |             if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiog_config.v:280:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiog_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  280 |             if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:231:32: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  231 |                 bmi_dout[31:0] <=32'h0;
+      |                                ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:235:39: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  235 |                         bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                       ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:237:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  237 |                         bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:239:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  239 |                         bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:241:37: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  241 |                         bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                     ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:245:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  245 |                 if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:247:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  247 |                 if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:248:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |                 if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:249:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |                 if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:250:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |                 if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:251:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |                 if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:252:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  252 |                 if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:253:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  253 |                 if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:255:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  255 |                 if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:257:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  257 |                 if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:258:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  258 |                 if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:259:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  259 |                 if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:261:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  261 |                 if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:262:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |                 if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:263:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |                 if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:264:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  264 |                 if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:265:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  265 |                 if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:269:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  269 |                 if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:271:61: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  271 |                 if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                             ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:274:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  274 |                 if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:275:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |                 if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:276:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |                 if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:277:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |                 if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:278:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |                 if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:279:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  279 |                 if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiof_config.v:280:60: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiof_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  280 |                 if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:230:28: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  230 |             bmi_dout[31:0] <=32'h0;
+      |                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:234:35: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  234 |                     bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                   ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:236:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  236 |                     bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:238:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  238 |                     bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:240:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  240 |                     bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:244:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  244 |             if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:246:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  246 |             if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:247:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  247 |             if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:248:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |             if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:249:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |             if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:250:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |             if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:251:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |             if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:252:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  252 |             if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:254:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  254 |             if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:256:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  256 |             if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:257:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  257 |             if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:258:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  258 |             if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:260:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  260 |             if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:261:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  261 |             if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:262:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |             if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:263:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |             if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:264:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  264 |             if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:268:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  268 |             if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:270:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  270 |             if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:273:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  273 |             if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:274:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  274 |             if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:275:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |             if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:276:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |             if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:277:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |             if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:278:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |             if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpioh_config.v:279:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioh_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  279 |             if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:230:28: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  230 |             bmi_dout[31:0] <=32'h0;
+      |                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:234:35: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  234 |                     bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                   ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:236:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  236 |                     bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:238:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  238 |                     bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:240:33: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  240 |                     bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:244:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  244 |             if(bmi_addr[11:0] == 12'h400) bmi_dout[7:0] <= gpio_dir[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:246:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  246 |             if(bmi_addr[11:0] == 12'h404) bmi_dout[7:0] <= gpio_is [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:247:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  247 |             if(bmi_addr[11:0] == 12'h408) bmi_dout[7:0] <= gpio_ibe[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:248:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  248 |             if(bmi_addr[11:0] == 12'h40c) bmi_dout[7:0] <= gpio_iev[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:249:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  249 |             if(bmi_addr[11:0] == 12'h410) bmi_dout[7:0] <= gpio_im [7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:250:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  250 |             if(bmi_addr[11:0] == 12'h414) bmi_dout[7:0] <= gpio_ris[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:251:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  251 |             if(bmi_addr[11:0] == 12'h418) bmi_dout[7:0] <= gpio_mis[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:252:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  252 |             if(bmi_addr[11:0] == 12'h41c) bmi_dout[7:0] <= gpio_icr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:254:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  254 |             if(bmi_addr[11:0] == 12'h420) bmi_dout[7:0] <= gpio_afsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:256:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  256 |             if(bmi_addr[11:0] == 12'h500) bmi_dout[7:0] <= gpio_dr2r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:257:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  257 |             if(bmi_addr[11:0] == 12'h504) bmi_dout[7:0] <= gpio_dr4r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:258:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  258 |             if(bmi_addr[11:0] == 12'h508) bmi_dout[7:0] <= gpio_dr8r[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:260:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  260 |             if(bmi_addr[11:0] == 12'h50c) bmi_dout[7:0] <= gpio_odr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:261:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  261 |             if(bmi_addr[11:0] == 12'h510) bmi_dout[7:0] <= gpio_pur[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:262:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  262 |             if(bmi_addr[11:0] == 12'h514) bmi_dout[7:0] <= gpio_pdr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:263:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  263 |             if(bmi_addr[11:0] == 12'h518) bmi_dout[7:0] <= gpio_slr[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:264:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  264 |             if(bmi_addr[11:0] == 12'h51c) bmi_dout[7:0] <= gpio_den[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:268:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  268 |             if(bmi_addr[11:0] == 12'h528) bmi_dout[7:0] <= gpio_amsel[7:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:270:57: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  270 |             if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:273:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  273 |             if(bmi_addr[11:0] == 12'hfe0) bmi_dout[7:0]<= 8'h61;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:274:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  274 |             if(bmi_addr[11:0] == 12'hfe8) bmi_dout[7:0]<= 8'h18;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:275:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  275 |             if(bmi_addr[11:0] == 12'hfec) bmi_dout[7:0]<= 8'h01;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:276:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  276 |             if(bmi_addr[11:0] == 12'hff0) bmi_dout[7:0]<= 8'h0d;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:277:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  277 |             if(bmi_addr[11:0] == 12'hff4) bmi_dout[7:0]<= 8'hf0;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:278:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  278 |             if(bmi_addr[11:0] == 12'hff8) bmi_dout[7:0]<= 8'h05;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gpiom_config.v:279:56: Non-blocking assignment '<=' in combinational logic process
+                                                                         : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpiom_config_0'
+                                                                         : ... This will be executed as a blocking assignment '='!
+  279 |             if(bmi_addr[11:0] == 12'hffc) bmi_dout[7:0]<= 8'hb1;
+      |                                                        ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:205:28: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  205 |             bmi_dout[31:0] <=32'h0;
+      |                            ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:209:35: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  209 |                     bmi_dout[7]   <= bmi_addr[9] && gpio_in[7];
+      |                                   ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:211:33: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  211 |                     bmi_dout[5] <= bmi_addr[7] && gpio_in[5];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:213:33: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  213 |                     bmi_dout[3] <= bmi_addr[5] && gpio_in[3];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:215:33: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  215 |                     bmi_dout[1] <= bmi_addr[3] && gpio_in[1];
+      |                                 ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:217:22: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  217 |       bmi_dout[15:8] <= gpio_in[15:8];
+      |                      ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:220:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  220 |             if(bmi_addr[11:0] == 12'h400) bmi_dout[15:0] <= gpio_dir[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:222:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  222 |             if(bmi_addr[11:0] == 12'h404) bmi_dout[15:0] <= gpio_is [15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:223:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  223 |             if(bmi_addr[11:0] == 12'h408) bmi_dout[15:0] <= gpio_ibe[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:224:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  224 |             if(bmi_addr[11:0] == 12'h40c) bmi_dout[15:0] <= gpio_iev[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:225:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  225 |             if(bmi_addr[11:0] == 12'h410) bmi_dout[15:0] <= gpio_im [15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:226:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  226 |             if(bmi_addr[11:0] == 12'h414) bmi_dout[15:0] <= gpio_ris[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:227:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  227 |             if(bmi_addr[11:0] == 12'h418) bmi_dout[15:0] <= gpio_mis[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:228:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  228 |             if(bmi_addr[11:0] == 12'h41c) bmi_dout[15:0] <= gpio_icr[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:230:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  230 |             if(bmi_addr[11:0] == 12'h420) bmi_dout[15:0] <= gpio_afsel[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:232:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  232 |             if(bmi_addr[11:0] == 12'h500) bmi_dout[15:0] <= gpio_dr2r[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:233:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  233 |             if(bmi_addr[11:0] == 12'h504) bmi_dout[15:0] <= gpio_dr4r[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:234:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  234 |             if(bmi_addr[11:0] == 12'h508) bmi_dout[15:0] <= gpio_dr8r[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:236:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  236 |             if(bmi_addr[11:0] == 12'h50c) bmi_dout[15:0] <= gpio_odr[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:237:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  237 |             if(bmi_addr[11:0] == 12'h510) bmi_dout[15:0] <= gpio_pur[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:238:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  238 |             if(bmi_addr[11:0] == 12'h514) bmi_dout[15:0] <= gpio_pdr[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:239:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  239 |             if(bmi_addr[11:0] == 12'h518) bmi_dout[15:0] <= gpio_slr[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:240:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  240 |             if(bmi_addr[11:0] == 12'h51c) bmi_dout[15:0] <= gpio_den[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:244:58: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  244 |             if(bmi_addr[11:0] == 12'h528) bmi_dout[15:0] <= gpio_amsel[15:0];
+      |                                                          ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:246:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  246 |             if(bmi_addr[11:0] == 12'h52c) bmi_dout[31:0]<= gpio_pctl[31:0];
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:249:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  249 |             if(bmi_addr[11:0] == 12'hfe0) bmi_dout[15:0]<= 16'h61;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:250:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  250 |             if(bmi_addr[11:0] == 12'hfe8) bmi_dout[15:0]<= 16'h18;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:251:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  251 |             if(bmi_addr[11:0] == 12'hfec) bmi_dout[15:0]<= 16'h01;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:252:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  252 |             if(bmi_addr[11:0] == 12'hff0) bmi_dout[15:0]<= 16'h0d;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:253:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  253 |             if(bmi_addr[11:0] == 12'hff4) bmi_dout[15:0]<= 16'hf0;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:254:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  254 |             if(bmi_addr[11:0] == 12'hff8) bmi_dout[15:0]<= 16'h05;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/gen/gpion_config.v:255:57: Non-blocking assignment '<=' in combinational logic process
+                                                                             : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpion_config_0'
+                                                                             : ... This will be executed as a blocking assignment '='!
+  255 |             if(bmi_addr[11:0] == 12'hffc) bmi_dout[15:0]<= 16'hb1;
+      |                                                         ^~
+%Warning-COMBDLY: /data/tools/a9soc/design/gpio/src/int_sample.v:101:29: Non-blocking assignment '<=' in combinational logic process
+                                                                       : ... note: In instance 'chip.u_core.u_periph.u_apb_dev.u_gpio.gpioa_config_0.int_sample_0'
+                                                                       : ... This will be executed as a blocking assignment '='!
+  101 |                     int_out <= int_req;
+      |                             ^~
+-Info: Command Line disabled gate optimization with -fno-gate.  This may cause ordering problems.
+- V e r i l a t i o n   R e p o r t: Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261207
+- Verilator: Built from 401.231 MB sources in 273 modules, into 24.750 MB in 276 C++ files needing 0.000 MB
+- Verilator: Walltime 12.689 s (elab=1.819, cvt=8.909, bld=0.000); cpu 12.578 s on 1 threads; allocated 371.539 MB

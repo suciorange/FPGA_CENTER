@@ -1,0 +1,12 @@
+Info [2026-12-08_11:20:54] [profpgacs]: Using libprofpga_cs of version 1.5897512 built at Sep 17 2026 03:52:34
+Error [2026-12-08_11:20:54] [profpgacs]: Unable to find the file 'MB-CS-4M-R1.xml' in the board file directories
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to check if 'MB-CS-4M-R1' has configurable clocks: Failed to parse XML file. (EParseXmlFile)
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to check if Motherboard 'rack_0.motherboard_0' of type 'MB-CS-4M-R1' has configurable clocks: Failed to parse XML file. (EParseXmlFile)
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to parse sync setting 'sync_6' defined on line 27.
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to parse contents of motherboard 'motherboard_0'.
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to parse content of the rack rack_0.
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to parse system configuration file. Error: Failed to parse config file. (EParseConfigFile)
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to parse config from '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg'. Error: Failed to parse config file. (EParseConfigFile)
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to parse config from '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg': Failed to parse config file. (EParseConfigFile)
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to open libprofpga_cs with config from '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg'. Error: Failed to parse config file. (EParseConfigFile)
+Error [2026-12-08_11:20:54] [profpgacs]: Failed to open libprofpga_cs with config file '/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg'. Error: Failed to parse config file. (EParseConfigFile)

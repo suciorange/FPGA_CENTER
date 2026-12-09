@@ -1,0 +1,2 @@
+cpu_time (s),peak_resident_set_size (MB),peak_virtual_memory (MB),resident_set_size (MB),virtual_memory (MB),wall_time (s)
+0.640000,29.296875,573.003906,22.949219,501.140625,165.402508

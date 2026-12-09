@@ -1,0 +1,3550 @@
+{
+  "run_id": "run_20261207_155237_4852e9",
+  "created_at": "2026-12-07T15:52:37+08:00",
+  "project_root": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2",
+  "source_filelist": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/filelist/rtl.f",
+  "top_module": "soc2_top",
+  "config": {
+    "dummy": [
+      "soc2_top.u_compute.u_core",
+      "soc2_top.u_compute.gen_dma[0].u_chan",
+      "soc2_top.u_compute.gen_dma[1].u_chan"
+    ],
+    "keep": [],
+    "conflict_policy": "reject",
+    "tie_off_rules": []
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "effective_dummy": [
+      "soc2_top.u_compute.u_core",
+      "soc2_top.u_compute.gen_dma[0].u_chan",
+      "soc2_top.u_compute.gen_dma[1].u_chan"
+    ],
+    "explicit_keep": []
+  },
+  "rtl_f": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/rtl.f",
+  "generated_files": [
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/rtl_gen/dummy/core_tile__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/rtl_gen/dummy/dma_chan__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/rtl_gen/modified/compute_subsys__fpga_v1.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/rtl_gen/modified/soc2_top.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/constraints/soc2_top.rdc",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/constraints/soc2_top_backend.xdc",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/constraints/constraints.json"
+  ],
+  "instance_mapping": {
+    "soc2_top.u_compute.u_core": {
+      "action": "dummy",
+      "original_module": "core_tile",
+      "effective_module": "core_tile__fpga_dummy",
+      "tie_off_fingerprint": "ac2815d5"
+    },
+    "soc2_top.u_compute.gen_dma[0].u_chan": {
+      "action": "dummy",
+      "original_module": "dma_chan",
+      "effective_module": "dma_chan__fpga_dummy",
+      "tie_off_fingerprint": "6f5cfdae"
+    },
+    "soc2_top.u_compute.gen_dma[1].u_chan": {
+      "action": "dummy",
+      "original_module": "dma_chan",
+      "effective_module": "dma_chan__fpga_dummy",
+      "tie_off_fingerprint": "6f5cfdae"
+    },
+    "soc2_top.u_compute": {
+      "action": "keep_specialized",
+      "original_module": "compute_subsys",
+      "effective_module": "compute_subsys__fpga_v1"
+    },
+    "soc2_top.u_memory.u_sram": {
+      "action": "keep",
+      "original_module": "sram_bank",
+      "effective_module": "sram_bank"
+    },
+    "soc2_top.u_memory": {
+      "action": "keep",
+      "original_module": "memory_subsys",
+      "effective_module": "memory_subsys"
+    },
+    "soc2_top.u_periph.u_uart0": {
+      "action": "keep",
+      "original_module": "uart_port",
+      "effective_module": "uart_port"
+    },
+    "soc2_top.u_periph.u_uart1": {
+      "action": "keep",
+      "original_module": "uart_port",
+      "effective_module": "uart_port"
+    },
+    "soc2_top.u_periph.u_usb": {
+      "action": "keep",
+      "original_module": "usb_link",
+      "effective_module": "usb_link"
+    },
+    "soc2_top.u_periph": {
+      "action": "keep",
+      "original_module": "periph_subsys",
+      "effective_module": "periph_subsys"
+    },
+    "soc2_top.u_network.u_mac": {
+      "action": "keep",
+      "original_module": "packet_mac",
+      "effective_module": "packet_mac"
+    },
+    "soc2_top.u_network.u_pcs": {
+      "action": "keep",
+      "original_module": "pcs_stub",
+      "effective_module": "pcs_stub"
+    },
+    "soc2_top.u_network": {
+      "action": "keep",
+      "original_module": "network_subsys",
+      "effective_module": "network_subsys"
+    },
+    "soc2_top.u_highspeed.u_pcie": {
+      "action": "keep",
+      "original_module": "pcie_ctrl",
+      "effective_module": "pcie_ctrl"
+    },
+    "soc2_top.u_highspeed": {
+      "action": "keep",
+      "original_module": "highspeed_subsys",
+      "effective_module": "highspeed_subsys"
+    },
+    "soc2_top.u_diag": {
+      "action": "keep",
+      "original_module": "diag_monitor",
+      "effective_module": "diag_monitor"
+    },
+    "soc2_top": {
+      "action": "top_specialized",
+      "original_module": "soc2_top",
+      "effective_module": "soc2_top"
+    }
+  },
+  "module_summary": {
+    "counts": {
+      "total": 17,
+      "kept": 8,
+      "dummied": 3,
+      "specialized": 2,
+      "subsumed": 0
+    },
+    "unique_modules": [
+      "compute_subsys",
+      "core_tile",
+      "diag_monitor",
+      "dma_chan",
+      "highspeed_subsys",
+      "memory_subsys",
+      "network_subsys",
+      "packet_mac",
+      "pcie_ctrl",
+      "pcs_stub",
+      "periph_subsys",
+      "soc2_top",
+      "sram_bank",
+      "uart_port",
+      "usb_link"
+    ],
+    "top_ports": [
+      {
+        "name": "clk_core",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "clk_io",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "rst_n",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "cpu_pc",
+        "direction": "Out",
+        "type_str": "logic[15:0]",
+        "width_bits": 16,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "dma_en",
+        "direction": "In",
+        "type_str": "logic[1:0]",
+        "width_bits": 2,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "dma_addr0",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "dma_addr1",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_cpu",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_dma0",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_dma1",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_wr",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_addr",
+        "direction": "In",
+        "type_str": "logic[2:0]",
+        "width_bits": 3,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_wdata",
+        "direction": "In",
+        "type_str": "logic[15:0]",
+        "width_bits": 16,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_rdata",
+        "direction": "Out",
+        "type_str": "logic[15:0]",
+        "width_bits": 16,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_sram",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_rx0",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_rx1",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_tx0",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_tx1",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "usb_in",
+        "direction": "In",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "usb_out",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_uart0",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_uart1",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_usb",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "net_in",
+        "direction": "In",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "net_valid_in",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "mac_data",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "mac_valid",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "pcs_data",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "pcs_valid",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_mac",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_pcs",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "link_enable",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "ltssm_state",
+        "direction": "Out",
+        "type_str": "logic[2:0]",
+        "width_bits": 3,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_pcie",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "diag_in",
+        "direction": "In",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "diag_out",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_diag",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      }
+    ],
+    "instances": [
+      {
+        "path": "soc2_top.u_compute.u_core",
+        "instance_name": "u_core",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "dummy",
+        "original_module": "core_tile",
+        "effective_module": "core_tile__fpga_dummy",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": "ac2815d5",
+        "parameters": [],
+        "port_count": 4,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/core_tile.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_compute.gen_dma[0].u_chan",
+        "instance_name": "u_chan",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "dummy",
+        "original_module": "dma_chan",
+        "effective_module": "dma_chan__fpga_dummy",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": "6f5cfdae",
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd0",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "STEP",
+            "value": "8'd1",
+            "type_str": "logic[7:0]"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/dma_chan.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_compute.gen_dma[1].u_chan",
+        "instance_name": "u_chan",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "dummy",
+        "original_module": "dma_chan",
+        "effective_module": "dma_chan__fpga_dummy",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": "6f5cfdae",
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd1",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "STEP",
+            "value": "8'd2",
+            "type_str": "logic[7:0]"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/dma_chan.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_compute",
+        "instance_name": "u_compute",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep_specialized",
+        "original_module": "compute_subsys",
+        "effective_module": "compute_subsys__fpga_v1",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 9,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/compute_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_memory.u_sram",
+        "instance_name": "u_sram",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "sram_bank",
+        "effective_module": "sram_bank",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/memory/sram_bank.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_memory",
+        "instance_name": "u_memory",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "memory_subsys",
+        "effective_module": "memory_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/memory/memory_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_periph.u_uart0",
+        "instance_name": "u_uart0",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "uart_port",
+        "effective_module": "uart_port",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd1",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "INVERT",
+            "value": "1'b0",
+            "type_str": "bit"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/serial_blocks.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_periph.u_uart1",
+        "instance_name": "u_uart1",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "uart_port",
+        "effective_module": "uart_port",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd2",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "INVERT",
+            "value": "1'b1",
+            "type_str": "bit"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/serial_blocks.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_periph.u_usb",
+        "instance_name": "u_usb",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "usb_link",
+        "effective_module": "usb_link",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/serial_blocks.sv",
+        "def_line": 14
+      },
+      {
+        "path": "soc2_top.u_periph",
+        "instance_name": "u_periph",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "periph_subsys",
+        "effective_module": "periph_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 11,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/periph_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_network.u_mac",
+        "instance_name": "u_mac",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "packet_mac",
+        "effective_module": "packet_mac",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/network/packet_mac.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_network.u_pcs",
+        "instance_name": "u_pcs",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "pcs_stub",
+        "effective_module": "pcs_stub",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/network/pcs_stub.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_network",
+        "instance_name": "u_network",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "network_subsys",
+        "effective_module": "network_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 10,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/network/network_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_highspeed.u_pcie",
+        "instance_name": "u_pcie",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "pcie_ctrl",
+        "effective_module": "pcie_ctrl",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/highspeed/pcie_ctrl.sv",
+        "def_line": 3
+      },
+      {
+        "path": "soc2_top.u_highspeed",
+        "instance_name": "u_highspeed",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "highspeed_subsys",
+        "effective_module": "highspeed_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/highspeed/highspeed_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_diag",
+        "instance_name": "u_diag",
+        "depth": 1,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "diag_monitor",
+        "effective_module": "diag_monitor",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/common/diag_monitor.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top",
+        "instance_name": "soc2_top",
+        "depth": 0,
+        "is_leaf": false,
+        "action": "top_specialized",
+        "original_module": "soc2_top",
+        "effective_module": "soc2_top",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 38,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/top/soc2_top.sv",
+        "def_line": 2
+      }
+    ]
+  },
+  "constraints": {
+    "config": {
+      "hardware_profile": {
+        "phd_path": "/home/rvsilicon.cn/yang.su/fpga_center/vp1902_flow_bundle_20261203/hardware.phd",
+        "fpga_slot": "RA0_MB0_FA1",
+        "board_tcl": ""
+      },
+      "clocks": [
+        {
+          "name": "clk_core",
+          "port": "clk_core",
+          "freq_mhz": 50.0,
+          "preserve_period": true,
+          "async_group": "grp_clk_core",
+          "is_generated": false,
+          "source_port": "",
+          "divide_by": 1
+        },
+        {
+          "name": "clk_io",
+          "port": "clk_io",
+          "freq_mhz": 50.0,
+          "preserve_period": true,
+          "async_group": "grp_clk_io",
+          "is_generated": false,
+          "source_port": "",
+          "divide_by": 1
+        }
+      ],
+      "resets": [
+        {
+          "name": "RST",
+          "port": "rst_n",
+          "clock": "clk_core",
+          "active": "low"
+        }
+      ],
+      "pin_assignments": [
+        {
+          "port": "uart_rx0",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_rxd",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "uart_tx0",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_txd",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[0]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[0]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[0]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[8]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[1]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[1]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[1]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[9]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[2]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[2]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[2]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[10]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[3]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[3]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[3]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[11]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[4]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[4]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[4]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[12]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[5]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[5]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[5]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[13]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[6]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[6]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[6]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[14]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_in[7]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[7]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        },
+        {
+          "port": "diag_out[7]",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[15]",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        }
+      ],
+      "io_delays": [],
+      "extra_rdc_lines": [],
+      "extra_xdc_lines": [],
+      "external_files": {
+        "rdc_files": [],
+        "xdc_files": [],
+        "pre_link_tcl": [],
+        "post_link_tcl": []
+      }
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "coverage": {
+        "total_top_ports": 38,
+        "total_top_bits": 228,
+        "clock_count": 2,
+        "reset_count": 1,
+        "assigned_ports": 18,
+        "disconnected_ports": 0,
+        "unassigned_ports": 34
+      }
+    },
+    "rdc_file": "constraints/soc2_top.rdc",
+    "xdc_file": "constraints/soc2_top_backend.xdc",
+    "json_file": "constraints/constraints.json"
+  },
+  "post_check": {
+    "passed": true,
+    "top_ports_match": true,
+    "verified_dummy_count": 3,
+    "verified_kept_leaves": 8,
+    "generated_instance_count": 17,
+    "errors": []
+  },
+  "build_artifacts": {
+    "status": "pdi_ready",
+    "updated_at": "2026-12-07T18:09:29+08:00",
+    "pdi": {
+      "exists": true,
+      "path": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/spnr/RA0_MB0_FA1/tag_spnr/strategy_default_redtag/RA0_MB0_FA1.pdi",
+      "name": "RA0_MB0_FA1.pdi",
+      "size_bytes": 15233392,
+      "sha256": "bf03be85df524f57454aeb259942fd825c1f73a799d980f4cd4dfde659b4793a",
+      "mtime": "2026-12-07T18:06:05+08:00"
+    },
+    "cfg_path": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/hardware.red22.cfg",
+    "timing": {
+      "parsed": true,
+      "met": true,
+      "wns_ns": 0.066,
+      "tns_ns": 0.0,
+      "failing_setup_endpoints": 0,
+      "total_setup_endpoints": 422438,
+      "whs_ns": 0.016,
+      "ths_ns": 0.0,
+      "failing_hold_endpoints": 0,
+      "total_hold_endpoints": 420611,
+      "wpws_ns": 0.0,
+      "tpws_ns": 0.0,
+      "failing_pw_endpoints": 0,
+      "total_pw_endpoints": 152669
+    },
+    "utilization": {
+      "parsed": true,
+      "source_format": "vivado_utilization",
+      "target_fpga": "",
+      "resources": [
+        {
+          "resource": "REG",
+          "used": 130472,
+          "available": 16920576,
+          "percent": 0.77
+        },
+        {
+          "resource": "LUT",
+          "used": 132390,
+          "available": 8460288,
+          "percent": 1.56
+        },
+        {
+          "resource": "BRAM",
+          "used": 180.5,
+          "available": 6808,
+          "percent": 2.65
+        },
+        {
+          "resource": "URAM",
+          "used": 17,
+          "available": 2200,
+          "percent": 0.77
+        }
+      ]
+    },
+    "io": {
+      "parsed": true,
+      "pin_count": 375,
+      "pins": [
+        {
+          "package_pin": "A5",
+          "port": "2_ddr4_dq[45]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "A8",
+          "port": "2_ddr4_dq[52]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "A9",
+          "port": "2_ddr4_dq[62]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "A10",
+          "port": "2_ddr4_dq[63]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "A11",
+          "port": "2_ddr4_dq[60]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "A24",
+          "port": "uart_rx0",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "A31",
+          "port": "diag_in__6",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "B4",
+          "port": "2_ddr4_dq[44]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "B7",
+          "port": "ddr4_1_2_sys_clk_p",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "B8",
+          "port": "2_ddr4_dq[53]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "B9",
+          "port": "2_ddr4_dm_dbi_n[6]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "B11",
+          "port": "2_ddr4_dq[61]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "B12",
+          "port": "2_ddr4_dqs_t[7]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "B31",
+          "port": "diag_in__7",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "B32",
+          "port": "diag_in__4",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "B33",
+          "port": "diag_in__5",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "BV77",
+          "port": "RED_HPI_PCIE_LANE_TX_P_3",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BV78",
+          "port": "RED_HPI_PCIE_LANE_TX_N_3",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BW71",
+          "port": "RED_HPI_PCIE_REFCLK_P",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BW72",
+          "port": "RED_HPI_PCIE_REFCLK_N",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BW75",
+          "port": "RED_HPI_PCIE_LANE_TX_P_2",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BW76",
+          "port": "RED_HPI_PCIE_LANE_TX_N_2",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BW80",
+          "port": "RED_HPI_PCIE_LANE_RX_P_3",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BW81",
+          "port": "RED_HPI_PCIE_LANE_RX_N_3",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BY77",
+          "port": "RED_HPI_PCIE_LANE_TX_P_1",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BY78",
+          "port": "RED_HPI_PCIE_LANE_TX_N_1",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BY82",
+          "port": "RED_HPI_PCIE_LANE_RX_P_2",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "BY83",
+          "port": "RED_HPI_PCIE_LANE_RX_N_2",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "C4",
+          "port": "2_ddr4_dq[47]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "C5",
+          "port": "2_ddr4_dqs_c[5]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "C6",
+          "port": "2_ddr4_dqs_t[5]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "C7",
+          "port": "ddr4_1_2_sys_clk_n",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "C11",
+          "port": "2_ddr4_dm_dbi_n[7]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "C12",
+          "port": "2_ddr4_dqs_c[7]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "C32",
+          "port": "diag_in__2",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "CA75",
+          "port": "RED_HPI_PCIE_LANE_TX_P_0",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "CA76",
+          "port": "RED_HPI_PCIE_LANE_TX_N_0",
+          "direction": "OUTPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "CA80",
+          "port": "RED_HPI_PCIE_LANE_RX_P_1",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "CA81",
+          "port": "RED_HPI_PCIE_LANE_RX_N_1",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "CB78",
+          "port": "UART0_TXD",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CB82",
+          "port": "RED_HPI_PCIE_LANE_RX_P_0",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "CB83",
+          "port": "RED_HPI_PCIE_LANE_RX_N_0",
+          "direction": "INPUT",
+          "iostandard": ""
+        },
+        {
+          "package_pin": "CC74",
+          "port": "SMAP_SMAP_IO[9]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CC75",
+          "port": "SMAP_SMAP_IO[8]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CC76",
+          "port": "SMAP_SMAP_CS_B",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CC77",
+          "port": "SMAP_SMAP_CLK",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CC79",
+          "port": "UART0_RXD",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CC80",
+          "port": "SYSMON_I2C_SCL",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CD66",
+          "port": "DMBI_H2F_08",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CD74",
+          "port": "SMAP_SMAP_IO[10]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CD77",
+          "port": "SMAP_SMAP_IO[3]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CD80",
+          "port": "SYSMON_I2C_SDA",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CE66",
+          "port": "DMBI_H2F_09",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CE67",
+          "port": "DMBI_H2F_11",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CE68",
+          "port": "DMBI_H2F_10",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CE76",
+          "port": "SMAP_SMAP_RDWR_B",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CE77",
+          "port": "SMAP_SMAP_IO[2]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CF66",
+          "port": "DMBI_H2F_12",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CF68",
+          "port": "DMBI_H2F_03",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CF69",
+          "port": "DMBI_H2F_02",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CF73",
+          "port": "SMAP_SMAP_IO[15]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CF74",
+          "port": "SMAP_SMAP_IO[11]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CF75",
+          "port": "SMAP_SMAP_IO[7]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CF76",
+          "port": "SMAP_SMAP_BUSY",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CG66",
+          "port": "DMBI_H2F_13",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CG67",
+          "port": "DMBI_H2F_17",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CG68",
+          "port": "DMBI_H2F_16",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CG69",
+          "port": "DMBI_H2F_14",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CG73",
+          "port": "SMAP_SMAP_IO[14]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CG74",
+          "port": "SMAP_SMAP_IO[12]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CG76",
+          "port": "SMAP_SMAP_IO[4]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CG77",
+          "port": "SMAP_SMAP_IO[1]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CH2",
+          "port": "RED_HPI_PCIE_RST_N",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS15"
+        },
+        {
+          "package_pin": "CH66",
+          "port": "DMBI_F2H_17",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CH67",
+          "port": "DMBI_F2H_16",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CH69",
+          "port": "DMBI_H2F_15",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CH74",
+          "port": "SMAP_SMAP_IO[13]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CH75",
+          "port": "SMAP_SMAP_IO[6]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CH76",
+          "port": "SMAP_SMAP_IO[5]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CH77",
+          "port": "SMAP_SMAP_IO[0]",
+          "direction": "PSS IO",
+          "iostandard": "LVCMOS1.8"
+        },
+        {
+          "package_pin": "CJ67",
+          "port": "DMBI_H2F_01",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CJ68",
+          "port": "DMBI_H2F_00",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CJ69",
+          "port": "SYNC_P_1",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CJ70",
+          "port": "1_ddr4_dqs_t[0]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CJ72",
+          "port": "1_ddr4_dq[2]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CJ73",
+          "port": "1_ddr4_dq[3]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CJ74",
+          "port": "1_ddr4_dqs_c[3]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CJ75",
+          "port": "1_ddr4_dqs_t[3]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CJ77",
+          "port": "1_ddr4_adr[15]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CJ78",
+          "port": "1_ddr4_dqs_c[7]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CJ79",
+          "port": "1_ddr4_dqs_t[7]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CJ80",
+          "port": "1_ddr4_dq[59]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CJ82",
+          "port": "1_ddr4_dq[57]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CJ83",
+          "port": "1_ddr4_dq[56]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK67",
+          "port": "DMBI_H2F_19",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CK68",
+          "port": "SYNC_N_1",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CK71",
+          "port": "1_ddr4_dqs_c[0]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CK72",
+          "port": "1_ddr4_dq[1]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK73",
+          "port": "1_ddr4_dq[0]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK75",
+          "port": "1_ddr4_dq[25]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK76",
+          "port": "1_ddr4_dq[24]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK78",
+          "port": "1_ddr4_dq[63]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK80",
+          "port": "1_ddr4_dq[58]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK81",
+          "port": "1_ddr4_dq[61]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK82",
+          "port": "1_ddr4_dq[60]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CK83",
+          "port": "1_ddr4_dm_dbi_n[7]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CL68",
+          "port": "DMBI_H2F_18",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CL71",
+          "port": "1_ddr4_dm_dbi_n[0]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CL73",
+          "port": "1_ddr4_dq[4]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CL74",
+          "port": "1_ddr4_dq[27]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CL75",
+          "port": "1_ddr4_dq[26]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CL76",
+          "port": "1_ddr4_adr[4]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CL79",
+          "port": "1_ddr4_dq[62]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CL80",
+          "port": "1_ddr4_dqs_c[6]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CL81",
+          "port": "1_ddr4_dqs_t[6]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CM66",
+          "port": "DMBI_H2F_07",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CM67",
+          "port": "DMBI_H2F_06",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CM68",
+          "port": "DMBI_H2F_05",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CM69",
+          "port": "DMBI_H2F_04",
+          "direction": "INPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CM72",
+          "port": "1_ddr4_dq[7]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CM73",
+          "port": "1_ddr4_dq[5]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CM74",
+          "port": "1_ddr4_dm_dbi_n[3]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CM76",
+          "port": "1_ddr4_adr[3]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CM78",
+          "port": "1_ddr4_adr[11]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CM79",
+          "port": "1_ddr4_dm_dbi_n[6]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CM81",
+          "port": "1_ddr4_dq[48]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CM82",
+          "port": "1_ddr4_dq[49]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CM83",
+          "port": "1_ddr4_dq[51]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CN66",
+          "port": "LOC_REFCLK_C_N",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CN67",
+          "port": "LOC_REFCLK_C_P",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CN70",
+          "port": "1_ddr4_dqs_c[1]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CN71",
+          "port": "1_ddr4_dqs_t[1]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CN72",
+          "port": "1_ddr4_dq[6]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CN75",
+          "port": "1_ddr4_dq[29]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CN76",
+          "port": "1_ddr4_dq[28]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CN77",
+          "port": "1_ddr4_adr[14]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CN80",
+          "port": "1_ddr4_dq[53]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CN81",
+          "port": "1_ddr4_dq[52]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CN82",
+          "port": "1_ddr4_dq[50]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP70",
+          "port": "1_ddr4_dm_dbi_n[1]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP72",
+          "port": "1_ddr4_dq[9]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP73",
+          "port": "1_ddr4_dq[8]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP74",
+          "port": "1_ddr4_dq[10]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP75",
+          "port": "1_ddr4_dq[30]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP77",
+          "port": "1_ddr4_cs_n[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CP78",
+          "port": "1_ddr4_odt[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CP79",
+          "port": "1_ddr4_dq[54]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP80",
+          "port": "1_ddr4_dq[55]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CP82",
+          "port": "ddr4_0_1_sys_clk_n",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CP83",
+          "port": "ddr4_0_1_sys_clk_p",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CR66",
+          "port": "CLK_N_1",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CR67",
+          "port": "CLK_P_1",
+          "direction": "INPUT",
+          "iostandard": "LVDS15"
+        },
+        {
+          "package_pin": "CR68",
+          "port": "DMBI_F2H_12",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CR71",
+          "port": "1_ddr4_dq[12]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CR72",
+          "port": "1_ddr4_dq[13]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CR73",
+          "port": "1_ddr4_dq[11]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CR75",
+          "port": "1_ddr4_dq[31]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CR76",
+          "port": "1_ddr4_adr[6]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CR77",
+          "port": "1_ddr4_adr[5]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CR83",
+          "port": "1_ddr4_reset_n",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "CT68",
+          "port": "DMBI_F2H_13",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CT69",
+          "port": "DMBI_F2H_14",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CT70",
+          "port": "1_ddr4_dq[14]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CT71",
+          "port": "1_ddr4_dq[15]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CT74",
+          "port": "1_ddr4_bg[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CT75",
+          "port": "1_ddr4_adr[12]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CT78",
+          "port": "1_ddr4_ba[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CT79",
+          "port": "1_ddr4_dqs_c[5]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CT80",
+          "port": "1_ddr4_dqs_t[5]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CT81",
+          "port": "1_ddr4_dq[43]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CT83",
+          "port": "1_ddr4_dq[41]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CU69",
+          "port": "DMBI_F2H_15",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CU74",
+          "port": "1_ddr4_ck_t[0]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "CU76",
+          "port": "1_ddr4_adr[10]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CU77",
+          "port": "1_ddr4_odt[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CU79",
+          "port": "1_ddr4_dq[45]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CU81",
+          "port": "1_ddr4_dq[42]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CU82",
+          "port": "1_ddr4_dm_dbi_n[5]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CU83",
+          "port": "1_ddr4_dq[40]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CV66",
+          "port": "DMBI_F2H_18",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CV67",
+          "port": "DMBI_F2H_19",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CV69",
+          "port": "DMBI_F2H_00",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CV72",
+          "port": "1_ddr4_dqs_t[2]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CV74",
+          "port": "1_ddr4_ck_c[0]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "CV76",
+          "port": "1_ddr4_adr[7]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CV77",
+          "port": "1_ddr4_adr[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CV79",
+          "port": "1_ddr4_dq[44]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CV80",
+          "port": "1_ddr4_dq[46]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CV81",
+          "port": "1_ddr4_dq[47]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CW67",
+          "port": "DMBI_F2H_02",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CW68",
+          "port": "DMBI_F2H_01",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CW69",
+          "port": "1_ddr4_dq[16]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CW70",
+          "port": "1_ddr4_dq[17]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CW72",
+          "port": "1_ddr4_dqs_c[2]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CW73",
+          "port": "1_ddr4_dq[19]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CW74",
+          "port": "1_ddr4_adr[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CW75",
+          "port": "1_ddr4_adr[9]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CW77",
+          "port": "1_ddr4_ba[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CW79",
+          "port": "1_ddr4_dqs_c[4]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CW80",
+          "port": "1_ddr4_dqs_t[4]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "CW82",
+          "port": "1_ddr4_dq[34]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CW83",
+          "port": "1_ddr4_dq[35]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CY66",
+          "port": "DMBI_F2H_04",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CY67",
+          "port": "DMBI_F2H_03",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CY68",
+          "port": "DMBI_F2H_06",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "CY71",
+          "port": "1_ddr4_dm_dbi_n[2]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CY72",
+          "port": "1_ddr4_dq[20]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CY73",
+          "port": "1_ddr4_dq[18]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CY75",
+          "port": "1_ddr4_act_n",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CY76",
+          "port": "1_ddr4_bg[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "CY77",
+          "port": "1_ddr4_ck_t[1]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "CY81",
+          "port": "1_ddr4_dm_dbi_n[4]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "CY82",
+          "port": "1_ddr4_dq[33]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D2",
+          "port": "2_ddr4_dm_dbi_n[4]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D3",
+          "port": "2_ddr4_dq[33]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D4",
+          "port": "2_ddr4_dq[46]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D5",
+          "port": "2_ddr4_dm_dbi_n[5]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D8",
+          "port": "2_ddr4_dq[48]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D9",
+          "port": "2_ddr4_dq[49]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D10",
+          "port": "2_ddr4_dqs_t[6]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "D12",
+          "port": "2_ddr4_dq[59]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "D32",
+          "port": "diag_in__3",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "D33",
+          "port": "diag_in__0",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "D34",
+          "port": "diag_in__1",
+          "direction": "INPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "DA66",
+          "port": "DMBI_F2H_05",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "DA68",
+          "port": "DMBI_F2H_07",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "DA69",
+          "port": "1_ddr4_dq[22]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DA70",
+          "port": "1_ddr4_dq[23]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DA71",
+          "port": "1_ddr4_dqs_t[8]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "DA73",
+          "port": "1_ddr4_dq[21]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DA74",
+          "port": "1_ddr4_dq[67]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DA75",
+          "port": "1_ddr4_cke[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DA76",
+          "port": "1_ddr4_adr[13]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DA78",
+          "port": "1_ddr4_ck_c[1]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "DA79",
+          "port": "1_ddr4_dq[36]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DA80",
+          "port": "1_ddr4_dq[37]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DA81",
+          "port": "1_ddr4_dq[32]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DB66",
+          "port": "DMBI_F2H_11",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "DB67",
+          "port": "DMBI_F2H_10",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "DB68",
+          "port": "DMBI_F2H_08",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "DB69",
+          "port": "1_ddr4_dq[68]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DB71",
+          "port": "1_ddr4_dqs_c[8]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "DB72",
+          "port": "1_ddr4_dm_dbi_n[8]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DB73",
+          "port": "1_ddr4_dq[64]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DB74",
+          "port": "1_ddr4_dq[66]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DB76",
+          "port": "1_ddr4_adr[16]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DB77",
+          "port": "1_ddr4_cs_n[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DB79",
+          "port": "1_ddr4_dq[39]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DC67",
+          "port": "DMBI_F2H_09",
+          "direction": "TRISTATE",
+          "iostandard": "SSTL15"
+        },
+        {
+          "package_pin": "DC69",
+          "port": "1_ddr4_dq[69]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DC70",
+          "port": "1_ddr4_dq[70]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DC71",
+          "port": "1_ddr4_dq[71]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DC74",
+          "port": "1_ddr4_dq[65]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "DC75",
+          "port": "1_ddr4_cke[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DC76",
+          "port": "1_ddr4_adr[2]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DC77",
+          "port": "1_ddr4_adr[8]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "DC79",
+          "port": "1_ddr4_dq[38]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E1",
+          "port": "2_ddr4_dq[39]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E3",
+          "port": "2_ddr4_dq[32]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E6",
+          "port": "2_ddr4_dq[43]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E8",
+          "port": "2_ddr4_dq[55]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E10",
+          "port": "2_ddr4_dqs_c[6]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "E11",
+          "port": "2_ddr4_dq[56]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E12",
+          "port": "2_ddr4_dq[58]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "E32",
+          "port": "diag_out__3",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "E33",
+          "port": "diag_out__4",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "F1",
+          "port": "2_ddr4_dq[38]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F3",
+          "port": "2_ddr4_dq[35]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F4",
+          "port": "2_ddr4_dqs_t[4]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "F5",
+          "port": "2_ddr4_dq[40]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F6",
+          "port": "2_ddr4_dq[42]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F8",
+          "port": "2_ddr4_dq[54]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F9",
+          "port": "2_ddr4_dq[50]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F10",
+          "port": "2_ddr4_dq[51]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "F11",
+          "port": "2_ddr4_dq[57]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "G1",
+          "port": "2_ddr4_dq[36]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "G2",
+          "port": "2_ddr4_dq[37]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "G3",
+          "port": "2_ddr4_dq[34]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "G4",
+          "port": "2_ddr4_dqs_c[4]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "G6",
+          "port": "2_ddr4_dq[41]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "G7",
+          "port": "2_ddr4_adr[6]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "G8",
+          "port": "2_ddr4_adr[5]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "G9",
+          "port": "2_ddr4_odt[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "G12",
+          "port": "2_ddr4_adr[15]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "G27",
+          "port": "uart_tx0",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "G32",
+          "port": "diag_out__1",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "H1",
+          "port": "2_ddr4_ck_c[1]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "H2",
+          "port": "2_ddr4_ck_t[1]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "H5",
+          "port": "2_ddr4_odt[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "H7",
+          "port": "2_ddr4_adr[10]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "H9",
+          "port": "2_ddr4_cs_n[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "H10",
+          "port": "2_ddr4_adr[3]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "H11",
+          "port": "2_ddr4_adr[4]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "H32",
+          "port": "diag_out__2",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "J2",
+          "port": "2_ddr4_adr[16]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "J3",
+          "port": "2_ddr4_cs_n[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "J4",
+          "port": "2_ddr4_ba[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "J7",
+          "port": "2_ddr4_adr[12]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "J9",
+          "port": "2_ddr4_adr[14]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "J12",
+          "port": "2_ddr4_adr[11]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "J34",
+          "port": "diag_out__0",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "K1",
+          "port": "2_ddr4_adr[2]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "K2",
+          "port": "2_ddr4_adr[8]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "K5",
+          "port": "2_ddr4_adr[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "K6",
+          "port": "2_ddr4_bg[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "K7",
+          "port": "2_ddr4_ba[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "K10",
+          "port": "2_ddr4_dm_dbi_n[3]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "K11",
+          "port": "2_ddr4_dqs_c[3]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "K12",
+          "port": "2_ddr4_dqs_t[3]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "L1",
+          "port": "2_ddr4_cke[0]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "L3",
+          "port": "2_ddr4_adr[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "L4",
+          "port": "2_ddr4_adr[9]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "L6",
+          "port": "2_ddr4_adr[7]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "L8",
+          "port": "2_ddr4_dq[30]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "L10",
+          "port": "2_ddr4_dq[28]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "L11",
+          "port": "2_ddr4_dq[26]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "M1",
+          "port": "2_ddr4_cke[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "M2",
+          "port": "2_ddr4_adr[13]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "M3",
+          "port": "2_ddr4_act_n",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "M4",
+          "port": "2_ddr4_bg[1]",
+          "direction": "OUTPUT",
+          "iostandard": "SSTL12"
+        },
+        {
+          "package_pin": "M6",
+          "port": "2_ddr4_ck_c[0]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "M7",
+          "port": "2_ddr4_ck_t[0]",
+          "direction": "OUTPUT",
+          "iostandard": "DIFF_SSTL12"
+        },
+        {
+          "package_pin": "M8",
+          "port": "2_ddr4_dq[31]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "M9",
+          "port": "2_ddr4_dq[29]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "M11",
+          "port": "2_ddr4_dq[27]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "M12",
+          "port": "2_ddr4_dq[24]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "N2",
+          "port": "2_ddr4_dm_dbi_n[8]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "N4",
+          "port": "2_ddr4_dq[17]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "N7",
+          "port": "2_ddr4_dq[13]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "N9",
+          "port": "2_ddr4_dq[7]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "N10",
+          "port": "2_ddr4_dq[4]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "N11",
+          "port": "2_ddr4_dq[25]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P2",
+          "port": "2_ddr4_dq[64]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P3",
+          "port": "2_ddr4_dq[23]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P4",
+          "port": "2_ddr4_dq[16]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P5",
+          "port": "2_ddr4_dq[19]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P7",
+          "port": "2_ddr4_dq[12]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P8",
+          "port": "2_ddr4_dm_dbi_n[1]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P9",
+          "port": "2_ddr4_dq[6]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P10",
+          "port": "2_ddr4_dq[5]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "P32",
+          "port": "diag_out__7",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "R1",
+          "port": "2_ddr4_dq[68]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R2",
+          "port": "2_ddr4_dq[65]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R3",
+          "port": "2_ddr4_dq[22]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R5",
+          "port": "2_ddr4_dq[18]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R6",
+          "port": "2_ddr4_dq[14]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R7",
+          "port": "2_ddr4_dq[15]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R10",
+          "port": "2_ddr4_dm_dbi_n[0]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "R11",
+          "port": "2_ddr4_dqs_t[0]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "R32",
+          "port": "diag_out__5",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "R33",
+          "port": "diag_out__6",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "T1",
+          "port": "2_ddr4_dq[69]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "T3",
+          "port": "2_ddr4_dqs_t[8]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "T4",
+          "port": "2_ddr4_dm_dbi_n[2]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "T6",
+          "port": "2_ddr4_reset_n",
+          "direction": "OUTPUT",
+          "iostandard": "LVCMOS12"
+        },
+        {
+          "package_pin": "T8",
+          "port": "2_ddr4_dq[8]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "T9",
+          "port": "2_ddr4_dqs_t[1]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "T11",
+          "port": "2_ddr4_dqs_c[0]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "U1",
+          "port": "2_ddr4_dq[71]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "U2",
+          "port": "2_ddr4_dq[67]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "U3",
+          "port": "2_ddr4_dqs_c[8]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "U8",
+          "port": "2_ddr4_dq[9]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "U9",
+          "port": "2_ddr4_dqs_c[1]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "U11",
+          "port": "2_ddr4_dq[3]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V1",
+          "port": "2_ddr4_dq[70]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V2",
+          "port": "2_ddr4_dq[66]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V3",
+          "port": "2_ddr4_dq[21]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V4",
+          "port": "2_ddr4_dq[20]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V5",
+          "port": "2_ddr4_dqs_c[2]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "V6",
+          "port": "2_ddr4_dqs_t[2]",
+          "direction": "BIDIR",
+          "iostandard": "DIFF_POD12"
+        },
+        {
+          "package_pin": "V7",
+          "port": "2_ddr4_dq[11]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V9",
+          "port": "2_ddr4_dq[1]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V10",
+          "port": "2_ddr4_dq[0]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "V11",
+          "port": "2_ddr4_dq[2]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        },
+        {
+          "package_pin": "W8",
+          "port": "2_ddr4_dq[10]",
+          "direction": "BIDIR",
+          "iostandard": "POD12"
+        }
+      ]
+    },
+    "report_files": [
+      "reports/vps_utilization.rpt",
+      "reports/part_assignments.rdc",
+      "reports/vps_timing_summary.rpt",
+      "reports/vps_io.rpt",
+      "reports/vps_drc.rpt",
+      "reports/timing_summary.rpt",
+      "reports/utilization.rpt",
+      "reports/io.rpt"
+    ],
+    "source_reports": {
+      "timing": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/spnr/RA0_MB0_FA1/tag_spnr/strategy_default_redtag/fpga_center_timing.rpt",
+      "utilization": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/spnr/RA0_MB0_FA1/tag_spnr/strategy_default_redtag/fpga_center_util.rpt",
+      "part_assignments_rdc": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/part/outputs/part_assignments.rdc",
+      "io": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/spnr/RA0_MB0_FA1/tag_spnr/strategy_default_redtag/fpga_center_io.rpt",
+      "drc": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/spnr/RA0_MB0_FA1/tag_spnr/strategy_default_redtag/fpga_center_drc.rpt"
+    },
+    "cfg_files": [
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/alt_FA2_minimal_hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/alt_FA3_minimal_hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/alt_FB1_minimal_hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/alt_FB3_minimal_hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/minimal_hardware.red22.cfg",
+      "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/outputs/nobitstream.minimal_hardware.red22.cfg"
+    ],
+    "drc_path": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build/redcomp.out/spnr/RA0_MB0_FA1/tag_spnr/strategy_default_redtag/fpga_center_drc.rpt"
+  },
+  "vps_build": {
+    "job_id": "vps_c072a08c80",
+    "status": "completed",
+    "progress": 100,
+    "current_stage": "collect",
+    "failed_stage": null,
+    "error": null,
+    "options": {
+      "target_stage": "package",
+      "start_stage": "spnr",
+      "strategy": "default_fast",
+      "unassigned_port_policy": "disconnect_unassigned",
+      "execution_mode": "local",
+      "lsf_queue": "fpga",
+      "lsf_options": "-R 'select[mem>1024] rusage[mem=16384]'",
+      "extra_redcomp_lines": [],
+      "backend_ips": [],
+      "dry_run": false,
+      "suppress_unused_clocks": false,
+      "disable_spnr_version_check": true,
+      "vps_root": "",
+      "vivado_home": "",
+      "profpga_root": "",
+      "phd_path": "",
+      "fpga_slot": ""
+    },
+    "started_at": "2026-12-07T16:00:14+08:00",
+    "finished_at": "2026-12-07T18:06:42+08:00",
+    "vps_dir": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_155237_4852e9/vps_build",
+    "stages": [
+      {
+        "id": "prepare",
+        "label": "Prepare",
+        "phase": "setup",
+        "status": "passed",
+        "started_at": "2026-12-07T16:00:14+08:00",
+        "finished_at": "2026-12-07T16:00:14+08:00",
+        "duration_sec": 0.0,
+        "exit_code": 0,
+        "log_file": ""
+      },
+      {
+        "id": "analyze",
+        "label": "Analyze RTL",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "rdc_check",
+        "label": "RDC Check",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "rtlc",
+        "label": "RTLC",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "rtldbgen",
+        "label": "RTL DB",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "condition",
+        "label": "Condition",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "qualify",
+        "label": "Qualify",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "part",
+        "label": "Partition",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "split",
+        "label": "Split",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "tbuild",
+        "label": "TBuild",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "route",
+        "label": "Route",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "edit",
+        "label": "Edit",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "wrap",
+        "label": "Wrap",
+        "phase": "frontend",
+        "status": "skipped",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "spnr",
+        "label": "Vivado SPnR",
+        "phase": "backend",
+        "status": "passed",
+        "started_at": "2026-12-07T16:00:14+08:00",
+        "finished_at": "2026-12-07T18:06:40+08:00",
+        "duration_sec": 7585.85,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/13_spnr.log"
+      },
+      {
+        "id": "package",
+        "label": "Package PDI",
+        "phase": "package",
+        "status": "passed",
+        "started_at": "2026-12-07T18:06:40+08:00",
+        "finished_at": "2026-12-07T18:06:42+08:00",
+        "duration_sec": 2.11,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/14_package.log"
+      },
+      {
+        "id": "collect",
+        "label": "Collect Reports",
+        "phase": "collect",
+        "status": "passed",
+        "started_at": "2026-12-07T18:06:42+08:00",
+        "finished_at": "2026-12-07T18:06:42+08:00",
+        "duration_sec": 0.15,
+        "exit_code": 0,
+        "log_file": ""
+      }
+    ]
+  }
+}

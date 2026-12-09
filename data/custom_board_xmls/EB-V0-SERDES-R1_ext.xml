@@ -1,0 +1,234 @@
+<EXTENSION baseXML="EB-V0-SERDES-R1.xml">
+
+  <INTERFACES>
+    <INTERFACE name="FX0" default_io_standard="LVCMOS12" >
+      <IO name="LED1" io_direction="inout" signal="FX0_LED1"/>
+      <IO name="LED2" io_direction="inout" signal="FX0_LED2"/>
+    </INTERFACE>
+    <INTERFACE name="FX1" default_io_standard="LVCMOS12" >
+      <IO name="LED1" io_direction="inout" signal="FX1_LED1"/>
+      <IO name="LED2" io_direction="inout" signal="FX1_LED2"/>
+    </INTERFACE>
+    <INTERFACE name="FX2" default_io_standard="LVCMOS12" >
+      <IO name="LED1" io_direction="inout" signal="FX2_LED1"/>
+      <IO name="LED2" io_direction="inout" signal="FX2_LED2"/>
+    </INTERFACE>
+    <INTERFACE name="FX3" default_io_standard="LVCMOS12" >
+      <IO name="LED1" io_direction="inout" signal="FX3_LED1"/>
+      <IO name="LED2" io_direction="inout" signal="FX3_LED2"/>
+    </INTERFACE>
+    <INTERFACE name="GMAC1" default_io_standard="LVCMOS12" >
+      <IO name="RXC" io_direction="inout" signal="GMAC1_RXC"/>
+      <IO name="RXD0" io_direction="inout" signal="GMAC1_RXD0"/>
+      <IO name="RXD1" io_direction="inout" signal="GMAC1_RXD1"/>
+      <IO name="RXD2" io_direction="inout" signal="GMAC1_RXD2"/>
+      <IO name="RXD3" io_direction="inout" signal="GMAC1_RXD3"/>
+      <IO name="RXDV" io_direction="inout" signal="GMAC1_RXDV"/>
+      <IO name="TXC" io_direction="inout" signal="GMAC1_TXC"/>
+      <IO name="TXD0" io_direction="inout" signal="GMAC1_TXD0"/>
+      <IO name="TXD1" io_direction="inout" signal="GMAC1_TXD1"/>
+      <IO name="TXD2" io_direction="inout" signal="GMAC1_TXD2"/>
+      <IO name="TXD3" io_direction="inout" signal="GMAC1_TXD3"/>
+      <IO name="TXEN" io_direction="inout" signal="GMAC1_TXEN"/>
+      <IO name="INTN" io_direction="inout" signal="GMAC1_INTN"/>
+      <IO name="MDC" io_direction="inout" signal="GMAC1_MDC"/>
+      <IO name="MDIO" io_direction="inout" signal="GMAC1_MDIO"/>
+      <IO name="RSTN" io_direction="inout" signal="GMAC1_RSTN"/>      
+    </INTERFACE>
+    <INTERFACE name="MGT_REFCLK" default_io_standard="none" >
+      <DIFF name="0" io_direction="input" n="MGT_REFCLK_N0" p="MGT_REFCLK_P0"/>
+    </INTERFACE>
+    <INTERFACE name="PCIE1" default_io_standard="none" >
+      <IO name="CLKN" io_direction="inout" signal="PCIE1_CLKN"/>
+      <IO name="CLKP" io_direction="inout" signal="PCIE1_CLKP"/>
+      <IO name="CLKREQ" io_direction="inout" signal="PCIE1_CLKREQ"/>
+      <IO name="PERST" io_direction="inout" signal="PCIE1_PERST"/>
+      <IO name="PRSNT2" io_direction="inout" signal="PCIE1_PRSNT2"/>
+      <IO name="PWREN" io_direction="inout" signal="PCIE1_PWREN"/>
+      <IO name="RXN0" io_direction="inout" signal="PCIE1_RXN0"/>
+      <IO name="RXN1" io_direction="inout" signal="PCIE1_RXN1"/>
+      <IO name="RXP0" io_direction="inout" signal="PCIE1_RXP0"/>
+      <IO name="RXP1" io_direction="inout" signal="PCIE1_RXP1"/>
+      <IO name="SCL" io_direction="inout" signal="PCIE1_SCL"/>
+      <IO name="SDA" io_direction="inout" signal="PCIE1_SDA"/>
+      <IO name="TXN0" io_direction="inout" signal="PCIE1_TXN0"/>
+      <IO name="TXN1" io_direction="inout" signal="PCIE1_TXN1"/>
+      <IO name="TXP0" io_direction="inout" signal="PCIE1_TXP0"/>
+      <IO name="TXP1" io_direction="inout" signal="PCIE1_TXP1"/>
+      <IO name="WAKE" io_direction="inout" signal="PCIE1_WAKE"/>
+      <IO name="AB_KEY" io_direction="inout" signal="PCIE1_AB_KEY"/>
+    </INTERFACE>
+    <INTERFACE name="PHY0" default_io_standard="none" >
+      <IO name="I2C_INT" io_direction="inout" signal="PHY0_I2C_INT"/>
+      <IO name="I2C_RST" io_direction="inout" signal="PHY0_I2C_RST"/>
+      <IO name="INTN" io_direction="inout" signal="PHY0_INTN"/>
+      <IO name="RSTN" io_direction="inout" signal="PHY0_RSTN"/>
+      <IO name="SCL" io_direction="inout" signal="PHY0_SCL"/>
+      <IO name="SDA" io_direction="inout" signal="PHY0_SDA"/>
+    </INTERFACE>
+    <INTERFACE name="QSGMII0" default_io_standard="none" >
+      <IO name="MDC" io_direction="inout" signal="QSGMII0_MDC"/>
+      <IO name="MDIO" io_direction="inout" signal="QSGMII0_MDIO"/>
+      <IO name="RXN" io_direction="inout" signal="QSGMII0_RXN"/>
+      <IO name="RXP" io_direction="inout" signal="QSGMII0_RXP"/>
+      <IO name="TXN" io_direction="inout" signal="QSGMII0_TXN"/>
+      <IO name="TXP" io_direction="inout" signal="QSGMII0_TXP"/>
+    </INTERFACE>
+    <INTERFACE name="SFP" default_io_standard="none" >
+      <IO name="I2C_INT" io_direction="inout" signal="SFP_I2C_INT"/>
+      <IO name="I2C_RST" io_direction="inout" signal="SFP_I2C_RST"/>
+      <IO name="RXN0" io_direction="inout" signal="SFP_RXN0"/>
+      <IO name="RXN1" io_direction="inout" signal="SFP_RXN1"/>
+      <IO name="RXN2" io_direction="inout" signal="SFP_RXN2"/>
+      <IO name="RXN3" io_direction="inout" signal="SFP_RXN3"/>
+      <IO name="RXP0" io_direction="inout" signal="SFP_RXP0"/>
+      <IO name="RXP1" io_direction="inout" signal="SFP_RXP1"/>
+      <IO name="RXP2" io_direction="inout" signal="SFP_RXP2"/>
+      <IO name="RXP3" io_direction="inout" signal="SFP_RXP3"/>
+      <IO name="SCL" io_direction="inout" signal="SFP_SCL"/>
+      <IO name="SDA" io_direction="inout" signal="SFP_SDA"/>
+      <IO name="TXN0" io_direction="inout" signal="SFP_TXN0"/>
+      <IO name="TXN1" io_direction="inout" signal="SFP_TXN1"/>
+      <IO name="TXN2" io_direction="inout" signal="SFP_TXN2"/>
+      <IO name="TXN3" io_direction="inout" signal="SFP_TXN3"/>
+      <IO name="TXP0" io_direction="inout" signal="SFP_TXP0"/>
+      <IO name="TXP1" io_direction="inout" signal="SFP_TXP1"/>
+      <IO name="TXP2" io_direction="inout" signal="SFP_TXP2"/>
+      <IO name="TXP3" io_direction="inout" signal="SFP_TXP3"/>
+    </INTERFACE>
+    <INTERFACE name="USB3" default_io_standard="none" >
+      <IO name="RXN" io_direction="inout" signal="USB3_RXN"/>
+      <IO name="RXP" io_direction="inout" signal="USB3_RXP"/>
+      <IO name="TXN" io_direction="inout" signal="USB3_TXN"/>
+      <IO name="TXP" io_direction="inout" signal="USB3_TXP"/>
+    </INTERFACE>
+  </INTERFACES>
+
+  <COMPATIBILITY>  
+    <FPGA_MODULE  name="FM-CS-XCVP1202-R1">
+      <CONNECTOR   name="TB2V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TB3V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TJ2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TJ3V0"  compatibility="none" limitation="n/a" />       
+    </FPGA_MODULE>
+    <FPGA_MODULE  name="FM-CS-XCVP1902-R1">
+      <CONNECTOR   name="TD1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TD3V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TH2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="BB1V0"  compatibility="none" limitation="n/a" />       
+      <CONNECTOR   name="BB3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="TB1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB3V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TH1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TJ3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="BB2V0"  compatibility="none" limitation="n/a" />
+    </FPGA_MODULE>
+    <FPGA_MODULE  name="FM-CS-XCVP1902-R2">
+      <CONNECTOR   name="TD1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TD3V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TH2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="BB1V0"  compatibility="none" limitation="n/a" />       
+      <CONNECTOR   name="BB3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="TB1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB3V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TH1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TJ3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="BB2V0"  compatibility="none" limitation="n/a" />
+    </FPGA_MODULE>
+    <XBOARD  name="EB-V0-RISER-R1">
+      <CONNECTOR   name="TA1V0"  compatibility="full" limitation="n/a" />
+    </XBOARD>
+  </COMPATIBILITY>
+
+
+  <PINS>
+      <CONNECTOR name="BA1V0">
+      <PIN pin_number="389" signal_name="MGT_REFCLK_N0" />
+      <PIN pin_number="399" signal_name="MGT_REFCLK_P0" />
+      <PIN pin_number="387" signal_name="PCIE1_CLKN" />
+      <PIN pin_number="397" signal_name="PCIE1_CLKP" />
+      <PIN pin_number="328" signal_name="PCIE1_RXN0" />
+      <PIN pin_number="338" signal_name="PCIE1_RXP0" />
+      <PIN pin_number="326" signal_name="PCIE1_RXN1" />
+      <PIN pin_number="336" signal_name="PCIE1_RXP1" />
+      <PIN pin_number="324" signal_name="USB3_RXN" />
+      <PIN pin_number="334" signal_name="USB3_RXP" />
+      <PIN pin_number="322" signal_name="QSGMII0_RXN" />
+      <PIN pin_number="332" signal_name="QSGMII0_RXP" />
+      <PIN pin_number="309" signal_name="SFP_RXN0" />
+      <PIN pin_number="319" signal_name="SFP_RXP0" />
+      <PIN pin_number="307" signal_name="SFP_RXN1" />
+      <PIN pin_number="317" signal_name="SFP_RXP1" />
+      <PIN pin_number="305" signal_name="SFP_RXN2" />
+      <PIN pin_number="315" signal_name="SFP_RXP2" />
+      <PIN pin_number="303" signal_name="SFP_RXN3" />
+      <PIN pin_number="313" signal_name="SFP_RXP3" />
+      <PIN pin_number="381" signal_name="PCIE1_TXN0" />
+      <PIN pin_number="391" signal_name="PCIE1_TXP0" />
+      <PIN pin_number="370" signal_name="PCIE1_TXN1" />
+      <PIN pin_number="380" signal_name="PCIE1_TXP1" />
+      <PIN pin_number="368" signal_name="USB3_TXN" />
+      <PIN pin_number="378" signal_name="USB3_TXP" />
+      <PIN pin_number="366" signal_name="QSGMII0_TXN" />
+      <PIN pin_number="376" signal_name="QSGMII0_TXP" />
+      <PIN pin_number="364" signal_name="SFP_TXN0" />
+      <PIN pin_number="374" signal_name="SFP_TXP0" />
+      <PIN pin_number="362" signal_name="SFP_TXN1" />
+      <PIN pin_number="372" signal_name="SFP_TXP1" />
+      <PIN pin_number="349" signal_name="SFP_TXN2" />
+      <PIN pin_number="359" signal_name="SFP_TXP2" />
+      <PIN pin_number="347" signal_name="SFP_TXN3" />
+      <PIN pin_number="357" signal_name="SFP_TXP3" />
+      <PIN pin_number="273" signal_name="GMAC1_RXC" />
+      <PIN pin_number="271" signal_name="GMAC1_TXC" />
+      <PIN pin_number="242" signal_name="PCIE1_CLKREQ" />
+      <PIN pin_number="252" signal_name="PCIE1_PRSNT2" />
+      <PIN pin_number="122" signal_name="SFP_I2C_INT" />
+      <PIN pin_number="132" signal_name="QSGMII0_MDIO" />
+      <PIN pin_number="243" signal_name="PCIE1_PERST" />
+      <PIN pin_number="221" signal_name="PCIE1_SCL" />
+      <PIN pin_number="231" signal_name="PCIE1_WAKE" />
+      <PIN pin_number="212" signal_name="PCIE1_AB_KEY" />
+      <PIN pin_number="222" signal_name="PCIE1_SDA" />
+      <PIN pin_number="203" signal_name="FX0_LED1" />
+      <PIN pin_number="213" signal_name="PCIE1_PWREN" />
+      <PIN pin_number="194" signal_name="FX0_LED2" />
+      <PIN pin_number="191" signal_name="FX2_LED1" />
+      <PIN pin_number="201" signal_name="FX1_LED1" />
+      <PIN pin_number="182" signal_name="FX3_LED1" />
+      <PIN pin_number="192" signal_name="FX1_LED2" />
+      <PIN pin_number="183" signal_name="FX2_LED2" />
+      <PIN pin_number="174" signal_name="FX3_LED2" />
+      <PIN pin_number="161" signal_name="PHY0_I2C_RST" />
+      <PIN pin_number="171" signal_name="PHY0_SCL" />
+      <PIN pin_number="165" signal_name="PHY0_SDA" />
+      <PIN pin_number="152" signal_name="PHY0_INTN" />
+      <PIN pin_number="162" signal_name="PHY0_I2C_INT" />
+      <PIN pin_number="143" signal_name="PHY0_RSTN" />
+      <PIN pin_number="131" signal_name="SFP_I2C_RST" />
+      <PIN pin_number="141" signal_name="QSGMII0_MDC" />
+      <PIN pin_number="101" signal_name="SFP_SDA" />
+      <PIN pin_number="111" signal_name="SFP_SCL" />
+      <PIN pin_number="83" signal_name="GMAC1_TXD2" />
+      <PIN pin_number="93" signal_name="GMAC1_TXD3" />
+      <PIN pin_number="71" signal_name="GMAC1_TXEN" />
+      <PIN pin_number="81" signal_name="GMAC1_TXD1" />
+      <PIN pin_number="62" signal_name="GMAC1_RXDV" />
+      <PIN pin_number="72" signal_name="GMAC1_TXD0" />
+      <PIN pin_number="59" signal_name="GMAC1_MDIO" />
+      <PIN pin_number="69" signal_name="GMAC1_RSTN" />
+      <PIN pin_number="50" signal_name="GMAC1_INTN" />
+      <PIN pin_number="60" signal_name="GMAC1_MDC" />
+      <PIN pin_number="41" signal_name="GMAC1_RXD2" />
+      <PIN pin_number="51" signal_name="GMAC1_RXD0" />
+      <PIN pin_number="32" signal_name="GMAC1_RXD3" />
+      <PIN pin_number="42" signal_name="GMAC1_RXD1" />
+    </CONNECTOR>
+  </PINS>
+</EXTENSION>

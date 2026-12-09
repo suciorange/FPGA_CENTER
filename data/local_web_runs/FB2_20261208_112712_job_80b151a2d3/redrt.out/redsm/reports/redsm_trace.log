@@ -1,0 +1,170 @@
+11:27:17: #####################################################################
+#    Veloce Prototyping System
+#    redsm
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+11:27:17: Unix Server: Listening through file 'redrt.out/redsm/outputs/unSF'
+11:27:17: TCP Server: Listening on port '53534'
+11:27:17: : Trace     [redsm-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+
+11:27:17: : Trace     [redsm-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+
+11:27:17: : Trace     [redsm-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+
+11:27:17: : Trace     [redsm-unk  ]: : All FPGAs PCIeEnabled = true
+
+11:27:17: : Trace     [redsm-unk  ]: : Loaded 14 valid event IDs from db.
+
+11:27:17: : Trace     [redsm-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+
+11:27:17: : Trace     [redsm-unk  ]: : No memory cluster information in wrap database for compile_dir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out
+
+11:27:17: : Trace     [redsm-unk  ]: : Mig cluster is present 0
+
+11:27:17: Unix Server: Listening through file 'redrt.out/redsm/outputs/unSF'
+Info      [redsm-28500][01]: VPS runtime session started.
+11:27:17: Unix Server: Packet(ID: 97) received from Unix client. Packet data: 
+11:27:17: : Platform handle absent.
+11:27:17: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22009 Acquiring License...
+Info      [redsm-22009][03]: Acquiring License...
+11:27:17: : Trace     [redsm-unk  ]: : No licenses needs to be checked out from wrap db.
+
+11:27:17: Unix Server: Sending packet(ID: 98) to Unix client. Packet data: 
+11:27:17: Unix Server: Packet(ID: 118) received from Unix client. Packet data: 
+11:27:17: : Platform handle absent.
+11:27:17: : Trace     [redsm-unk  ]: : Instantiating SMPlatform
+
+
+11:27:17: : Trace     [redsm-unk  ]: : Instantiating SkywalkerPlatform
+
+
+11:27:17: : Trace     [redsm-unk  ]: : Reservation host:10.11.42.118:56024 is picked from REDRESERVE_HOST
+
+11:27:27: Warning   [redreserve-81519]: The version of redreserve is newer than the version of redreserve-server. Either change your REDRESERVE_HOST to point to a newer server, or set RED_REDRESERVE_HOME to a RED_HOME whose version is '2025.3_1' or earlier.
+11:27:27: Internal Error [redreserve-81446]: (RedSchedServer.py:673): Unrecognized command 'REDSCHED_CMD_UPDATE_RESERVATION_DATA' from user yang.su@10.10.42.153.
+11:27:27: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: Process RedSched closed.
+11:27:27: 
+11:27:27: : Trace     [redsm-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/libruntime_apps.so]
+
+11:27:27: : Trace     [redsm-unk  ]: : dlopen successful
+
+11:27:27: : Trace     [redsm-unk  ]: : Successfully initialised symbol table for apps library.
+
+11:27:27: : Trace     [redsm-unk  ]: : Object of RedRuntimeApps.
+
+11:27:27: : Trace     [redsm-unk  ]: : Info: HAL library is giving preference to RPATH
+
+11:27:27: Unix Server: Sending packet(ID: 119) to Unix client. Packet data: 
+11:27:27: Unix Server: Packet(ID: 120) received from Unix client. Packet data: 
+11:27:27: Unix Server: Sending packet(ID: 44) to Unix client. Packet data: 1
+11:27:27: Unix Server: Sending packet(ID: 121) to Unix client. Packet data: 
+11:27:27: Unix Server: Packet(ID: 45) received from Unix client. Packet data: 
+11:27:27: Unix Server: Packet(ID: 12) received from Unix client. Packet data: -pid 2090957 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out
+11:27:27: : Registering client
+11:27:27: : Client is registered on unix socket
+11:27:27: : Client name redrun and pid 2090957
+11:27:27: Unix Server: Sending packet(ID: 13) to Unix client. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out
+11:27:27: Unix Server: Packet(ID: 24) received from Unix client. Packet data: 
+11:27:27: Unix Server: Sending packet(ID: 86) to Unix client. Packet data: 0
+11:27:27: Unix Server: Sending packet(ID: 25) to Unix client. Packet data: 0
+11:27:27: Unix Server: Packet(ID: 26) received from Unix client. Packet data: 
+11:27:27: Unix Server: Sending packet(ID: 27) to Unix client. Packet data: 1
+11:27:29: Unix Server: Packet(ID: 91) received from Unix client. Packet data: -type no_type -id 24486
+Info      [redsm-24276][01]: Message with ID '24486' suppressed.
+11:27:29: Unix Server: Sending packet(ID: 94) to Unix client. Packet data: 
+11:27:29: Unix Server: Packet(ID: 16) received from Unix client. Packet data: 
+11:27:29: : Trace     [redsm-unk  ]: : -use_compile_config option is used to set 'tcp'
+
+11:27:29: : Trace     [redsm-unk  ]: : checkReserveJob
+
+11:27:29: Unix Server: Sending packet(ID: 49) to Unix client. Packet data: 22030 Reservation software is disabled, compile configuration will be used to connect with the hardware.
+11:27:29: Unix Server: Sending packet(ID: 146) to Unix client. Packet data: 
+11:27:29: Unix Server: Sending packet(ID: 65) to Unix client. Packet data: -platform 2 -jobid 5
+11:27:29: Unix Server: Sending packet(ID: 44) to Unix client. Packet data: 2
+11:27:29: Unix Server: Packet(ID: 45) received from Unix client. Packet data: 
+11:27:29: : Trace     [redsm-unk  ]: : Either redreserve is not used or used from old release.
+
+11:27:29: : Trace     [redsm-unk  ]: : Blade: RA0_MB0 and host: <empty> from compile.
+
+11:27:29: : Trace     [redsm-unk  ]: : Blade: RA0_MB0 had empty host, updated host to: fpga01 and set backend to RED_ARBITRATOR..
+
+11:27:29: : Trace     [redsm-unk  ]: : Added FPGA 'RA0_MB0_FA1' (Relocated: ) to CompileBlade 'RA0_MB0'.
+
+11:27:29: : Trace     [redsm-unk  ]: : Compile Blade (as Runtime Blade) 'RA0_MB0' FPGAs (1) assigned to Host 'fpga01'.
+
+11:27:29: Unix Server: Sending packet(ID: 49) to Unix client. Packet data: 24724 RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+11:27:29: : Trace     [redsm-unk  ]: : Launching arbitrator...
+
+11:27:29: : Trace     [redsm-unk  ]: : cacheFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/jshpi_cache/RA0_MB0_FA1/jshpi_slr0_sir.txt destFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/epCache//module00_blade00_fpga1_slr0_sir.txt compileName RA0_MB0_FA1 relocatedName RA0_MB0_FA1
+
+11:27:30: : Trace     [redsm-unk  ]: : cacheFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/jshpi_cache/RA0_MB0_FA1/jshpi_slr1_sir.txt destFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/epCache//module00_blade00_fpga1_slr1_sir.txt compileName RA0_MB0_FA1 relocatedName RA0_MB0_FA1
+
+11:27:30: : Trace     [redsm-unk  ]: : cacheFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/jshpi_cache/RA0_MB0_FA1/jshpi_slr2_sir.txt destFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/epCache//module00_blade00_fpga1_slr2_sir.txt compileName RA0_MB0_FA1 relocatedName RA0_MB0_FA1
+
+11:27:31: : Trace     [redsm-unk  ]: : cacheFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/jshpi_cache/RA0_MB0_FA1/jshpi_slr3_sir.txt destFile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/epCache//module00_blade00_fpga1_slr3_sir.txt compileName RA0_MB0_FA1 relocatedName RA0_MB0_FA1
+
+11:27:32: : Trace     [redsm-unk  ]: : Arbitrator is using executable: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin/redarb_mmi
+
+Info      [redsm-22001][01]: Launching 'redarb' at time Tue Dec  8 11:27:32 2026.
+11:27:32: : Trace     [redsm-unk  ]: : Launching /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin/redarb_mmi named redarb Tue Dec  8 11:27:32 2026
+
+
+
+Warning   [redsm-24060][01]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+11:27:32: : Trace     [redsm-unk  ]: : Checking for ArbitratorServerInfo
+
+11:27:32: : Trace     [redsm-unk  ]: : ArbitratorServerInfo file is ready
+
+11:27:32: : Trace     [redsm-unk  ]: : Arbitrator is launched successfully
+
+11:27:32: Unix Server: Sending packet(ID: 17) to Unix client. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg|/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg|true|
+11:27:32: Unix Server: Packet(ID: 134) received from Unix client. Packet data: 3600
+11:27:32: : Setting timeout received during download: 3600
+11:27:32: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22000 Starting Hardware Communication Server for profpga_cs...
+Info      [redsm-22000][03]: Starting Hardware Communication Server for profpga_cs...
+11:27:32: : Trace     [redsm-unk  ]: : Hardware server is using executable: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin/redhwserver
+
+11:27:32: : Trace     [redsm-unk  ]: : Arbitrator info will be added because backend is RED_ARBITRATOR.
+
+11:27:32: : Trace     [redsm-unk  ]: : H/W Server launch command: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin/redhwserver -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out -outdir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out -serverinfofile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/hwendpointinfo/RA0_MB0.vdb -abstract_connection  -arbitrator_info_file /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redarb/arbitratorServerInfo 
+
+11:27:32: : Trace     [redsm-unk  ]: : H/W Server launch command: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin/redhwserver -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redcomp.out -outdir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out -serverinfofile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/hwendpointinfo/RA0_MB0.vdb -abstract_connection  -arbitrator_info_file /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/redarb/arbitratorServerInfo 
+
+11:27:32: Unix Server: Sending packet(ID: 135) to Unix client. Packet data: 
+Error     [redsm-22200][01]: RA0_MB0 is missing from distrib database.
+11:28:12: Unix Server: Packet(ID: 136) received from Unix client. Packet data: 
+11:28:12: : Trace     [redsm-unk  ]: : Sending INIT packet to Arbitrator
+
+11:28:13: : Trace     [redsm-unk  ]: : Sending packet with id: 0 to arbitrator
+
+11:28:13: : Trace     [redsm-unk  ]: : Using timeout for arbitrator INIT: 1200
+
+11:28:13: : Trace     [redsm-unk  ]: : Waiting for acknowledgment packet from arbitrator
+
+11:28:16: : Trace     [redsm-unk  ]: : Received success acknowledgment from arbitrator
+
+11:28:16: : Trace     [redsm-unk  ]: : Arbitrator init done!!!
+
+11:28:16: Unix Server: Sending packet(ID: 137) to Unix client. Packet data: 
+11:28:16: Unix Server: Packet(ID: 140) received from Unix client. Packet data: 
+11:28:16: : Trace     [redsm-unk  ]: : Waiting for hardware server db: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_112712_job_80b151a2d3/redrt.out/redsm/outputs/hwendpointinfo/ipportinfo/RA0_MB0.vdb
+
+11:28:16: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+11:29:57: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+11:31:37: Unix Server: Sending packet(ID: 48) to Unix client. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+11:32:36: : Platform state [ready]
+Warning   [redsm-28515][01]: No more clients connected in the system. Closing session...
+11:32:36: : Marking exit in progress... 140235877197696
+11:32:36: : Trace     [redsm-unk  ]: : checkReleaseJob
+
+11:32:36: : Successfully released reservation.
+11:33:10: : Posix: Inside SM Signal handler. Signal Received : 15
+
+11:33:10: : Signal was not initiated by client; notifying master client.

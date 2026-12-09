@@ -1,0 +1,1656 @@
+13:26:25: #####################################################################
+#    Veloce Prototyping System
+#    redrun
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Warning   [redrun-24060]: Executable '/usr/bin/xterm' not found which is required by VPS runtime. Please set the environment variable 'RED_XTERM' correctly to the required executable.
+Info      [redrun-20104]: Redrun will run in interactive mode since no tcl file is passed.
+13:26:25: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+13:26:25: : Using tcl library from path /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+Info      [redrun-22014]: Using VPS package library from environment $RED_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay'.
+Warning   [redrun-24217]: Using VPS runtime library from environment $RED_RUNTIME_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime'.
+Warning   [redrun-24217]: Using external package for 'ProFPGA_CS' from environment $RED_PROFPGA_CS_HOME set to '/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs'.
+13:26:25: : Trace     [redrun-unk  ]: : No feature present in SLR 1 for fpga RA0_MB0_FA1
+13:26:25: : Trace     [redrun-unk  ]: : No feature present in SLR 2 for fpga RA0_MB0_FA1
+13:26:25: : Trace     [redrun-unk  ]: : No feature present in SLR 3 for fpga RA0_MB0_FA1
+13:26:25: : Trace     [redrun-unk  ]: : All FPGAs PCIeEnabled = true
+13:26:25: : Trace     [redrun-unk  ]: : Loaded 14 valid event IDs from db.
+13:26:25: : Trace     [redrun-unk  ]: : External Interface FPGA not present in wrap db, not a dielet flow.
+13:26:25: : Trace     [redrun-unk  ]: : Instantiating SkywalkerPlatform
+13:26:25: : Trace     [redrun-unk  ]: : Apps lib path [/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/libruntime_apps.so]
+13:26:25: : Trace     [redrun-unk  ]: : dlopen successful
+13:26:25: : Trace     [redrun-unk  ]: : Successfully initialised symbol table for B10apps library.
+13:26:25: : Trace     [redrun-unk  ]: : Info: HAL library is giving preference to RPATH
+13:26:25: : Trace     [redrun-unk  ]: : Connecting with session using unix socket through file redrt.out/redsm/outputs/unSF
+13:26:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 97) to Unix server. Packet data: 
+13:26:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22009 Acquiring License...
+Info      [redrun-22009]: Acquiring License...
+13:26:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 98) received from Unix server. Packet data: 
+13:26:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 118) to Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process RedSched closed.
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 119) received from Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 120) to Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 1
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 121) received from Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 12) to Unix server. Packet data: -pid 2138501 -procname redrun -hostname fpga01 -compiledir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out -sessiondir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 13) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 24) to Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 86) received from Unix server. Packet data: 0
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 25) received from Unix server. Packet data: 0
+Info      [redrun-24253]: Primary runtime client started in default mode with full hardware access privileges.
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 26) to Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 27) received from Unix server. Packet data: 1
+13:26:36: : Trace     [redrun-unk  ]: : Memory split support is enabled.
+13:26:36: : Trace     [redrun-unk  ]: : Env RED_COMPILE_DIR is: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out
+13:26:36: WEB_STAGE:configure
+Info      [redrun-24276]: Message with ID '24486' suppressed.
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 91) to Unix server. Packet data: -type no_type -id 24486
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 94) received from Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Timimg check is enabled for test.
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 16) to Unix server. Packet data: 
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 126) received from Unix server. Packet data: -source RA0_MB0_CLK1 -value 3 -generator RA0_MB0
+13:26:36: : Trace     [redrun-unk  ]: : Hardware Clock Mapping received
+13:26:36: : Trace     [redrun-unk  ]: : Hardware Clock Mapping received: -source RA0_MB0_CLK1 -value 3 -generator RA0_MB0
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Reservation clock map sent
+Info      [redrun-22000]: Reservation clock map sent
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 127) received from Unix server. Packet data: 0
+13:26:36: : Trace     [redrun-unk  ]: : Reservation master motherboard index received
+13:26:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Reservation motherboard index sent
+Info      [redrun-22000]: Reservation motherboard index sent
+13:26:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 146) received from Unix server. Packet data: 
+13:26:37: : Trace     [redrun-unk  ]: : Bitstream programming info packet received
+13:26:37: : Trace     [redrun-unk  ]: : Bitstream info: cfgFile[/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg] syncEventsCfgFile[] useReserveHw[0] jobId[5]
+13:26:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 65) received from Unix server. Packet data: -platform 2 -jobid 5
+13:26:37: : Trace     [redrun-unk  ]: : Job Info packet received
+13:26:37: : Trace     [redrun-unk  ]: : FPGA SIR base addresses file set to /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/fpga_sir_base_addresses.txt
+13:26:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 2
+13:26:37: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:26:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 128) received from Unix server. Packet data: compile_fpga RA0_MB0_FA1 host_name fpga01
+13:26:37: : Trace     [redrun-unk  ]: : For fpga: RA0_MB0_FA1, hostname: fpga01 is received.
+13:26:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 49) received from Unix server. Packet data: 24724 RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+Warning   [redrun-24724]: RA0_MB0 is connected through remote host. Operations will be slower than that of PCIe.
+13:26:46: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:26:46: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 17) received from Unix server. Packet data: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg|/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/profpga_temp.cfg|true|system0|
+Info      [redrun-22005]: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg created.
+13:26:46: WEB_STAGE:download
+13:26:46: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 134) to Unix server. Packet data: 3600
+13:26:46: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Starting Hardware Communication Server for profpga_cs...
+Info      [redrun-22000]: Starting Hardware Communication Server for profpga_cs...
+13:26:46: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 135) received from Unix server. Packet data: 
+13:26:46: : Trace     [redrun-unk  ]: : Loading job ...
+13:26:46: : Trace     [redrun-unk  ]: : Using profpga_cs reservation timeout 30
+13:26:46: Info [2026-12-08_13:26:46] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+13:26:47: Info [2026-12-08_13:26:47] [profpgacs]:Resource reservation succeeded for job '0x5'
+Info      [redrun-22000]: ProfpgaCS hardware reservation successful for jobId 5
+13:26:47: Info [2026-12-08_13:26:47] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+13:26:47: Info [2026-12-08_13:26:47] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redrun_profpga_temp.cfg
+13:26:47: Info [2026-12-08_13:26:47] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+13:26:47: Info [2026-12-08_13:26:47] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+13:26:48: Info [2026-12-08_13:26:48] [profpgacs]:All boards connected successfully.
+13:26:48: Warning [2026-12-08_13:26:48] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+13:26:48: Warning [2026-12-08_13:26:48] [profpgacs]:Please consider a firmware update to '2026.2'.
+13:26:48: Info [2026-12-08_13:26:48] [profpgacs]:Checking System compatibility
+13:26:48: Info [2026-12-08_13:26:48] [profpgacs]:Checking resource usability
+13:26:49: Info [2026-12-08_13:26:49] [profpgacs]:Checking mandatory reservation
+13:26:49: Info [2026-12-08_13:26:49] [profpgacs]:Resource usability check succeed
+13:26:49: Info [2026-12-08_13:26:49] [profpgacs]:Disable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+13:26:49: Info [2026-12-08_13:26:49] [profpgacs]:Programming ref clock generators for motherboard  'rack_0.motherboard_0'
+13:26:49: Warning [2026-12-08_13:26:49] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0. Please specify clk_0_source in ref_clk if you want to configure it.
+13:26:49: Warning [2026-12-08_13:26:49] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0. Please specify clk_1_source in ref_clk if you want to configure it.
+13:26:49: Warning [2026-12-08_13:26:49] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0. Please specify clk_2_source in ref_clk if you want to configure it.
+13:26:50: Info [2026-12-08_13:26:50] [profpgacs]:Enable 12V for site 'rack_0.motherboard_0.Fb2'...
+13:26:50: Info [2026-12-08_13:26:50] [profpgacs]:Enabling PSU_AUX_RUN signal for 'rack_0.motherboard_0.Fb2'...
+13:26:50: Info [2026-12-08_13:26:50] [profpgacs]:Programming local clock generator rack_0.motherboard_0.Fb2...
+13:26:53: Warning [2026-12-08_13:26:53] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0.Fb2. Please specify clk_0_source in ref_clk if you want to configure it.
+13:26:53: Warning [2026-12-08_13:26:53] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0.Fb2. Please specify clk_1_source in ref_clk if you want to configure it.
+13:26:53: Warning [2026-12-08_13:26:53] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0.Fb2. Please specify clk_2_source in ref_clk if you want to configure it.
+13:26:53: Info [2026-12-08_13:26:53] [profpgacs]:Programming ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+13:26:53: Info [2026-12-08_13:26:53] [profpgacs]:Successfully programmed ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+13:26:53: Info [2026-12-08_13:26:53] [profpgacs]:Using following bitstream file for programming infrastructure FPGA: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/fw/bitfiles/FM-CS-XCVP1902-R2_IF_FPGA.bit
+13:26:57: Info [2026-12-08_13:26:57] [profpgacs]:Configuration complete(done pin of fpga high) after 10000 ms
+13:26:57: Info [2026-12-08_13:26:57] [profpgacs]:Enable reference clocks for FPGA rack_0.motherboard_0.Fb2...
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:Configure boot mode of user fpga 'rack_0.motherboard_0.Fb2'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB1V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB2V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB3V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1200' for connector 'TB1V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB2V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB3V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD1V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD3V0'
+13:27:00: Info [2026-12-08_13:27:00] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH1V0'
+13:27:01: Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH2V0'
+13:27:01: Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1800' for connector 'TJ3V0'
+13:27:01: Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK1V0'
+13:27:01: Info [2026-12-08_13:27:01] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK2V0'
+13:27:01: Info [2026-12-08_13:27:01] [profpgacs]:Powering up user FPGA 'rack_0.motherboard_0.Fb2'...
+13:27:02: Info [2026-12-08_13:27:02] [profpgacs]:Program master clocks for motherboard 'rack_0.motherboard_0'
+13:27:02: Info [2026-12-08_13:27:02] [profpgacs]:  Motherboard 'rack_0.motherboard_0': programm master clock 'Clk3' for 20000000 Hz
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Configure crossbars for motherboard 'rack_0.motherboard_0'
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No setting defined for distributed clock 'Clk3'. Skipping crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:No clock setting defined for clock 'Clk7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+13:27:03: Info [2026-12-08_13:27:03] [profpgacs]:Clock crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+13:27:04: Info [2026-12-08_13:27:04] [profpgacs]:No sync setting defined for sync 'Sync0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:04: Info [2026-12-08_13:27:04] [profpgacs]:No sync setting defined for sync 'Sync1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:04: Info [2026-12-08_13:27:04] [profpgacs]:No sync setting defined for sync 'Sync2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:04: Info [2026-12-08_13:27:04] [profpgacs]:No setting defined for distributed sync 'Sync3'. Skipping crossbar configuration.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync6' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:No sync setting defined for sync 'Sync7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+13:27:05: Info [2026-12-08_13:27:05] [profpgacs]:Sync crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+13:27:06: Info [2026-12-08_13:27:06] [profpgacs]:Program user fpga 'rack_0.motherboard_0.Fb2' with bitstream /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out/outputs/./generated_bitstreams/RA0_MB0_FA1.pdi ... 
+13:27:14: Info [2026-12-08_13:27:14] [profpgacs]:FPGA configuration successful
+13:27:14: Info [2026-12-08_13:27:14] [profpgacs]:Wait for DONE bit on 'rack_0.motherboard_0.Fb2' to get high ... 
+13:27:16: Info [2026-12-08_13:27:16] [profpgacs]:Update IDs (job_id = 5 motherboard_id = 0 fpga_id = 4) for FPGA module 'rack_0.motherboard_0.Fb2'.
+13:27:17: Info [2026-12-08_13:27:17] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.
+13:27:17: Info [2026-12-08_13:27:17] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...
+13:27:17: Info [2026-12-08_13:27:17] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+13:27:18: : Trace     [redrun-unk  ]: : Programmed bitstreams against Job ID 5
+13:27:18: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 136) to Unix server. Packet data: 
+13:27:21: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 137) received from Unix server. Packet data: 
+13:27:21: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 140) to Unix server. Packet data: 
+13:27:21: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Waiting for hardware server response from blade: RA0_MB0
+Info      [redrun-22000]: Waiting for hardware server response from blade: RA0_MB0
+13:27:22: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 141) received from Unix server. Packet data: 
+13:27:22: : Trace     [redrun-unk  ]: : HW server initialized successfully.
+13:27:22: : Trace     [redrun-unk  ]: : Retrieving FPGA information from hardware...
+13:27:22: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:27:22: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:27:22: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:27:22: : Trace     [redrun-unk  ]: : Client starting...
+13:27:22: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:27:22: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:27:22: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:27:24: : Trace     [redrun-unk  ]: : Sending reset sequence...
+13:27:24: : Trace     [redrun-unk  ]: : Sleeping for 0 seconds
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 5, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Sleeping for 5 miliseconds
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 12, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 5, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Sleeping for 5 miliseconds
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 16, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 15, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:24: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:24: : Trace     [redrun-unk  ]: : Event value: 16, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 9, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 244, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 245, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 244, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 200, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 200 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 20, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 20 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 23, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 24, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 10, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 10 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 23, Event Type: event, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 200, Event Type: sleep, board clock index: 0, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 200 miliseconds
+13:27:25: : Trace     [redrun-unk  ]: : Event value: 1200, Event Type: sleep, board clock index: 1, motherboard index: 0
+13:27:25: : Trace     [redrun-unk  ]: : Sleeping for 1200 miliseconds
+13:27:27: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 18) to Unix server. Packet data: -timeout 3600 -verbose 1 -jobId 5
+13:27:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: 22000 Opening connection to platform profpga_cs ...
+Info      [redrun-22000]: Opening connection to platform profpga_cs ...
+13:27:34: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 65) received from Unix server. Packet data: -platform 2 -jobid 5
+13:27:34: : Trace     [redrun-unk  ]: : Job Info packet received
+13:27:34: : Trace     [redrun-unk  ]: : FPGA SIR base addresses file set to /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/fpga_sir_base_addresses.txt
+13:27:34: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 3
+13:27:34: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:27:34: : Trace     [redrun-unk  ]: : Log directory NOT made @ RedRTSkywalkerPlatform::open
+13:27:34: : Trace     [redrun-unk  ]: : Info: HAL library is giving preference to RPATH
+13:27:34: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:27:34: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:27:34: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:27:34: : Trace     [redrun-unk  ]: : Client starting...
+13:27:34: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:27:34: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:27:34: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:27:37: : Trace     [redrun-unk  ]: : Event sleep time: 10, FB event: 248, Config event: 247
+13:27:37: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:27:37: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:27:37: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:27:37: : Trace     [redrun-unk  ]: : Client starting...
+13:27:37: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:27:37: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:27:37: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:27:39: : Trace     [redrun-unk  ]: : Event sleep time: 10, FB event: 248, Config event: 247
+13:27:39: : Trace     [redrun-unk  ]: : Reg is not enabled in build: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redcomp.out
+13:27:39: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:27:39: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:27:39: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:27:39: : Trace     [redrun-unk  ]: : Client starting...
+13:27:40: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:27:40: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:27:40: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:27:44: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process RedSched closed.
+13:27:44: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 19) received from Unix server. Packet data: 
+13:27:44: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:27:44: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:27:44: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:27:44: : Trace     [redrun-unk  ]: : Client starting...
+13:27:45: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:27:45: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:27:45: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:27:47: : Trace     [redrun-unk  ]: : Global reg feedback: ffffffff for address: 10000000 on FPGA:RA0_MB0_FA1
+13:27:47: : Trace     [redrun-unk  ]: : Maximum Try count is: 0
+13:27:47: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:27:47: : Trace     [redrun-unk  ]: : Scanning HPI hardware ...
+13:27:47: : Trace     [redrun-unk  ]: : No files found in hw server ep info directory: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwendpointinfo/bladeInfo/
+13:27:47: : Trace     [redrun-unk  ]: : ArbitratorInfo file => /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/redarb/arbitratorServerInfo
+13:27:47: : Trace     [redrun-unk  ]: : Client starting...
+13:27:47: : Trace     [redrun-unk  ]: : Arbitrator client started, checking arbitrator state...
+13:27:47: : Trace     [redrun-unk  ]: : Init status query sent, waiting for response from arbitrator...
+13:27:47: : Trace     [redrun-unk  ]: : Arbitrator init status: initialized.
+13:27:50: : Trace     [redrun-unk  ]: : Retrieved 14 expected event ids.
+13:27:52: : Trace     [redrun-unk  ]: : b10hw_close successful
+13:27:53: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x100000
+ clock level  =  0x0
+
+13:27:53: : Trace     [redrun-unk  ]: : External interface FPGAs present: no
+13:27:53: : Trace     [redrun-unk  ]: : Not a dielet flow, skipping aggregator reconfiguration.
+Info      [redrun-20087]: Design now downloads with clocks stopped by default. To start the clocks follow up this command with 'run' or 'run xx'.
+13:27:53: WEB_STAGE:clocks_and_reset
+13:27:53: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:27:53: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:27:53: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:27:53: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:27:53: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:27:53: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:27:56: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:27:59: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:28:00: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:28:00: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2884) 8333444
+13:28:00: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:28:00: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5109) 16666889
+13:28:00: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:28:01: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d798d) 25000333
+13:28:01:  -----------------------------------------------------------------------------------
+13:28:01:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:28:01:  -----------------------------------------------------------------------------------
+13:28:01:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:28:01: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:01: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:28:01: : Trace     [redrun-unk  ]: : Reset global state: 0 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:28:01: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:01: : Trace     [redrun-unk  ]: : Sleep time for getting reset state: 0
+13:28:01: : Trace     [redrun-unk  ]: : Reset global state: 1 received on FPGA RA0_MB0_FA1 at address e0000000 for index 0
+13:28:01: WEB_PROGRAM_COMPLETE clocks=1 RST=De-assert
+13:28:29: WEB_TCL_BEGIN_1c37b21a
+13:28:30: WEB_CLK_RUNNING=1
+13:28:30: WEB_CLK_LIST=clk_core
+13:28:30: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:28:30: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:30: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:28:30: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:30: WEB_RCM_MASTER=500.000000
+13:28:30: WEB_REPORT_CLOCKS_BEGIN
+13:28:30: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:28:31: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:28:36: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:28:38: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:28:38: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2886) 8333446
+13:28:38: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:28:38: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe510b) 16666891
+13:28:38: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:28:38: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d7991) 25000337
+13:28:38:  -----------------------------------------------------------------------------------
+13:28:38:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:28:38:  -----------------------------------------------------------------------------------
+13:28:38:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:28:38: WEB_REPORT_CLOCKS_END
+13:28:38: WEB_REPORT_RCM_BEGIN
+13:28:38: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:38: 
+Group name: red_ratiochronous_group
+13:28:38: RCM master clock frequency: 500.000000
+13:28:38: Ref clock frequency: 20.000000
+13:28:38: RCM group presence in FPGA: 13:28:38: 
+	RA0_MB0_FA113:28:38: 
+Clocks in group: 13:28:38: 
+	clk_core13:28:38: 
+13:28:38: WEB_REPORT_RCM_END
+13:28:38: WEB_TCL_DONE_1c37b21a
+13:28:40: WEB_TCL_BEGIN_42766658
+13:28:40: WEB_CLK_RUNNING=1
+13:28:40: WEB_CLK_LIST=clk_core
+13:28:41: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:28:41: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:41: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:28:41: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:41: WEB_RCM_MASTER=500.000000
+13:28:41: WEB_REPORT_CLOCKS_BEGIN
+13:28:41: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:28:41: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:28:47: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:28:48: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:28:48: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2886) 8333446
+13:28:48: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:28:49: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe510c) 16666892
+13:28:49: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:28:49: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d7992) 25000338
+13:28:49:  -----------------------------------------------------------------------------------
+13:28:49:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:28:49:  -----------------------------------------------------------------------------------
+13:28:49:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:28:49: WEB_REPORT_CLOCKS_END
+13:28:49: WEB_REPORT_RCM_BEGIN
+13:28:49: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:49: 
+Group name: red_ratiochronous_group
+13:28:49: RCM master clock frequency: 500.000000
+13:28:49: Ref clock frequency: 20.000000
+13:28:49: RCM group presence in FPGA: 13:28:49: 
+	RA0_MB0_FA113:28:49: 
+Clocks in group: 13:28:49: 
+	clk_core13:28:49: 
+13:28:49: WEB_REPORT_RCM_END
+13:28:49: WEB_TCL_DONE_42766658
+13:28:51: WEB_TCL_BEGIN_87548bb6
+13:28:51: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:28:51: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:28:51: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:28:51: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:28:52: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Info      [redrun-24267]: Configured period: 40.000000
+			  Divider up: 10
+			  Divider down: 10
+13:28:52: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 122) to Unix server. Packet data: -clock clk_core -up 10 -down 10
+13:28:52: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 122) received from Unix server. Packet data: -clock clk_core -up 10 -down 10
+13:28:52: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:28:52: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:28:53: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:28:53: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:28:53: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:28:53: WEB_CLK_RUNNING=1
+13:28:53: WEB_CLK_LIST=clk_core
+13:28:54: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x8
+ counter down =  0x8
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:28:54: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:54: WEB_CLK_ITEM=clk_core|40.000000|20.000000
+13:28:54: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:28:54: WEB_RCM_MASTER=500.000000
+13:28:54: WEB_REPORT_CLOCKS_BEGIN
+13:28:54: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:28:54: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:29:00: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:29:01: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:29:01: : Trace     [redrun-unk  ]: :     --> sample 0: (0x3f9444) 4166724
+13:29:01: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:29:01: : Trace     [redrun-unk  ]: :     --> sample 1: (0x7f2887) 8333447
+13:29:01: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:29:02: : Trace     [redrun-unk  ]: :     --> sample 2: (0xbebcca) 12500170
+13:29:02:  -----------------------------------------------------------------------------------
+13:29:02:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:29:02:  -----------------------------------------------------------------------------------
+13:29:02:                                 clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+13:29:02: WEB_REPORT_CLOCKS_END
+13:29:02: WEB_REPORT_RCM_BEGIN
+13:29:02: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:02: 
+Group name: red_ratiochronous_group
+13:29:02: RCM master clock frequency: 500.000000
+13:29:02: Ref clock frequency: 20.000000
+13:29:02: RCM group presence in FPGA: 13:29:02: 
+	RA0_MB0_FA113:29:02: 
+Clocks in group: 13:29:02: 
+	clk_core13:29:02: 
+13:29:02: WEB_REPORT_RCM_END
+13:29:02: WEB_TCL_DONE_87548bb6
+13:29:03: WEB_TCL_BEGIN_c6928695
+13:29:03: WEB_CLK_RUNNING=1
+13:29:03: WEB_CLK_LIST=clk_core
+13:29:04: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x8
+ counter down =  0x8
+ counter decr =  0x0
+ clock level  =  0x0
+
+13:29:04: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:04: WEB_CLK_ITEM=clk_core|40.000000|20.000000
+13:29:04: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:04: WEB_RCM_MASTER=500.000000
+13:29:04: WEB_REPORT_CLOCKS_BEGIN
+13:29:04: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:29:04: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:29:07: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:29:10: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:29:11: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:29:12: : Trace     [redrun-unk  ]: :     --> sample 0: (0x3f9444) 4166724
+13:29:12: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:29:12: : Trace     [redrun-unk  ]: :     --> sample 1: (0x7f2887) 8333447
+13:29:12: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:29:12: : Trace     [redrun-unk  ]: :     --> sample 2: (0xbebccb) 12500171
+13:29:12:  -----------------------------------------------------------------------------------
+13:29:12:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:29:12:  -----------------------------------------------------------------------------------
+13:29:12:                                 clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+13:29:12: WEB_REPORT_CLOCKS_END
+13:29:12: WEB_REPORT_RCM_BEGIN
+13:29:12: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:12: 
+Group name: red_ratiochronous_group
+13:29:12: RCM master clock frequency: 500.000000
+13:29:12: Ref clock frequency: 20.000000
+13:29:12: RCM group presence in FPGA: 13:29:12: 
+	RA0_MB0_FA113:29:12: 
+Clocks in group: 13:29:12: 
+	clk_core13:29:12: 
+13:29:12: WEB_REPORT_RCM_END
+13:29:12: WEB_TCL_DONE_c6928695
+13:29:13: WEB_TCL_BEGIN_d2f68de4
+13:29:13: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:29:14: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:29:14: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:29:14: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:29:14: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Info      [redrun-24267]: Configured period: 20.000000
+			  Divider up: 5
+			  Divider down: 5
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 122) to Unix server. Packet data: -clock clk_core -up 5 -down 5
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 122) received from Unix server. Packet data: -clock clk_core -up 5 -down 5
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:29:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:29:16: WEB_CLK_RUNNING=1
+13:29:16: WEB_CLK_LIST=clk_core
+13:29:16: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:29:16: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:16: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:29:16: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:16: WEB_RCM_MASTER=500.000000
+13:29:16: WEB_REPORT_CLOCKS_BEGIN
+13:29:16: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:29:17: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:29:22: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:29:24: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:29:24: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2888) 8333448
+13:29:24: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:29:24: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe510e) 16666894
+13:29:24: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:29:24: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d7995) 25000341
+13:29:24:  -----------------------------------------------------------------------------------
+13:29:24:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:29:24:  -----------------------------------------------------------------------------------
+13:29:24:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:29:24: WEB_REPORT_CLOCKS_END
+13:29:24: WEB_REPORT_RCM_BEGIN
+13:29:24: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:24: 
+Group name: red_ratiochronous_group
+13:29:24: RCM master clock frequency: 500.000000
+13:29:24: Ref clock frequency: 20.000000
+13:29:24: RCM group presence in FPGA: 13:29:24: 
+	RA0_MB0_FA113:29:24: 
+Clocks in group: 13:29:24: 
+	clk_core13:29:24: 
+13:29:24: WEB_REPORT_RCM_END
+13:29:24: WEB_TCL_DONE_d2f68de4
+13:29:25: WEB_TCL_BEGIN_1dc17fdf
+13:29:25: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:29:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:29:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:29:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:29:26: WEB_CLK_RUNNING=0
+13:29:26: WEB_CLK_LIST=clk_core
+13:29:26: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1fffff
+ clock level  =  0x1
+
+13:29:27: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:27: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:29:27: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:27: WEB_RCM_MASTER=500.000000
+13:29:27: WEB_REPORT_CLOCKS_BEGIN
+13:29:27: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:29:27: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:29:33: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:29:34: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:29:34: : Trace     [redrun-unk  ]: :     --> sample 0: (0x0) 0
+13:29:34: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:29:34: : Trace     [redrun-unk  ]: :     --> sample 1: (0x0) 0
+13:29:34: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:29:34: : Trace     [redrun-unk  ]: :     --> sample 2: (0x0) 0
+13:29:35:  -----------------------------------------------------------------------------------
+13:29:35:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:29:35:  -----------------------------------------------------------------------------------
+13:29:35:                                 clk_core             (RCM_CD[0])   runs @     0.00 MHz 
+13:29:35: WEB_REPORT_CLOCKS_END
+13:29:35: WEB_REPORT_RCM_BEGIN
+13:29:35: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:35: 
+Group name: red_ratiochronous_group
+13:29:35: RCM master clock frequency: 500.000000
+13:29:35: Ref clock frequency: 20.000000
+13:29:35: RCM group presence in FPGA: 13:29:35: 
+	RA0_MB0_FA113:29:35: 
+Clocks in group: 13:29:35: 
+	clk_core13:29:35: 
+13:29:35: WEB_REPORT_RCM_END
+13:29:35: WEB_TCL_DONE_1dc17fdf
+13:29:36: WEB_TCL_BEGIN_8acb6dc0
+13:29:36: WEB_CLK_RUNNING=0
+13:29:36: WEB_CLK_LIST=clk_core
+13:29:37: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1fffff
+ clock level  =  0x1
+
+13:29:37: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:37: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:29:37: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:37: WEB_RCM_MASTER=500.000000
+13:29:37: WEB_REPORT_CLOCKS_BEGIN
+13:29:37: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:29:37: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:29:43: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:29:44: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:29:44: : Trace     [redrun-unk  ]: :     --> sample 0: (0x0) 0
+13:29:44: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:29:44: : Trace     [redrun-unk  ]: :     --> sample 1: (0x0) 0
+13:29:44: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:29:44: : Trace     [redrun-unk  ]: :     --> sample 2: (0x0) 0
+13:29:45:  -----------------------------------------------------------------------------------
+13:29:45:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:29:45:  -----------------------------------------------------------------------------------
+13:29:45:                                 clk_core             (RCM_CD[0])   runs @     0.00 MHz 
+13:29:45: WEB_REPORT_CLOCKS_END
+13:29:45: WEB_REPORT_RCM_BEGIN
+13:29:45: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:45: 
+Group name: red_ratiochronous_group
+13:29:45: RCM master clock frequency: 500.000000
+13:29:45: Ref clock frequency: 20.000000
+13:29:45: RCM group presence in FPGA: 13:29:45: 
+	RA0_MB0_FA113:29:45: 
+Clocks in group: 13:29:45: 
+	clk_core13:29:45: 
+13:29:45: WEB_REPORT_RCM_END
+13:29:45: WEB_TCL_DONE_8acb6dc0
+13:29:46: WEB_TCL_BEGIN_597b2ae7
+13:29:46: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:46: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:46: : Trace     [redrun-unk  ]: : Updating Counter 100 for clock clk_core in fpga RA0_MB0_FA1
+13:29:47: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 123) to Unix server. Packet data: -group red_ratiochronous_group -cycles 100
+13:29:47: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 123) received from Unix server. Packet data: -group red_ratiochronous_group -cycles 100
+13:29:47: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 124) received from Unix server. Packet data: 
+13:29:48: WEB_CLK_RUNNING=0
+13:29:48: WEB_CLK_LIST=clk_core
+13:29:48: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1fffff
+ clock level  =  0x1
+
+13:29:48: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:48: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:29:49: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:49: WEB_RCM_MASTER=500.000000
+13:29:49: WEB_REPORT_CLOCKS_BEGIN
+13:29:49: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:29:49: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:29:54: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:29:56: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:29:56: : Trace     [redrun-unk  ]: :     --> sample 0: (0x0) 0
+13:29:56: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:29:56: : Trace     [redrun-unk  ]: :     --> sample 1: (0x0) 0
+13:29:56: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:29:56: : Trace     [redrun-unk  ]: :     --> sample 2: (0x0) 0
+13:29:56:  -----------------------------------------------------------------------------------
+13:29:56:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:29:56:  -----------------------------------------------------------------------------------
+13:29:56:                                 clk_core             (RCM_CD[0])   runs @     0.00 MHz 
+13:29:56: WEB_REPORT_CLOCKS_END
+13:29:56: WEB_REPORT_RCM_BEGIN
+13:29:56: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:56: 
+Group name: red_ratiochronous_group
+13:29:56: RCM master clock frequency: 500.000000
+13:29:56: Ref clock frequency: 20.000000
+13:29:56: RCM group presence in FPGA: 13:29:56: 
+	RA0_MB0_FA113:29:56: 
+Clocks in group: 13:29:56: 
+	clk_core13:29:56: 
+13:29:56: WEB_REPORT_RCM_END
+13:29:56: WEB_TCL_DONE_597b2ae7
+13:29:57: WEB_TCL_BEGIN_2104da00
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 125) to Unix server. Packet data: 
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 125) received from Unix server. Packet data: 
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 124) received from Unix server. Packet data: 
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:29:58: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:29:58: WEB_CLK_RUNNING=1
+13:29:58: WEB_CLK_LIST=clk_core
+13:29:59: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x0
+ clock level  =  0x0
+
+13:29:59: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:59: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:29:59: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:29:59: WEB_RCM_MASTER=500.000000
+13:29:59: WEB_REPORT_CLOCKS_BEGIN
+13:29:59: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:29:59: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:30:05: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:30:07: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:30:07: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2888) 8333448
+13:30:07: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:30:07: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5110) 16666896
+13:30:07: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:30:07: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d7997) 25000343
+13:30:07:  -----------------------------------------------------------------------------------
+13:30:07:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:30:07:  -----------------------------------------------------------------------------------
+13:30:07:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:30:07: WEB_REPORT_CLOCKS_END
+13:30:07: WEB_REPORT_RCM_BEGIN
+13:30:07: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:30:07: 
+Group name: red_ratiochronous_group
+13:30:07: RCM master clock frequency: 500.000000
+13:30:07: Ref clock frequency: 20.000000
+13:30:07: RCM group presence in FPGA: 13:30:07: 
+	RA0_MB0_FA113:30:07: 
+Clocks in group: 13:30:07: 
+	clk_core13:30:07: 
+13:30:07: WEB_REPORT_RCM_END
+13:30:07: WEB_TCL_DONE_2104da00
+13:30:08: WEB_TCL_BEGIN_04c96ae9
+13:30:08: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 87) to Unix server. Packet data: 
+13:30:08: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 90) received from Unix server. Packet data: 
+Error     [redrun-24398]: Feature rcm config_pll is not supported for current platform.
+13:30:08: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 88) to Unix server. Packet data: 
+13:30:08: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 90) received from Unix server. Packet data: 
+13:30:09: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x100002
+ clock level  =  0x0
+
+13:30:09: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 89) to Unix server. Packet data: 
+13:30:10: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:30:10: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:30:10: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 90) received from Unix server. Packet data: 
+13:30:10: WEB_TCL_ERR_04c96ae9:Error in rcm set_master_clock_freq command.
+13:30:17: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:30:48: WEB_TCL_BEGIN_8e413364
+13:30:48: WEB_CLK_RUNNING=1
+13:30:48: WEB_CLK_LIST=clk_core
+13:30:49: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:30:49: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:30:49: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:30:49: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:30:49: WEB_RCM_MASTER=500.000000
+13:30:49: WEB_REPORT_CLOCKS_BEGIN
+13:30:49: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:30:49: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:30:55: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:30:57: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:30:57: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2889) 8333449
+13:30:57: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:30:57: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5111) 16666897
+13:30:57: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:30:57: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d7999) 25000345
+13:30:57:  -----------------------------------------------------------------------------------
+13:30:57:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:30:57:  -----------------------------------------------------------------------------------
+13:30:57:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:30:57: WEB_REPORT_CLOCKS_END
+13:30:57: WEB_REPORT_RCM_BEGIN
+13:30:57: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:30:57: 
+Group name: red_ratiochronous_group
+13:30:57: RCM master clock frequency: 500.000000
+13:30:57: Ref clock frequency: 20.000000
+13:30:57: RCM group presence in FPGA: 13:30:57: 
+	RA0_MB0_FA113:30:57: 
+Clocks in group: 13:30:57: 
+	clk_core13:30:57: 
+13:30:57: WEB_REPORT_RCM_END
+13:30:57: WEB_TCL_DONE_8e413364
+13:30:58: WEB_TCL_BEGIN_32965fba
+13:30:58: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:30:59: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:30:59: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:30:59: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:30:59: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Info      [redrun-24267]: Configured period: 100.000000
+			  Divider up: 25
+			  Divider down: 25
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 122) to Unix server. Packet data: -clock clk_core -up 25 -down 25
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 122) received from Unix server. Packet data: -clock clk_core -up 25 -down 25
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:31:00: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:01: WEB_CLK_RUNNING=1
+13:31:01: WEB_CLK_LIST=clk_core
+13:31:01: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x17
+ counter down =  0x17
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:31:01: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:01: WEB_CLK_ITEM=clk_core|100.000000|20.000000
+13:31:01: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:01: WEB_RCM_MASTER=500.000000
+13:31:01: WEB_REPORT_CLOCKS_BEGIN
+13:31:01: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:31:02: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:31:07: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:31:09: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:31:09: : Trace     [redrun-unk  ]: :     --> sample 0: (0x196e82) 1666690
+13:31:09: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:31:09: : Trace     [redrun-unk  ]: :     --> sample 1: (0x32dd03) 3333379
+13:31:09: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:31:09: : Trace     [redrun-unk  ]: :     --> sample 2: (0x4c4b85) 5000069
+13:31:09:  -----------------------------------------------------------------------------------
+13:31:09:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:31:09:  -----------------------------------------------------------------------------------
+13:31:09:                                 clk_core             (RCM_CD[0])   runs @    10.00 MHz 
+13:31:09: WEB_REPORT_CLOCKS_END
+13:31:09: WEB_REPORT_RCM_BEGIN
+13:31:09: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:09: 
+Group name: red_ratiochronous_group
+13:31:09: RCM master clock frequency: 500.000000
+13:31:09: Ref clock frequency: 20.000000
+13:31:09: RCM group presence in FPGA: 13:31:09: 
+	RA0_MB0_FA113:31:09: 
+Clocks in group: 13:31:09: 
+	clk_core13:31:09: 
+13:31:09: WEB_REPORT_RCM_END
+13:31:09: WEB_TCL_DONE_32965fba
+13:31:10: WEB_TCL_BEGIN_d3645469
+13:31:11: WEB_CLK_RUNNING=1
+13:31:11: WEB_CLK_LIST=clk_core
+13:31:11: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x17
+ counter down =  0x17
+ counter decr =  0x0
+ clock level  =  0x0
+
+13:31:11: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:11: WEB_CLK_ITEM=clk_core|100.000000|20.000000
+13:31:11: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:11: WEB_RCM_MASTER=500.000000
+13:31:11: WEB_REPORT_CLOCKS_BEGIN
+13:31:11: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:31:12: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:31:17: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:31:19: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:31:19: : Trace     [redrun-unk  ]: :     --> sample 0: (0x196e82) 1666690
+13:31:19: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:31:19: : Trace     [redrun-unk  ]: :     --> sample 1: (0x32dd04) 3333380
+13:31:19: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:31:19: : Trace     [redrun-unk  ]: :     --> sample 2: (0x4c4b86) 5000070
+13:31:19:  -----------------------------------------------------------------------------------
+13:31:19:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:31:19:  -----------------------------------------------------------------------------------
+13:31:19:                                 clk_core             (RCM_CD[0])   runs @    10.00 MHz 
+13:31:19: WEB_REPORT_CLOCKS_END
+13:31:19: WEB_REPORT_RCM_BEGIN
+13:31:19: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:19: 
+Group name: red_ratiochronous_group
+13:31:19: RCM master clock frequency: 500.000000
+13:31:19: Ref clock frequency: 20.000000
+13:31:19: RCM group presence in FPGA: 13:31:19: 
+	RA0_MB0_FA113:31:19: 
+Clocks in group: 13:31:19: 
+	clk_core13:31:19: 
+13:31:19: WEB_REPORT_RCM_END
+13:31:19: WEB_TCL_DONE_d3645469
+13:31:20: WEB_TCL_BEGIN_848cd3ed
+13:31:20: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:31:21: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:31:21: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:31:21: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:21: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Info      [redrun-24267]: Configured period: 40.000000
+			  Divider up: 10
+			  Divider down: 10
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 122) to Unix server. Packet data: -clock clk_core -up 10 -down 10
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 122) received from Unix server. Packet data: -clock clk_core -up 10 -down 10
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:31:22: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:23: WEB_CLK_RUNNING=1
+13:31:23: WEB_CLK_LIST=clk_core
+13:31:23: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x8
+ counter down =  0x8
+ counter decr =  0x5
+ clock level  =  0x0
+
+13:31:23: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:23: WEB_CLK_ITEM=clk_core|40.000000|20.000000
+13:31:23: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:23: WEB_RCM_MASTER=500.000000
+13:31:23: WEB_REPORT_CLOCKS_BEGIN
+13:31:23: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:31:24: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:31:27: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:31:29: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:31:31: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:31:31: : Trace     [redrun-unk  ]: :     --> sample 0: (0x3f9445) 4166725
+13:31:31: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:31:31: : Trace     [redrun-unk  ]: :     --> sample 1: (0x7f2889) 8333449
+13:31:31: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:31:31: : Trace     [redrun-unk  ]: :     --> sample 2: (0xbebccd) 12500173
+13:31:31:  -----------------------------------------------------------------------------------
+13:31:31:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:31:31:  -----------------------------------------------------------------------------------
+13:31:31:                                 clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+13:31:31: WEB_REPORT_CLOCKS_END
+13:31:31: WEB_REPORT_RCM_BEGIN
+13:31:31: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:31: 
+Group name: red_ratiochronous_group
+13:31:31: RCM master clock frequency: 500.000000
+13:31:31: Ref clock frequency: 20.000000
+13:31:31: RCM group presence in FPGA: 13:31:31: 
+	RA0_MB0_FA113:31:31: 
+Clocks in group: 13:31:31: 
+	clk_core13:31:31: 
+13:31:31: WEB_REPORT_RCM_END
+13:31:31: WEB_TCL_DONE_848cd3ed
+13:31:33: WEB_TCL_BEGIN_8e0b077d
+13:31:33: WEB_CLK_RUNNING=1
+13:31:33: WEB_CLK_LIST=clk_core
+13:31:34: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x8
+ counter down =  0x8
+ counter decr =  0x5
+ clock level  =  0x1
+
+13:31:34: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:34: WEB_CLK_ITEM=clk_core|40.000000|20.000000
+13:31:34: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:34: WEB_RCM_MASTER=500.000000
+13:31:34: WEB_REPORT_CLOCKS_BEGIN
+13:31:34: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:31:34: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:31:40: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:31:41: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:31:41: : Trace     [redrun-unk  ]: :     --> sample 0: (0x3f9445) 4166725
+13:31:41: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:31:41: : Trace     [redrun-unk  ]: :     --> sample 1: (0x7f2889) 8333449
+13:31:41: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:31:41: : Trace     [redrun-unk  ]: :     --> sample 2: (0xbebcce) 12500174
+13:31:42:  -----------------------------------------------------------------------------------
+13:31:42:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:31:42:  -----------------------------------------------------------------------------------
+13:31:42:                                 clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+13:31:42: WEB_REPORT_CLOCKS_END
+13:31:42: WEB_REPORT_RCM_BEGIN
+13:31:42: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:31:42: 
+Group name: red_ratiochronous_group
+13:31:42: RCM master clock frequency: 500.000000
+13:31:42: Ref clock frequency: 20.000000
+13:31:42: RCM group presence in FPGA: 13:31:42: 
+	RA0_MB0_FA113:31:42: 
+Clocks in group: 13:31:42: 
+	clk_core13:31:42: 
+13:31:42: WEB_REPORT_RCM_END
+13:31:42: WEB_TCL_DONE_8e0b077d
+13:31:43: WEB_TCL_BEGIN_173975d2
+13:31:44: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:31:44: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:31:44: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:31:44: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:44: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Error     [redrun-24370](suppressible): The requested period, 16.00000, cannot be configured into clock "clk_core", as it is less than the one achieved during compilation (20.00000). Please provide a higher value or use the force flag.
+13:31:44: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:31:45: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:31:45: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:31:45: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:31:45: WEB_TCL_ERR_173975d2:Failed to set clock period
+13:32:14: WEB_TCL_BEGIN_294abe33
+13:32:14: WEB_CLK_RUNNING=1
+13:32:14: WEB_CLK_LIST=clk_core
+13:32:15: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x8
+ counter down =  0x8
+ counter decr =  0x5
+ clock level  =  0x1
+
+13:32:15: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:15: WEB_CLK_ITEM=clk_core|40.000000|20.000000
+13:32:15: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:15: WEB_RCM_MASTER=500.000000
+13:32:15: WEB_REPORT_CLOCKS_BEGIN
+13:32:15: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:32:15: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:32:21: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:32:23: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:32:23: : Trace     [redrun-unk  ]: :     --> sample 0: (0x3f9445) 4166725
+13:32:23: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:32:23: : Trace     [redrun-unk  ]: :     --> sample 1: (0x7f2889) 8333449
+13:32:23: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:32:23: : Trace     [redrun-unk  ]: :     --> sample 2: (0xbebccd) 12500173
+13:32:23:  -----------------------------------------------------------------------------------
+13:32:23:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:32:23:  -----------------------------------------------------------------------------------
+13:32:23:                                 clk_core             (RCM_CD[0])   runs @    25.00 MHz 
+13:32:23: WEB_REPORT_CLOCKS_END
+13:32:23: WEB_REPORT_RCM_BEGIN
+13:32:23: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:23: 
+Group name: red_ratiochronous_group
+13:32:23: RCM master clock frequency: 500.000000
+13:32:23: Ref clock frequency: 20.000000
+13:32:23: RCM group presence in FPGA: 13:32:23: 
+	RA0_MB0_FA113:32:23: 
+Clocks in group: 13:32:23: 
+	clk_core13:32:23: 
+13:32:23: WEB_REPORT_RCM_END
+13:32:23: WEB_TCL_DONE_294abe33
+13:32:24: WEB_TCL_BEGIN_6c0a3dc0
+13:32:25: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:32:25: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:32:25: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:32:25: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:32:25: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Info      [redrun-24267]: Configured period: 16.000000
+			  Divider up: 4
+			  Divider down: 4
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 122) to Unix server. Packet data: -clock clk_core -up 4 -down 4
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 122) received from Unix server. Packet data: -clock clk_core -up 4 -down 4
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:32:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:32:27: WEB_CLK_RUNNING=1
+13:32:27: WEB_CLK_LIST=clk_core
+13:32:27: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x2
+ counter down =  0x2
+ counter decr =  0x0
+ clock level  =  0x1
+
+13:32:27: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:27: WEB_CLK_ITEM=clk_core|16.000000|20.000000
+13:32:28: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:28: WEB_RCM_MASTER=500.000000
+13:32:28: WEB_REPORT_CLOCKS_BEGIN
+13:32:28: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:32:28: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:32:33: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:32:35: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:32:35: : Trace     [redrun-unk  ]: :     --> sample 0: (0x9ef2ab) 10416811
+13:32:35: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:32:35: : Trace     [redrun-unk  ]: :     --> sample 1: (0x13de556) 20833622
+13:32:35: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:32:35: : Trace     [redrun-unk  ]: :     --> sample 2: (0x1dcd801) 31250433
+13:32:35:  -----------------------------------------------------------------------------------
+13:32:35:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:32:35:  -----------------------------------------------------------------------------------
+13:32:35:                                 clk_core             (RCM_CD[0])   runs @    62.50 MHz 
+13:32:35: WEB_REPORT_CLOCKS_END
+13:32:35: WEB_REPORT_RCM_BEGIN
+13:32:35: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:35: 
+Group name: red_ratiochronous_group
+13:32:35: RCM master clock frequency: 500.000000
+13:32:35: Ref clock frequency: 20.000000
+13:32:35: RCM group presence in FPGA: 13:32:35: 
+	RA0_MB0_FA113:32:35: 
+Clocks in group: 13:32:35: 
+	clk_core13:32:35: 
+13:32:35: WEB_REPORT_RCM_END
+13:32:35: WEB_TCL_DONE_6c0a3dc0
+13:32:36: WEB_TCL_BEGIN_b830e57b
+13:32:37: WEB_CLK_RUNNING=1
+13:32:37: WEB_CLK_LIST=clk_core
+13:32:37: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x2
+ counter down =  0x2
+ counter decr =  0x1fffff
+ clock level  =  0x0
+
+13:32:37: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:37: WEB_CLK_ITEM=clk_core|16.000000|20.000000
+13:32:37: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:32:37: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:37: WEB_RCM_MASTER=500.000000
+13:32:37: WEB_REPORT_CLOCKS_BEGIN
+13:32:38: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:32:38: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:32:43: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:32:45: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:32:45: : Trace     [redrun-unk  ]: :     --> sample 0: (0x9ef2ab) 10416811
+13:32:45: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:32:45: : Trace     [redrun-unk  ]: :     --> sample 1: (0x13de557) 20833623
+13:32:45: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:32:45: : Trace     [redrun-unk  ]: :     --> sample 2: (0x1dcd802) 31250434
+13:32:45:  -----------------------------------------------------------------------------------
+13:32:45:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:32:45:  -----------------------------------------------------------------------------------
+13:32:45:                                 clk_core             (RCM_CD[0])   runs @    62.50 MHz 
+13:32:45: WEB_REPORT_CLOCKS_END
+13:32:45: WEB_REPORT_RCM_BEGIN
+13:32:45: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:45: 
+Group name: red_ratiochronous_group
+13:32:45: RCM master clock frequency: 500.000000
+13:32:45: Ref clock frequency: 20.000000
+13:32:45: RCM group presence in FPGA: 13:32:45: 
+	RA0_MB0_FA113:32:45: 
+Clocks in group: 13:32:45: 
+	clk_core13:32:45: 
+13:32:45: WEB_REPORT_RCM_END
+13:32:45: WEB_TCL_DONE_b830e57b
+13:32:46: WEB_TCL_BEGIN_76ac8ef0
+13:32:47: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 29) to Unix server. Packet data: 
+13:32:47: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 5
+13:32:47: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:32:47: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:32:48: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+Info      [redrun-24267]: Configured period: 20.000000
+			  Divider up: 5
+			  Divider down: 5
+13:32:48: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 122) to Unix server. Packet data: -clock clk_core -up 5 -down 5
+13:32:48: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 122) received from Unix server. Packet data: -clock clk_core -up 5 -down 5
+13:32:48: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:32:48: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 34) to Unix server. Packet data: 
+13:32:49: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 44) received from Unix server. Packet data: 6
+13:32:49: : Trace     [redrun-unk  ]: : Unix Client: Sending packet(ID: 45) to Unix server. Packet data: 
+13:32:49: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 36) received from Unix server. Packet data: 
+13:32:49: WEB_CLK_RUNNING=1
+13:32:49: WEB_CLK_LIST=clk_core
+13:32:50: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1
+ clock level  =  0x1
+
+13:32:50: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:50: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:32:50: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:50: WEB_RCM_MASTER=500.000000
+13:32:50: WEB_REPORT_CLOCKS_BEGIN
+13:32:50: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:32:50: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:32:55: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:32:57: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:32:57: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2889) 8333449
+13:32:57: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:32:57: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5112) 16666898
+13:32:57: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:32:57: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d799b) 25000347
+13:32:57:  -----------------------------------------------------------------------------------
+13:32:57:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:32:57:  -----------------------------------------------------------------------------------
+13:32:57:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:32:57: WEB_REPORT_CLOCKS_END
+13:32:57: WEB_REPORT_RCM_BEGIN
+13:32:58: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:32:58: 
+Group name: red_ratiochronous_group
+13:32:58: RCM master clock frequency: 500.000000
+13:32:58: Ref clock frequency: 20.000000
+13:32:58: RCM group presence in FPGA: 13:32:58: 
+	RA0_MB0_FA113:32:58: 
+Clocks in group: 13:32:58: 
+	clk_core13:32:58: 
+13:32:58: WEB_REPORT_RCM_END
+13:32:58: WEB_TCL_DONE_76ac8ef0
+13:33:48: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:34:58: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:36:08: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:37:18: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:38:29: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:39:39: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:40:49: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:41:59: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:42:20: WEB_TCL_BEGIN_5b637a06
+13:42:21: WEB_CLK_RUNNING=1
+13:42:21: WEB_CLK_LIST=clk_core
+13:42:21: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1
+ clock level  =  0x1
+
+13:42:21: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:42:21: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:42:21: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:42:21: WEB_RCM_MASTER=500.000000
+13:42:21: WEB_REPORT_CLOCKS_BEGIN
+13:42:21: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:42:22: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:42:27: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:42:29: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:42:29: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2889) 8333449
+13:42:29: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:42:29: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5112) 16666898
+13:42:29: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:42:29: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d799b) 25000347
+13:42:29:  -----------------------------------------------------------------------------------
+13:42:29:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:42:29:  -----------------------------------------------------------------------------------
+13:42:29:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:42:29: WEB_REPORT_CLOCKS_END
+13:42:29: WEB_REPORT_RCM_BEGIN
+13:42:29: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:42:29: 
+Group name: red_ratiochronous_group
+13:42:29: RCM master clock frequency: 500.000000
+13:42:29: Ref clock frequency: 20.000000
+13:42:29: RCM group presence in FPGA: 13:42:29: 
+	RA0_MB0_FA113:42:29: 
+Clocks in group: 13:42:29: 
+	clk_core13:42:29: 
+13:42:29: WEB_REPORT_RCM_END
+13:42:29: WEB_TCL_DONE_5b637a06
+13:43:10: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:44:20: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:44:21: WEB_TCL_BEGIN_757f0a80
+13:44:21: WEB_CLK_RUNNING=1
+13:44:21: WEB_CLK_LIST=clk_core
+13:44:21: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1
+ clock level  =  0x1
+
+13:44:22: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:44:22: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:44:22: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:44:22: WEB_RCM_MASTER=500.000000
+13:44:22: WEB_REPORT_CLOCKS_BEGIN
+13:44:22: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:44:22: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:44:27: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:44:29: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:44:29: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f288a) 8333450
+13:44:29: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:44:29: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5112) 16666898
+13:44:29: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:44:29: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d799b) 25000347
+13:44:29:  -----------------------------------------------------------------------------------
+13:44:29:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:44:29:  -----------------------------------------------------------------------------------
+13:44:29:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:44:29: WEB_REPORT_CLOCKS_END
+13:44:29: WEB_REPORT_RCM_BEGIN
+13:44:30: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:44:30: 
+Group name: red_ratiochronous_group
+13:44:30: RCM master clock frequency: 500.000000
+13:44:30: Ref clock frequency: 20.000000
+13:44:30: RCM group presence in FPGA: 13:44:30: 
+	RA0_MB0_FA113:44:30: 
+Clocks in group: 13:44:30: 
+	clk_core13:44:30: 
+13:44:30: WEB_REPORT_RCM_END
+13:44:30: WEB_TCL_DONE_757f0a80
+13:45:30: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:45:52: WEB_TCL_BEGIN_14f216e7
+13:45:53: WEB_CLK_RUNNING=1
+13:45:53: WEB_CLK_LIST=clk_core
+13:45:53: : Trace     [redrun-unk  ]: : Clock clk_core
+ counter up   =  0x3
+ counter down =  0x3
+ counter decr =  0x1
+ clock level  =  0x1
+
+13:45:53: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:45:53: WEB_CLK_ITEM=clk_core|20.000000|20.000000
+13:45:53: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:45:53: WEB_RCM_MASTER=500.000000
+13:45:53: WEB_REPORT_CLOCKS_BEGIN
+13:45:53: : Trace     [redrun-unk  ]: : 
+Calibration started for RA0_MB0_FA1 ...
+13:45:54: : Trace     [redrun-unk  ]: : Wait for calibration end for RA0_MB0_FA1 ...
+13:45:59: : Trace     [redrun-unk  ]: : 
+Calibration done for RA0_MB0_FA1, attempt 5
+13:46:01: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 0: (0x30000000) 805306368
+
+
+13:46:01: : Trace     [redrun-unk  ]: :     --> sample 0: (0x7f2889) 8333449
+13:46:01: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 1: (0x40000000) 1073741824
+
+
+13:46:01: : Trace     [redrun-unk  ]: :     --> sample 1: (0xfe5112) 16666898
+13:46:01: : Trace     [redrun-unk  ]: : 
+
+    --> ADDRESS FOR SAMPLE 2: (0x50000000) 1342177280
+
+
+13:46:01: : Trace     [redrun-unk  ]: :     --> sample 2: (0x17d799b) 25000347
+13:46:01:  -----------------------------------------------------------------------------------
+13:46:01:  Number of clocks in FPGA RA0_MB0_FA1: 1
+13:46:01:  -----------------------------------------------------------------------------------
+13:46:01:                                 clk_core             (RCM_CD[0])   runs @    50.00 MHz 
+13:46:01: WEB_REPORT_CLOCKS_END
+13:46:01: WEB_REPORT_RCM_BEGIN
+13:46:01: : Trace     [redrun-unk  ]: : Master clock period parameters: refclock frequency 500.000000, multiplier coefficient 200, divider 8
+13:46:01: 
+Group name: red_ratiochronous_group
+13:46:01: RCM master clock frequency: 500.000000
+13:46:01: Ref clock frequency: 20.000000
+13:46:01: RCM group presence in FPGA: 13:46:01: 
+	RA0_MB0_FA113:46:01: 
+Clocks in group: 13:46:01: 
+	clk_core13:46:01: 
+13:46:01: WEB_REPORT_RCM_END
+13:46:01: WEB_TCL_DONE_14f216e7
+13:46:40: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:47:51: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:49:01: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:50:11: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:51:21: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:52:32: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:53:42: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:54:52: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:56:02: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:57:13: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:58:23: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+13:59:33: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:00:43: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:01:53: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:03:04: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:04:14: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:05:24: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:06:34: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:07:45: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:08:55: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:10:05: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:11:15: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:12:26: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:13:36: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:14:46: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:15:56: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:16:26: WEB_TCL_BEGIN_29473269
+14:17:07: : Trace     [redrun-unk  ]: : Unix Client: Packet(ID: 48) received from Unix server. Packet data: Process redreserve_ping closed.
+14:17:57: : Trace     [redrun-unk  ]: : Posix: Inside RedRT Signal handler. Signal Received : 15
+
+Error     [redrun-22114]: Signal SIGTERM(Program Terminated) received.
+Warning   [redrun-22030]: Interrupt received. Waiting for the current operation to finish before starting cleanup.

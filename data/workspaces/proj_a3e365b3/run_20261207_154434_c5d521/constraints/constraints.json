@@ -1,0 +1,76 @@
+{
+  "top_module": "soc2_top",
+  "config": {
+    "hardware_profile": {
+      "phd_path": "/home/rvsilicon.cn/yang.su/fpga_center/vp1902_flow_bundle_20261203/hardware.phd",
+      "fpga_slot": "RA0_MB0_FA1",
+      "board_tcl": ""
+    },
+    "clocks": [
+      {
+        "name": "clk_core",
+        "port": "clk_core",
+        "freq_mhz": 50.0,
+        "preserve_period": true,
+        "async_group": "grp_clk_core",
+        "is_generated": false,
+        "source_port": "",
+        "divide_by": 1
+      },
+      {
+        "name": "clk_io",
+        "port": "clk_io",
+        "freq_mhz": 50.0,
+        "preserve_period": true,
+        "async_group": "grp_clk_io",
+        "is_generated": false,
+        "source_port": "",
+        "divide_by": 1
+      }
+    ],
+    "resets": [
+      {
+        "name": "RST",
+        "port": "rst_n",
+        "clock": "clk_core",
+        "active": "low"
+      }
+    ],
+    "pin_assignments": [
+      {
+        "port": "uart_tx0",
+        "mode": "phd_protocol",
+        "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_txd",
+        "package_pin": "",
+        "iostandard": "LVCMOS12",
+        "pullup": false,
+        "notes": ""
+      }
+    ],
+    "io_delays": [],
+    "extra_rdc_lines": [],
+    "extra_xdc_lines": [],
+    "external_files": {
+      "rdc_files": [],
+      "xdc_files": [],
+      "pre_link_tcl": [],
+      "post_link_tcl": []
+    }
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "coverage": {
+      "total_top_ports": 38,
+      "total_top_bits": 228,
+      "clock_count": 2,
+      "reset_count": 1,
+      "assigned_ports": 1,
+      "disconnected_ports": 0,
+      "unassigned_ports": 37
+    }
+  },
+  "rdc_file": "constraints/soc2_top.rdc",
+  "xdc_file": "constraints/soc2_top_backend.xdc"
+}

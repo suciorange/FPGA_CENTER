@@ -1,0 +1,8 @@
+Info [2026-12-08_11:14:14] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111401_job_5f7f6ad187/redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:14:14] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111401_job_5f7f6ad187/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:14:14] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_11:14:14] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_11:14:15] [profpgacs]:All boards connected successfully.
+Info [2026-12-08_11:14:15] [profpgacs]:Checking System compatibility
+Error [2026-12-08_11:14:15] [profpgacs]:rack_0.motherboard_0 MB-CS-6M-R1 Siemens not found during hardware scan
+Error [2026-12-08_11:14:15] [profpgacs]:System compatibility check failed: Motherboard object is incomplete. (EInvalidMotherboard)

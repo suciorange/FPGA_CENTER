@@ -1,0 +1,13 @@
+@include "profpga_cs_project.cfg"
+
+builder_settings : 
+{
+  version = "1.0";
+};
+project_settings : 
+{
+  checksum = 1621875150;
+};
+builder_system_configuration : 
+{
+};

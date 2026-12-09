@@ -1,0 +1,6 @@
+/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/partitioner/bin/redlauncher -commandfile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwserver/RA0_MB0_0.rpt/RA0_MB0/RA0_MB0 -log /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/reports/RA0_MB0.log -chdir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88
+
+
+Executing Command:
+/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/partitioner/bin/redlauncher -commandfile /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/outputs/hwserver/RA0_MB0_0.rpt/RA0_MB0/RA0_MB0 -log /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88/redrt.out/redsm/reports/RA0_MB0.log -chdir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_132624_job_2895aa1e88
+Task: exited with code: 0

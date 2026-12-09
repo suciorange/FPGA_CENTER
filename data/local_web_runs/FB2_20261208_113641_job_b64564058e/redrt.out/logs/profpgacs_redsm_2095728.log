@@ -1,0 +1,17 @@
+Info [2026-12-08_11:36:55] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redcomp.out/outputs/alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:36:55] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:36:55] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_11:36:55] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_11:36:56] [profpgacs]:All boards connected successfully.
+Info [2026-12-08_11:36:56] [profpgacs]:Checking System compatibility
+Info [2026-12-08_11:38:49] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+Info [2026-12-08_11:38:49] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:38:49] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_11:38:49] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_11:38:50] [profpgacs]:All boards connected successfully.
+Warning [2026-12-08_11:38:50] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+Warning [2026-12-08_11:38:50] [profpgacs]:Please consider a firmware update to '2026.2'.
+Info [2026-12-08_11:38:50] [profpgacs]:Checking System compatibility
+Info [2026-12-08_11:38:50] [profpgacs]:Checking resource usability
+Info [2026-12-08_11:38:51] [profpgacs]:Checking mandatory reservation
+Info [2026-12-08_11:38:51] [profpgacs]:Resource usability check succeed

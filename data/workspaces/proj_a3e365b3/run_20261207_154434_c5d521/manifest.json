@@ -1,0 +1,1061 @@
+{
+  "run_id": "run_20261207_154434_c5d521",
+  "created_at": "2026-12-07T15:44:35+08:00",
+  "project_root": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2",
+  "source_filelist": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/filelist/rtl.f",
+  "top_module": "soc2_top",
+  "config": {
+    "dummy": [
+      "soc2_top.u_compute.u_core",
+      "soc2_top.u_compute.gen_dma[0].u_chan",
+      "soc2_top.u_compute.gen_dma[1].u_chan"
+    ],
+    "keep": [],
+    "conflict_policy": "reject",
+    "tie_off_rules": []
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "effective_dummy": [
+      "soc2_top.u_compute.u_core",
+      "soc2_top.u_compute.gen_dma[0].u_chan",
+      "soc2_top.u_compute.gen_dma[1].u_chan"
+    ],
+    "explicit_keep": []
+  },
+  "rtl_f": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/rtl.f",
+  "generated_files": [
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/rtl_gen/dummy/core_tile__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/rtl_gen/dummy/dma_chan__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/rtl_gen/modified/compute_subsys__fpga_v1.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/rtl_gen/modified/soc2_top.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/constraints/soc2_top.rdc",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/constraints/soc2_top_backend.xdc",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/constraints/constraints.json"
+  ],
+  "instance_mapping": {
+    "soc2_top.u_compute.u_core": {
+      "action": "dummy",
+      "original_module": "core_tile",
+      "effective_module": "core_tile__fpga_dummy",
+      "tie_off_fingerprint": "ac2815d5"
+    },
+    "soc2_top.u_compute.gen_dma[0].u_chan": {
+      "action": "dummy",
+      "original_module": "dma_chan",
+      "effective_module": "dma_chan__fpga_dummy",
+      "tie_off_fingerprint": "6f5cfdae"
+    },
+    "soc2_top.u_compute.gen_dma[1].u_chan": {
+      "action": "dummy",
+      "original_module": "dma_chan",
+      "effective_module": "dma_chan__fpga_dummy",
+      "tie_off_fingerprint": "6f5cfdae"
+    },
+    "soc2_top.u_compute": {
+      "action": "keep_specialized",
+      "original_module": "compute_subsys",
+      "effective_module": "compute_subsys__fpga_v1"
+    },
+    "soc2_top.u_memory.u_sram": {
+      "action": "keep",
+      "original_module": "sram_bank",
+      "effective_module": "sram_bank"
+    },
+    "soc2_top.u_memory": {
+      "action": "keep",
+      "original_module": "memory_subsys",
+      "effective_module": "memory_subsys"
+    },
+    "soc2_top.u_periph.u_uart0": {
+      "action": "keep",
+      "original_module": "uart_port",
+      "effective_module": "uart_port"
+    },
+    "soc2_top.u_periph.u_uart1": {
+      "action": "keep",
+      "original_module": "uart_port",
+      "effective_module": "uart_port"
+    },
+    "soc2_top.u_periph.u_usb": {
+      "action": "keep",
+      "original_module": "usb_link",
+      "effective_module": "usb_link"
+    },
+    "soc2_top.u_periph": {
+      "action": "keep",
+      "original_module": "periph_subsys",
+      "effective_module": "periph_subsys"
+    },
+    "soc2_top.u_network.u_mac": {
+      "action": "keep",
+      "original_module": "packet_mac",
+      "effective_module": "packet_mac"
+    },
+    "soc2_top.u_network.u_pcs": {
+      "action": "keep",
+      "original_module": "pcs_stub",
+      "effective_module": "pcs_stub"
+    },
+    "soc2_top.u_network": {
+      "action": "keep",
+      "original_module": "network_subsys",
+      "effective_module": "network_subsys"
+    },
+    "soc2_top.u_highspeed.u_pcie": {
+      "action": "keep",
+      "original_module": "pcie_ctrl",
+      "effective_module": "pcie_ctrl"
+    },
+    "soc2_top.u_highspeed": {
+      "action": "keep",
+      "original_module": "highspeed_subsys",
+      "effective_module": "highspeed_subsys"
+    },
+    "soc2_top.u_diag": {
+      "action": "keep",
+      "original_module": "diag_monitor",
+      "effective_module": "diag_monitor"
+    },
+    "soc2_top": {
+      "action": "top_specialized",
+      "original_module": "soc2_top",
+      "effective_module": "soc2_top"
+    }
+  },
+  "module_summary": {
+    "counts": {
+      "total": 17,
+      "kept": 8,
+      "dummied": 3,
+      "specialized": 2,
+      "subsumed": 0
+    },
+    "unique_modules": [
+      "compute_subsys",
+      "core_tile",
+      "diag_monitor",
+      "dma_chan",
+      "highspeed_subsys",
+      "memory_subsys",
+      "network_subsys",
+      "packet_mac",
+      "pcie_ctrl",
+      "pcs_stub",
+      "periph_subsys",
+      "soc2_top",
+      "sram_bank",
+      "uart_port",
+      "usb_link"
+    ],
+    "top_ports": [
+      {
+        "name": "clk_core",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "clk_io",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "rst_n",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "cpu_pc",
+        "direction": "Out",
+        "type_str": "logic[15:0]",
+        "width_bits": 16,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "dma_en",
+        "direction": "In",
+        "type_str": "logic[1:0]",
+        "width_bits": 2,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "dma_addr0",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "dma_addr1",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_cpu",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_dma0",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_dma1",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_wr",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_addr",
+        "direction": "In",
+        "type_str": "logic[2:0]",
+        "width_bits": 3,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_wdata",
+        "direction": "In",
+        "type_str": "logic[15:0]",
+        "width_bits": 16,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sram_rdata",
+        "direction": "Out",
+        "type_str": "logic[15:0]",
+        "width_bits": 16,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_sram",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_rx0",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_rx1",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_tx0",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "uart_tx1",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "usb_in",
+        "direction": "In",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "usb_out",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_uart0",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_uart1",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_usb",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "net_in",
+        "direction": "In",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "net_valid_in",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "mac_data",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "mac_valid",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "pcs_data",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "pcs_valid",
+        "direction": "Out",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_mac",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_pcs",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "link_enable",
+        "direction": "In",
+        "type_str": "logic",
+        "width_bits": 1,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "ltssm_state",
+        "direction": "Out",
+        "type_str": "logic[2:0]",
+        "width_bits": 3,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_pcie",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "diag_in",
+        "direction": "In",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "diag_out",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      },
+      {
+        "name": "sig_diag",
+        "direction": "Out",
+        "type_str": "logic[7:0]",
+        "width_bits": 8,
+        "is_interface": false,
+        "is_ref": false
+      }
+    ],
+    "instances": [
+      {
+        "path": "soc2_top.u_compute.u_core",
+        "instance_name": "u_core",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "dummy",
+        "original_module": "core_tile",
+        "effective_module": "core_tile__fpga_dummy",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": "ac2815d5",
+        "parameters": [],
+        "port_count": 4,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/core_tile.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_compute.gen_dma[0].u_chan",
+        "instance_name": "u_chan",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "dummy",
+        "original_module": "dma_chan",
+        "effective_module": "dma_chan__fpga_dummy",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": "6f5cfdae",
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd0",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "STEP",
+            "value": "8'd1",
+            "type_str": "logic[7:0]"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/dma_chan.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_compute.gen_dma[1].u_chan",
+        "instance_name": "u_chan",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "dummy",
+        "original_module": "dma_chan",
+        "effective_module": "dma_chan__fpga_dummy",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": "6f5cfdae",
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd1",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "STEP",
+            "value": "8'd2",
+            "type_str": "logic[7:0]"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/dma_chan.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_compute",
+        "instance_name": "u_compute",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep_specialized",
+        "original_module": "compute_subsys",
+        "effective_module": "compute_subsys__fpga_v1",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 9,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/compute/compute_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_memory.u_sram",
+        "instance_name": "u_sram",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "sram_bank",
+        "effective_module": "sram_bank",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/memory/sram_bank.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_memory",
+        "instance_name": "u_memory",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "memory_subsys",
+        "effective_module": "memory_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/memory/memory_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_periph.u_uart0",
+        "instance_name": "u_uart0",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "uart_port",
+        "effective_module": "uart_port",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd1",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "INVERT",
+            "value": "1'b0",
+            "type_str": "bit"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/serial_blocks.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_periph.u_uart1",
+        "instance_name": "u_uart1",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "uart_port",
+        "effective_module": "uart_port",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [
+          {
+            "name": "ID",
+            "value": "8'd2",
+            "type_str": "logic[7:0]"
+          },
+          {
+            "name": "INVERT",
+            "value": "1'b1",
+            "type_str": "bit"
+          }
+        ],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/serial_blocks.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_periph.u_usb",
+        "instance_name": "u_usb",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "usb_link",
+        "effective_module": "usb_link",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/serial_blocks.sv",
+        "def_line": 14
+      },
+      {
+        "path": "soc2_top.u_periph",
+        "instance_name": "u_periph",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "periph_subsys",
+        "effective_module": "periph_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 11,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/peripheral/periph_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_network.u_mac",
+        "instance_name": "u_mac",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "packet_mac",
+        "effective_module": "packet_mac",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/network/packet_mac.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_network.u_pcs",
+        "instance_name": "u_pcs",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "pcs_stub",
+        "effective_module": "pcs_stub",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 7,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/network/pcs_stub.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_network",
+        "instance_name": "u_network",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "network_subsys",
+        "effective_module": "network_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 10,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/network/network_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_highspeed.u_pcie",
+        "instance_name": "u_pcie",
+        "depth": 2,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "pcie_ctrl",
+        "effective_module": "pcie_ctrl",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/highspeed/pcie_ctrl.sv",
+        "def_line": 3
+      },
+      {
+        "path": "soc2_top.u_highspeed",
+        "instance_name": "u_highspeed",
+        "depth": 1,
+        "is_leaf": false,
+        "action": "keep",
+        "original_module": "highspeed_subsys",
+        "effective_module": "highspeed_subsys",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/highspeed/highspeed_subsys.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top.u_diag",
+        "instance_name": "u_diag",
+        "depth": 1,
+        "is_leaf": true,
+        "action": "keep",
+        "original_module": "diag_monitor",
+        "effective_module": "diag_monitor",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 5,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/common/diag_monitor.sv",
+        "def_line": 2
+      },
+      {
+        "path": "soc2_top",
+        "instance_name": "soc2_top",
+        "depth": 0,
+        "is_leaf": false,
+        "action": "top_specialized",
+        "original_module": "soc2_top",
+        "effective_module": "soc2_top",
+        "dummy_ancestor": null,
+        "tie_off_fingerprint": null,
+        "parameters": [],
+        "port_count": 38,
+        "def_file": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/rtl/top/soc2_top.sv",
+        "def_line": 2
+      }
+    ]
+  },
+  "constraints": {
+    "config": {
+      "hardware_profile": {
+        "phd_path": "/home/rvsilicon.cn/yang.su/fpga_center/vp1902_flow_bundle_20261203/hardware.phd",
+        "fpga_slot": "RA0_MB0_FA1",
+        "board_tcl": ""
+      },
+      "clocks": [
+        {
+          "name": "clk_core",
+          "port": "clk_core",
+          "freq_mhz": 50.0,
+          "preserve_period": true,
+          "async_group": "grp_clk_core",
+          "is_generated": false,
+          "source_port": "",
+          "divide_by": 1
+        },
+        {
+          "name": "clk_io",
+          "port": "clk_io",
+          "freq_mhz": 50.0,
+          "preserve_period": true,
+          "async_group": "grp_clk_io",
+          "is_generated": false,
+          "source_port": "",
+          "divide_by": 1
+        }
+      ],
+      "resets": [
+        {
+          "name": "RST",
+          "port": "rst_n",
+          "clock": "clk_core",
+          "active": "low"
+        }
+      ],
+      "pin_assignments": [
+        {
+          "port": "uart_tx0",
+          "mode": "phd_protocol",
+          "protocol_pin": "RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_txd",
+          "package_pin": "",
+          "iostandard": "LVCMOS12",
+          "pullup": false,
+          "notes": ""
+        }
+      ],
+      "io_delays": [],
+      "extra_rdc_lines": [],
+      "extra_xdc_lines": [],
+      "external_files": {
+        "rdc_files": [],
+        "xdc_files": [],
+        "pre_link_tcl": [],
+        "post_link_tcl": []
+      }
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "warnings": [],
+      "coverage": {
+        "total_top_ports": 38,
+        "total_top_bits": 228,
+        "clock_count": 2,
+        "reset_count": 1,
+        "assigned_ports": 1,
+        "disconnected_ports": 0,
+        "unassigned_ports": 37
+      }
+    },
+    "rdc_file": "constraints/soc2_top.rdc",
+    "xdc_file": "constraints/soc2_top_backend.xdc",
+    "json_file": "constraints/constraints.json"
+  },
+  "post_check": {
+    "passed": true,
+    "top_ports_match": true,
+    "verified_dummy_count": 3,
+    "verified_kept_leaves": 8,
+    "generated_instance_count": 17,
+    "errors": []
+  },
+  "build_artifacts": {
+    "status": "build_failed",
+    "updated_at": "2026-12-07T15:47:23+08:00",
+    "pdi": null,
+    "cfg_path": "",
+    "timing": null,
+    "utilization": null,
+    "io": null,
+    "report_files": []
+  },
+  "vps_build": {
+    "job_id": "vps_6183cc19ec",
+    "status": "failed",
+    "progress": 100,
+    "current_stage": "collect",
+    "failed_stage": "qualify",
+    "error": "Stage 'qualify' failed with exit code 1. Check vps_build/logs/06_qualify.log.",
+    "options": {
+      "target_stage": "package",
+      "start_stage": "",
+      "strategy": "default_fast",
+      "unassigned_port_policy": "disconnect_unassigned",
+      "execution_mode": "local",
+      "lsf_queue": "fpga",
+      "lsf_options": "-R 'select[mem>1024] rusage[mem=16384]'",
+      "extra_redcomp_lines": [],
+      "backend_ips": [],
+      "dry_run": false,
+      "vps_root": "",
+      "vivado_home": "",
+      "profpga_root": "",
+      "phd_path": "",
+      "fpga_slot": ""
+    },
+    "started_at": "2026-12-07T15:44:35+08:00",
+    "finished_at": "2026-12-07T15:47:23+08:00",
+    "vps_dir": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_154434_c5d521/vps_build",
+    "stages": [
+      {
+        "id": "prepare",
+        "label": "Prepare",
+        "phase": "setup",
+        "status": "passed",
+        "started_at": "2026-12-07T15:44:35+08:00",
+        "finished_at": "2026-12-07T15:44:35+08:00",
+        "duration_sec": 0.0,
+        "exit_code": 0,
+        "log_file": ""
+      },
+      {
+        "id": "analyze",
+        "label": "Analyze RTL",
+        "phase": "frontend",
+        "status": "passed",
+        "started_at": "2026-12-07T15:44:35+08:00",
+        "finished_at": "2026-12-07T15:44:36+08:00",
+        "duration_sec": 1.39,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/01_analyze.log"
+      },
+      {
+        "id": "rdc_check",
+        "label": "RDC Check",
+        "phase": "frontend",
+        "status": "passed",
+        "started_at": "2026-12-07T15:44:36+08:00",
+        "finished_at": "2026-12-07T15:44:42+08:00",
+        "duration_sec": 5.95,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/02_rdc_check.log"
+      },
+      {
+        "id": "rtlc",
+        "label": "RTLC",
+        "phase": "frontend",
+        "status": "passed",
+        "started_at": "2026-12-07T15:44:42+08:00",
+        "finished_at": "2026-12-07T15:47:04+08:00",
+        "duration_sec": 142.07,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/03_rtlc.log"
+      },
+      {
+        "id": "rtldbgen",
+        "label": "RTL DB",
+        "phase": "frontend",
+        "status": "passed",
+        "started_at": "2026-12-07T15:47:04+08:00",
+        "finished_at": "2026-12-07T15:47:07+08:00",
+        "duration_sec": 2.77,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/04_rtldbgen.log"
+      },
+      {
+        "id": "condition",
+        "label": "Condition",
+        "phase": "frontend",
+        "status": "passed",
+        "started_at": "2026-12-07T15:47:07+08:00",
+        "finished_at": "2026-12-07T15:47:16+08:00",
+        "duration_sec": 9.71,
+        "exit_code": 0,
+        "log_file": "vps_build/logs/05_condition.log"
+      },
+      {
+        "id": "qualify",
+        "label": "Qualify",
+        "phase": "frontend",
+        "status": "failed",
+        "started_at": "2026-12-07T15:47:16+08:00",
+        "finished_at": "2026-12-07T15:47:23+08:00",
+        "duration_sec": 6.11,
+        "exit_code": 1,
+        "log_file": "vps_build/logs/06_qualify.log"
+      },
+      {
+        "id": "part",
+        "label": "Partition",
+        "phase": "frontend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "split",
+        "label": "Split",
+        "phase": "frontend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "tbuild",
+        "label": "TBuild",
+        "phase": "frontend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "route",
+        "label": "Route",
+        "phase": "frontend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "edit",
+        "label": "Edit",
+        "phase": "frontend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "wrap",
+        "label": "Wrap",
+        "phase": "frontend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "spnr",
+        "label": "Vivado SPnR",
+        "phase": "backend",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "package",
+        "label": "Package PDI",
+        "phase": "package",
+        "status": "pending",
+        "started_at": null,
+        "finished_at": null,
+        "duration_sec": 0.0,
+        "exit_code": null,
+        "log_file": ""
+      },
+      {
+        "id": "collect",
+        "label": "Collect Reports",
+        "phase": "collect",
+        "status": "passed",
+        "started_at": "2026-12-07T15:47:23+08:00",
+        "finished_at": "2026-12-07T15:47:23+08:00",
+        "duration_sec": 0.0,
+        "exit_code": 0,
+        "log_file": ""
+      }
+    ]
+  }
+}

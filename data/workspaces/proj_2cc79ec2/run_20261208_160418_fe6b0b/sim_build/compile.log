@@ -1,0 +1,49 @@
+%Warning-REDEFMACRO: /data/tools/a9soc/design/ahb_bus/src/DW_ahb_cc_constants.v:37:26: Redefining existing define: 'USE_FOUNDATION', with different value: '1'
+                     /data/tools/a9soc/design/axi_x2x_64b128b/src/DW_axi_x2x_cc_constants.v:1499:1: ... Location of previous definition, with value: '0'
+                     ... For warning description see https://verilator.org/warn/REDEFMACRO?v=5.054
+                     ... Use "/* verilator lint_off REDEFMACRO */" and lint_on around source to disable this message.
+%Error: /data/tools/a9soc/design/srio/src/rab/rab_top.v:922:1: Duplicate declaration of port: 'pma_tx2_data_en'
+  922 | pma_tx2_data_en,
+      | ^~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:1820:1: ... note: In file included from 'srio.v'
+        /data/tools/a9soc/design/srio/src/rab/rab_top.v:1792:9: ... Location of original declaration
+ 1792 |  input  pma_tx2_data_en;
+      |         ^~~~~~~~~~~~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.054 for more assistance.
+%Error: /data/tools/a9soc/design/srio/src/gen/srio.v:2145:3: Duplicate pin connection: 'pma_cr_para_addr'
+ 2145 |  .pma_cr_para_addr ( pma_cr_para_addr ),
+      |   ^~~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:2125:3: ... Location of original pin connection
+ 2125 |  .pma_cr_para_addr ( pma_cr_para_addr ),
+      |   ^~~~~~~~~~~~~~~~
+%Error: /data/tools/a9soc/design/srio/src/gen/srio.v:2146:3: Duplicate pin connection: 'pma_cr_para_clk'
+ 2146 |  .pma_cr_para_clk ( pma_cr_para_clk ),
+      |   ^~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:2126:3: ... Location of original pin connection
+ 2126 |  .pma_cr_para_clk ( pma_cr_para_clk  ),
+      |   ^~~~~~~~~~~~~~~
+%Error: /data/tools/a9soc/design/srio/src/gen/srio.v:2147:3: Duplicate pin connection: 'pma_cr_para_rd_data'
+ 2147 |  .pma_cr_para_rd_data ( pma_cr_para_rd_data ),
+      |   ^~~~~~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:2127:3: ... Location of original pin connection
+ 2127 |  .pma_cr_para_rd_data ( pma_cr_para_rd_data ),
+      |   ^~~~~~~~~~~~~~~~~~~
+%Error: /data/tools/a9soc/design/srio/src/gen/srio.v:2148:3: Duplicate pin connection: 'pma_cr_para_rd_en'
+ 2148 |  .pma_cr_para_rd_en ( pma_cr_para_rd_en ),
+      |   ^~~~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:2128:3: ... Location of original pin connection
+ 2128 |  .pma_cr_para_rd_en ( pma_cr_para_rd_en ),
+      |   ^~~~~~~~~~~~~~~~~
+%Error: /data/tools/a9soc/design/srio/src/gen/srio.v:2149:3: Duplicate pin connection: 'pma_cr_para_wr_data'
+ 2149 |  .pma_cr_para_wr_data ( pma_cr_para_wr_data ),
+      |   ^~~~~~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:2129:3: ... Location of original pin connection
+ 2129 |  .pma_cr_para_wr_data ( pma_cr_para_wr_data ),
+      |   ^~~~~~~~~~~~~~~~~~~
+%Error: /data/tools/a9soc/design/srio/src/gen/srio.v:2150:3: Duplicate pin connection: 'pma_cr_para_wr_en'
+ 2150 |  .pma_cr_para_wr_en ( pma_cr_para_wr_en ),
+      |   ^~~~~~~~~~~~~~~~~
+        /data/tools/a9soc/design/srio/src/gen/srio.v:2130:3: ... Location of original pin connection
+ 2130 |  .pma_cr_para_wr_en ( pma_cr_para_wr_en ),
+      |   ^~~~~~~~~~~~~~~~~
+%Error: Exiting due to 7 error(s)

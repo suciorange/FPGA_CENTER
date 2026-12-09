@@ -1,0 +1,38 @@
+#####################################################################
+#    Veloce Prototyping System
+#    redsm
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Info      [redsm-28500][01]: VPS runtime session started.
+Info      [redsm-22009][03]: Acquiring License...
+Warning   [redreserve-81519]: The version of redreserve is newer than the version of redreserve-server. Either change your REDRESERVE_HOST to point to a newer server, or set RED_REDRESERVE_HOME to a RED_HOME whose version is '2025.3_1' or earlier.
+Internal Error [redreserve-81446]: (RedSchedServer.py:673): Unrecognized command 'REDSCHED_CMD_UPDATE_RESERVATION_DATA' from user yang.su@10.10.42.153.
+
+Info      [redsm-28512][01]: Cleaning session manager database...
+
+===============================================================
+redsm runtime statistics:
+-- Memory usage : virtual memory size       = 436.188 MB
+                : peak virtual memory size  = 436.188 MB
+                : resident set size         = 35.4531 MB
+                : peak resident set size    = 37.043 MB
+-- Process time : Wall time                 = 14.5042 second(s)
+                : CPU time                  = 0.13 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redsm finished with: 
+      3 Info Messages

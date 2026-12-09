@@ -1,0 +1,278 @@
+Log opened
+Info: [2026-12-08_13:27:34] Current Host -> fpga01(192.168.122.1)
+Info: [2026-12-08_13:27:34] Blade: RA0_MB0 -> Host: fpga01 -> SM Backend: RED_ARBITRATOR -> Current Backend: RED_ARBITRATOR
+Info: [2026-12-08_13:27:34] No backend configuration discrepancies detected. Using default SM backend logic for all blades.
+Info: [2026-12-08_13:27:34] Final bladeBackendMap:
+Info: [2026-12-08_13:27:34]    Blade: RA0_MB0, Final Backend: RED_ARBITRATOR
+Info: [2026-12-08_13:27:34] Required endpoints -> 4
+Info: [2026-12-08_13:27:34] Retrieving endpoints via PCIe...
+Info: [2026-12-08_13:27:34] No endpoints found
+Info: [2026-12-08_13:27:34] Retrieving endpoints via Hardware Server...
+Error: [2026-12-08_13:27:34] No endpoints found. Proceeding to search via abstract...
+Info: [2026-12-08_13:27:34] Retrieving endpoints via Arbitrator...
+Info: [2026-12-08_13:27:34] Abstract open with cache settings is enabled...
+Info: [2026-12-08_13:27:36] Abstract open done successfully...
+Info: [2026-12-08_13:27:36] endpoints found
+Info: [2026-12-08_13:27:36] Found 4 endpoint(s).
+Info: [2026-12-08_13:27:36] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Info: [2026-12-08_13:27:37] Static Name: RA0_MB0_FA1, Backened: RED_ARBITRATOR
+Info: [2026-12-08_13:27:37] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Info: [2026-12-08_13:27:37] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Info: [2026-12-08_13:27:37] Blade RA0_MB0 backend [matches]: (RED_ARBITRATOR).
+Endpoint Information 
+	CHIP TYPE:    1
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x4
+	SLR ID:       0
+	JOB ID:       0x5
+	REGF:         USER_APB0, USER_APB1, USER_APB2, USER_APB3, USER_APB4, USER_APB5, USER_APB6, USER_APB7, CDIV
+	BLKF:         CDIV
+
+Endpoint Information 
+	CHIP TYPE:    13
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x4
+	SLR ID:       0x1
+	JOB ID:       0x5
+	REGF:         CDIV
+	BLKF:         CDIV
+
+Endpoint Information 
+	CHIP TYPE:    13
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x4
+	SLR ID:       0x2
+	JOB ID:       0x5
+	REGF:         CDIV
+	BLKF:         CDIV
+
+Endpoint Information 
+	CHIP TYPE:    13
+	Connection:   RED_ARBITRATOR
+	BLADE ID:     0
+	MODULE ID:    0
+	FPGA ID:      0x4
+	SLR ID:       0x3
+	JOB ID:       0x5
+	REGF:         CDIV
+	BLKF:         CDIV
+
+Info: [2026-12-08_13:27:37] Static Name: RA0_MB0_FA1_SLR1, Backened: RED_ARBITRATOR
+Info: [2026-12-08_13:27:37] Static Name: RA0_MB0_FA1_SLR2, Backened: RED_ARBITRATOR
+Info: [2026-12-08_13:27:37] Static Name: RA0_MB0_FA1_SLR3, Backened: RED_ARBITRATOR
+Info: [2026-12-08_13:27:37] Found all endpoints -> 4
+Info: [2026-12-08_13:27:37] Regf opened on areg 0 dreg 4 index 7
+Info: [2026-12-08_13:27:37] regf opened on endpoint: Fpga name 0_0_4, static Fpga name RA0_MB0_FA1
+Info: [2026-12-08_13:27:37] Adding module for: RA0_MB0_FA1
+Info: [2026-12-08_13:27:37] Vdb entry not found for ep Fpga name RA0_MB0_FA1_SLR1
+Info: [2026-12-08_13:27:37] Vdb entry not found for ep Fpga name RA0_MB0_FA1_SLR2
+Info: [2026-12-08_13:27:37] Vdb entry not found for ep Fpga name RA0_MB0_FA1_SLR3
+Info: [2026-12-08_13:27:37] Scanning Done
+Info: [2026-12-08_13:27:52] Found motherboard to send with 00000000
+Info: [2026-12-08_13:27:52] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:01] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:01] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:01] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:01] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:29] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:29] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:29] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:29] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:30] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:30] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:40] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:40] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:40] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:40] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:40] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:40] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:51] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:51] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:51] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:51] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:52] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:52] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:52] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:52] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:53] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:53] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:53] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:53] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:28:53] Found motherboard to send with 00000000
+Info: [2026-12-08_13:28:53] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:03] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:03] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:03] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:03] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:03] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:03] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:13] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:13] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:13] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:13] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:14] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:14] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:15] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:15] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:15] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:15] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:16] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:16] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:16] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:16] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:26] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:26] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:26] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:26] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:26] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:26] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:36] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:36] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:36] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:36] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:36] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:36] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:46] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:46] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:46] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:46] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:47] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:47] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:47] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:47] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:48] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:48] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:48] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:48] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:58] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:58] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:58] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:58] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:29:58] Found motherboard to send with 00000000
+Info: [2026-12-08_13:29:58] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:08] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:08] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:08] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:08] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:09] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:09] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:09] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:09] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:09] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:09] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:48] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:48] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:48] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:48] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:49] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:49] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:58] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:58] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:58] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:58] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:30:59] Found motherboard to send with 00000000
+Info: [2026-12-08_13:30:59] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:00] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:00] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:00] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:00] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:00] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:00] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:01] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:01] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:10] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:10] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:10] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:10] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:11] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:11] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:20] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:20] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:20] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:20] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:21] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:21] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:22] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:22] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:22] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:22] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:22] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:22] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:23] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:23] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:33] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:33] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:33] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:33] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:33] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:33] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:43] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:43] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:44] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:44] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:31:44] Found motherboard to send with 00000000
+Info: [2026-12-08_13:31:44] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:14] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:14] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:14] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:14] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:14] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:14] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:24] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:24] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:24] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:24] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:25] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:25] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:26] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:26] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:26] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:26] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:27] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:27] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:27] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:27] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:36] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:36] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:37] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:37] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:37] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:37] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:47] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:47] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:47] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:47] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:47] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:47] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:48] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:48] Sending event 247 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:49] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:49] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:49] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:49] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:32:49] Found motherboard to send with 00000000
+Info: [2026-12-08_13:32:49] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:42:20] Found motherboard to send with 00000000
+Info: [2026-12-08_13:42:20] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:42:20] Found motherboard to send with 00000000
+Info: [2026-12-08_13:42:20] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:42:21] Found motherboard to send with 00000000
+Info: [2026-12-08_13:42:21] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:44:21] Found motherboard to send with 00000000
+Info: [2026-12-08_13:44:21] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:44:21] Found motherboard to send with 00000000
+Info: [2026-12-08_13:44:21] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:44:21] Found motherboard to send with 00000000
+Info: [2026-12-08_13:44:21] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:45:52] Found motherboard to send with 00000000
+Info: [2026-12-08_13:45:52] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:45:52] Found motherboard to send with 00000000
+Info: [2026-12-08_13:45:52] Sending event 248 for clock index 3 and event mask 0
+Info: [2026-12-08_13:45:53] Found motherboard to send with 00000000
+Info: [2026-12-08_13:45:53] Sending event 248 for clock index 3 and event mask 0

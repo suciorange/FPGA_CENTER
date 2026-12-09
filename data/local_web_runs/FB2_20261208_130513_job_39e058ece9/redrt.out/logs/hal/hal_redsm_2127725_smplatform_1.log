@@ -1,0 +1,4 @@
+Log opened
+Info: [2026-12-08_13:05:15] LibProfpgaCS handle created for pid:2127725
+Error: [2026-12-08_13:05:15] Failed to check consistency for file /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130513_job_39e058ece9/redcomp.out/outputs/minimal_hardware.red22.cfg. Error: File with given name doesn't exist. (EInexistingFile)
+Calling destructor. Instance count: 0

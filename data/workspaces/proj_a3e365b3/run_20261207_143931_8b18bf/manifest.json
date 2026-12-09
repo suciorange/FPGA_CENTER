@@ -1,0 +1,172 @@
+{
+  "run_id": "run_20261207_143931_8b18bf",
+  "created_at": "2026-12-07T14:39:31+08:00",
+  "project_root": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2",
+  "source_filelist": "/home/rvsilicon.cn/yang.su/soc_proj/SOC2/filelist/rtl.f",
+  "top_module": "soc2_top",
+  "config": {
+    "dummy": [
+      "soc2_top.u_periph.u_uart0",
+      "soc2_top.u_periph.u_usb",
+      "soc2_top.u_highspeed",
+      "soc2_top.u_highspeed.u_pcie"
+    ],
+    "keep": [
+      "soc2_top.u_compute",
+      "soc2_top.u_compute.u_core",
+      "soc2_top.u_compute.gen_dma[0].u_chan",
+      "soc2_top.u_compute.gen_dma[1].u_chan",
+      "soc2_top.u_memory",
+      "soc2_top.u_memory.u_sram",
+      "soc2_top.u_periph",
+      "soc2_top.u_periph.u_uart1",
+      "soc2_top.u_network",
+      "soc2_top.u_network.u_mac",
+      "soc2_top.u_network.u_pcs",
+      "soc2_top.u_diag"
+    ],
+    "conflict_policy": "reject",
+    "tie_off_rules": []
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "REDUNDANT_DUMMY",
+        "message": "Dummy path 'soc2_top.u_highspeed.u_pcie' is already subsumed by ancestor dummy 'soc2_top.u_highspeed'.",
+        "paths": [
+          "soc2_top.u_highspeed",
+          "soc2_top.u_highspeed.u_pcie"
+        ],
+        "severity": "warning"
+      }
+    ],
+    "effective_dummy": [
+      "soc2_top.u_periph.u_uart0",
+      "soc2_top.u_periph.u_usb",
+      "soc2_top.u_highspeed"
+    ],
+    "explicit_keep": [
+      "soc2_top.u_compute",
+      "soc2_top.u_compute.u_core",
+      "soc2_top.u_compute.gen_dma[0].u_chan",
+      "soc2_top.u_compute.gen_dma[1].u_chan",
+      "soc2_top.u_memory",
+      "soc2_top.u_memory.u_sram",
+      "soc2_top.u_periph",
+      "soc2_top.u_periph.u_uart1",
+      "soc2_top.u_network",
+      "soc2_top.u_network.u_mac",
+      "soc2_top.u_network.u_pcs",
+      "soc2_top.u_diag"
+    ]
+  },
+  "rtl_f": "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_143931_8b18bf/rtl.f",
+  "generated_files": [
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_143931_8b18bf/rtl_gen/dummy/highspeed_subsys__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_143931_8b18bf/rtl_gen/dummy/uart_port__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_143931_8b18bf/rtl_gen/dummy/usb_link__fpga_dummy.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_143931_8b18bf/rtl_gen/modified/periph_subsys__fpga_v1.sv",
+    "/home/rvsilicon.cn/yang.su/fpga_center/data/workspaces/proj_a3e365b3/run_20261207_143931_8b18bf/rtl_gen/modified/soc2_top.sv"
+  ],
+  "instance_mapping": {
+    "soc2_top.u_compute.u_core": {
+      "action": "keep",
+      "original_module": "core_tile",
+      "effective_module": "core_tile"
+    },
+    "soc2_top.u_compute.gen_dma[0].u_chan": {
+      "action": "keep",
+      "original_module": "dma_chan",
+      "effective_module": "dma_chan"
+    },
+    "soc2_top.u_compute.gen_dma[1].u_chan": {
+      "action": "keep",
+      "original_module": "dma_chan",
+      "effective_module": "dma_chan"
+    },
+    "soc2_top.u_compute": {
+      "action": "keep",
+      "original_module": "compute_subsys",
+      "effective_module": "compute_subsys"
+    },
+    "soc2_top.u_memory.u_sram": {
+      "action": "keep",
+      "original_module": "sram_bank",
+      "effective_module": "sram_bank"
+    },
+    "soc2_top.u_memory": {
+      "action": "keep",
+      "original_module": "memory_subsys",
+      "effective_module": "memory_subsys"
+    },
+    "soc2_top.u_periph.u_uart0": {
+      "action": "dummy",
+      "original_module": "uart_port",
+      "effective_module": "uart_port__fpga_dummy",
+      "tie_off_fingerprint": "874606ea"
+    },
+    "soc2_top.u_periph.u_uart1": {
+      "action": "keep",
+      "original_module": "uart_port",
+      "effective_module": "uart_port"
+    },
+    "soc2_top.u_periph.u_usb": {
+      "action": "dummy",
+      "original_module": "usb_link",
+      "effective_module": "usb_link__fpga_dummy",
+      "tie_off_fingerprint": "0dbd91a1"
+    },
+    "soc2_top.u_periph": {
+      "action": "keep_specialized",
+      "original_module": "periph_subsys",
+      "effective_module": "periph_subsys__fpga_v1"
+    },
+    "soc2_top.u_network.u_mac": {
+      "action": "keep",
+      "original_module": "packet_mac",
+      "effective_module": "packet_mac"
+    },
+    "soc2_top.u_network.u_pcs": {
+      "action": "keep",
+      "original_module": "pcs_stub",
+      "effective_module": "pcs_stub"
+    },
+    "soc2_top.u_network": {
+      "action": "keep",
+      "original_module": "network_subsys",
+      "effective_module": "network_subsys"
+    },
+    "soc2_top.u_highspeed": {
+      "action": "dummy",
+      "original_module": "highspeed_subsys",
+      "effective_module": "highspeed_subsys__fpga_dummy",
+      "tie_off_fingerprint": "cdfbaaee"
+    },
+    "soc2_top.u_highspeed.u_pcie": {
+      "action": "subsumed_by_dummy",
+      "dummy_ancestor": "soc2_top.u_highspeed",
+      "original_module": "pcie_ctrl",
+      "effective_module": null
+    },
+    "soc2_top.u_diag": {
+      "action": "keep",
+      "original_module": "diag_monitor",
+      "effective_module": "diag_monitor"
+    },
+    "soc2_top": {
+      "action": "top_specialized",
+      "original_module": "soc2_top",
+      "effective_module": "soc2_top"
+    }
+  },
+  "post_check": {
+    "passed": true,
+    "top_ports_match": true,
+    "verified_dummy_count": 3,
+    "verified_kept_leaves": 8,
+    "generated_instance_count": 16,
+    "errors": []
+  }
+}

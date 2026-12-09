@@ -1,0 +1,344 @@
+<EXTENSION baseXML="EB-V0-DEBUG-R1.xml">
+
+  <INTERFACES>
+    <INTERFACE name="SDIO" default_io_standard="LVCMOS12" >
+      <BUS name="DATA" number="4" io_direction="inout"
+           signals=
+           "SD_DATA3, SD_DATA2,
+            SD_DATA1, SD_DATA0"
+      />
+      <IO name="CD"        io_direction="input"  signal="SD_CD"/>
+      <IO name="CLK"       io_direction="output" signal="SD_CLK"/>
+      <IO name="CMD"       io_direction="inout"  signal="SD_CMD"/>
+      <IO name="LBDQS_IN"  io_direction="input"  signal="SD_LBDQS_IN"/>
+      <IO name="LBDQS_OUT" io_direction="inout"  signal="SD_LBDQS_OUT"/>
+      <IO name="BV"        io_direction="inout"  signal="SD_BV"/>
+    </INTERFACE>
+    <INTERFACE name="EMMC" default_io_standard="LVCMOS12" >
+      <BUS name="DATA" number="8" io_direction="inout"
+           signals=
+           "EMMC_DATA7, EMMC_DATA6, EMMC_DATA5, EMMC_DATA4,
+            EMMC_DATA3, EMMC_DATA2, EMMC_DATA1, EMMC_DATA0"
+      />
+      <IO name="CLK"       io_direction="output" signal="EMMC_CLK"/>
+      <IO name="CMD"       io_direction="inout"  signal="EMMC_CMD"/>
+      <IO name="RSTN"      io_direction="output" signal="EMMC_RSTN"/>
+      <IO name="DQS"       io_direction="inout"  signal="EMMC_DQS"/>
+      <IO name="LBDQS_OUT" io_direction="inout"  signal="EMMC_LBDQS_OUT"/>
+      <IO name="LBDQS_IN"  io_direction="input"  signal="EMMC_LBDQS_IN"/>
+    </INTERFACE>
+    <INTERFACE name="GMAC0" default_io_standard="LVCMOS12" >
+      <BUS name="TXD" number="4" io_direction="output"
+           signals=
+           "GMAC0_TXD3, GMAC0_TXD2, GMAC0_TXD1, GMAC0_TXD0"
+      />
+      <BUS name="RXD" number="4" io_direction="input"
+           signals=
+            "GMAC0_RXD3, GMAC0_RXD2, GMAC0_RXD1, GMAC0_RXD0"
+      />
+      <IO name="MDC"       io_direction="output" signal="GMAC0_MDC"/>
+      <IO name="MDIO"      io_direction="inout"  signal="GMAC0_MDIO"/>
+      <IO name="RSTN"      io_direction="output" signal="GMAC0_RSTN"/>
+      <IO name="INT"       io_direction="input"  signal="GMAC0_INT"/>
+      <IO name="TXC"       io_direction="output" signal="GMAC0_TXC"/>
+      <IO name="TXEN"      io_direction="output" signal="GMAC0_TXEN"/>
+      <IO name="RXC"       io_direction="input"  signal="GMAC0_RXC"/>
+      <IO name="RXDV"      io_direction="input"  signal="GMAC0_RXDV"/>
+    </INTERFACE>
+    <INTERFACE name="JTAG" default_io_standard="LVCMOS12" >
+      <IO name="NTRST"  io_direction="input"  signal="JTAG_NTRST"/>
+      <IO name="TDI"    io_direction="input"  signal="JTAG_TDI"/>
+      <IO name="TMS"    io_direction="input"  signal="JTAG_TMS"/>
+      <IO name="TCK"    io_direction="input"  signal="JTAG_TCK"/>
+      <IO name="RTCK"   io_direction="output" signal="JTAG_RTCK"/>
+      <IO name="TDO"    io_direction="output" signal="JTAG_TDO"/>
+      <IO name="NSRST"  io_direction="inout"  signal="JTAG_NSRST"/>
+    </INTERFACE>
+    <INTERFACE name="LBC" default_io_standard="LVCMOS12" >
+      <BUS name="DATA" number="8" io_direction="inout"
+           signals=
+           "LBC_LAD7, LBC_LAD6, LBC_LAD5, LBC_LAD4,
+            LBC_LAD3, LBC_LAD2, LBC_LAD1, LBC_LAD0"
+      />        
+      <IO name="CSN1"     io_direction="output" signal="LBC_CSN1"/>
+      <IO name="CLK"      io_direction="input"  signal="LBC_CLK"/>
+      <IO name="RESET"    io_direction="output" signal="LBC_RESET"/>
+      <IO name="CSN0"     io_direction="output" signal="LBC_CSN0"/>
+      <IO name="WEN"      io_direction="output" signal="LBC_WEN"/>
+      <IO name="OEN"      io_direction="output" signal="LBC_OEN"/>
+      <IO name="ALE"      io_direction="output" signal="LBC_ALE"/>
+      <IO name="LPAR0"    io_direction="inout"  signal="LBC_LPAR0"/>
+      <IO name="STROBE0"  io_direction="output" signal="LBC_STROBE0"/>
+    </INTERFACE>
+    <INTERFACE name="QSPI" default_io_standard="LVCMOS12" >
+      <IO name="CSN1"  io_direction="output" signal="QSPI_CSN1"/>
+      <IO name="D2"    io_direction="inout"  signal="QSPI_D2"/>
+      <IO name="D1"    io_direction="inout"  signal="QSPI_D1"/>
+      <IO name="CSN0"  io_direction="output" signal="QSPI_CSN0"/>
+      <IO name="D3"    io_direction="inout"  signal="QSPI_D3"/>
+      <IO name="CLK"   io_direction="output" signal="QSPI_CLK" />
+      <IO name="D0"    io_direction="inout"  signal="QSPI_D0"/>
+    </INTERFACE>
+    <INTERFACE name="RS485" default_io_standard="LVCMOS12" >
+      <IO name="RXD"    io_direction="input"  signal="RS485_RXD"/>
+      <IO name="CTR"    io_direction="output" signal="RS485_CTR"/>
+      <IO name="TXD"    io_direction="output" signal="RS485_TXD"/>
+    </INTERFACE>
+    <INTERFACE name="CAN" default_io_standard="LVCMOS12" >
+      <IO name="TXD0"    io_direction="output" signal="CAN_TXD0"/>
+      <IO name="RXD0"    io_direction="input"  signal="CAN_RXD0"/>
+      <IO name="STBY0"   io_direction="output" signal="CAN_STBY0"/>
+      <IO name="TXD1"    io_direction="output" signal="CAN_TXD1"/>
+      <IO name="RXD1"    io_direction="input"  signal="CAN_RXD1"/>
+      <IO name="STBY1"   io_direction="output" signal="CAN_STBY1"/>
+    </INTERFACE>
+    <INTERFACE name="USB" default_io_standard="LVCMOS12" >
+      <BUS name="DATA" number="8" io_direction="inout"
+           signals=
+           "USB_DATA7, USB_DATA6, USB_DATA5, USB_DATA4,
+            USB_DATA3, USB_DATA2, USB_DATA1, USB_DATA0"
+      />
+      <IO name="RXVALID"     io_direction="input"  signal="USB_RXVALID"/>
+      <IO name="SESSVLD"     io_direction="input"  signal="USB_SESSVLD"/>
+      <IO name="DPPD"        io_direction="output" signal="USB_DPPD"/>
+      <IO name="DMPD"        io_direction="output" signal="USB_DMPD"/>
+      <IO name="RXERROR"     io_direction="input"  signal="USB_RXERROR"/>
+      <IO name="VBUSVLD"     io_direction="input"  signal="USB_VBUSVLD"/>
+      <IO name="XCVRSEL0"    io_direction="output" signal="USB_XCVRSEL0"/>
+      <IO name="TERMSEL"     io_direction="output" signal="USB_TERMSEL"/>
+      <IO name="TXREADY"     io_direction="input"  signal="USB_TXREADY"/>
+      <IO name="SUSPENDN"    io_direction="output" signal="USB_SUSPENDN"/>
+      <IO name="TXVALID"     io_direction="output" signal="USB_TXVALID"/>
+      <IO name="RESET"       io_direction="output" signal="USB_RESET"/>
+      <IO name="CLKOUT"      io_direction="input"  signal="USB_CLKOUT"/>
+      <IO name="LINESTATE1"  io_direction="input"  signal="USB_LINESTATE1"/>
+      <IO name="LINESTATE0"  io_direction="input"  signal="USB_LINESTATE0"/>
+      <IO name="HOSTDISC"    io_direction="input"  signal="USB_HOSTDISC"/>
+      <IO name="DISCHRGVBUS" io_direction="output" signal="USB_DISCHRGVBUS"/>
+      <IO name="SESSEND"     io_direction="input"  signal="USB_SESSEND"/>
+      <IO name="HOST_OC"     io_direction="output" signal="USB_HOST_OC"/>
+      <IO name="HOST_DRV"    io_direction="output" signal="USB_HOST_DRV"/>
+      <IO name="XCVRSEL1"    io_direction="output" signal="USB_XCVRSEL1"/>
+      <IO name="CHRGVBUS"    io_direction="output" signal="USB_CHRGVBUS"/>
+      <IO name="RXACTIVE"    io_direction="input"  signal="USB_RXACTIVE"/>
+      <IO name="OPMODE1"     io_direction="output" signal="USB_OPMODE1"/>
+      <IO name="OPMODE0"     io_direction="output" signal="USB_OPMODE0"/>
+      <IO name="ID_DIG"      io_direction="input"  signal="USB_ID_DIG"/>
+      <IO name="IDPULLUP"    io_direction="output" signal="USB_IDPULLUP"/>
+    </INTERFACE>
+    <INTERFACE name="UART" default_io_standard="LVCMOS12" >
+      <IO name="CTS"  io_direction="input"  signal="UART_CTS"/>
+      <IO name="RTS"  io_direction="output" signal="UART_RTS"/>
+      <IO name="RXD"  io_direction="input"  signal="UART_RXD"/>
+      <IO name="TXD"  io_direction="output" signal="UART_TXD"/>
+    </INTERFACE>
+    <INTERFACE name="GPIO" default_io_standard="LVCMOS12" >
+      <BUS name="IO" number="24" io_direction="inout"
+           signals=
+           "GPIO_IO41, GPIO_IO39, GPIO_IO38, GPIO_IO35,
+            GPIO_IO34, GPIO_IO33, GPIO_IO32, GPIO_IO29,
+            GPIO_IO28, GPIO_IO27, GPIO_IO26, GPIO_IO21,
+            GPIO_IO20, GPIO_IO15, GPIO_IO14, GPIO_IO13,
+            GPIO_IO09, GPIO_IO08, GPIO_IO07, GPIO_IO06,
+            GPIO_IO03, GPIO_IO02, GPIO_IO01, GPIO_IO00"
+      />
+    </INTERFACE>
+    <INTERFACE name="RTC" default_io_standard="LVCMOS12" >
+      <IO name="SDA"  io_direction="inout"  signal="RTC_SDA"/>
+      <IO name="SCL"  io_direction="output" signal="RTC_SCL"/>
+    </INTERFACE>
+  </INTERFACES>
+  
+  <COMPATIBILITY>  
+    <FPGA_MODULE  name="FM-CS-XCVP1202-R1">
+      <CONNECTOR   name="TB2V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TB3V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TJ2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TJ3V0"  compatibility="none" limitation="n/a" />       
+    </FPGA_MODULE>
+    <FPGA_MODULE  name="FM-CS-XCVP1902-R1">
+      <CONNECTOR   name="TD1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TD3V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TH2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="BB1V0"  compatibility="none" limitation="n/a" />       
+      <CONNECTOR   name="BB3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="TB1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB3V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TH1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TJ3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="BB2V0"  compatibility="none" limitation="n/a" />
+    </FPGA_MODULE>
+    <FPGA_MODULE  name="FM-CS-XCVP1902-R2">
+      <CONNECTOR   name="TD1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TD3V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TH2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TK2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="BB1V0"  compatibility="none" limitation="n/a" />       
+      <CONNECTOR   name="BB3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="TB1V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB2V0"  compatibility="full" limitation="n/a" />       
+      <CONNECTOR   name="TB3V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TH1V0"  compatibility="full" limitation="n/a" />
+      <CONNECTOR   name="TJ3V0"  compatibility="none" limitation="n/a" />
+      <CONNECTOR   name="BB2V0"  compatibility="none" limitation="n/a" />
+    </FPGA_MODULE>
+    <XBOARD  name="EB-V0-RISER-R1">
+      <CONNECTOR   name="TA1V0"  compatibility="full" limitation="n/a" />
+    </XBOARD>
+  </COMPATIBILITY>
+
+
+  <PINS>
+      <CONNECTOR name="BA1V0">
+      <PIN pin_number="260" signal_name="SD_CLK" />
+      <PIN pin_number="279" signal_name="EMMC_CLK" />
+      <PIN pin_number="277" signal_name="GMAC0_RXC" />
+      <PIN pin_number="275" signal_name="GMAC0_TXC" />
+      <PIN pin_number="242" signal_name="GPIO_IO00" />
+      <PIN pin_number="252" signal_name="GPIO_IO01" />
+      <PIN pin_number="122" signal_name="SD_BV" />
+      <PIN pin_number="132" signal_name="SD_LBDQS_IN" />
+      <PIN pin_number="233" signal_name="GPIO_IO02" />
+      <PIN pin_number="243" signal_name="GPIO_IO03" />
+      <PIN pin_number="227" signal_name="EMMC_DATA3" />
+      <PIN pin_number="237" signal_name="EMMC_DATA2" />
+      <PIN pin_number="224" signal_name="GPIO_IO06" />
+      <PIN pin_number="234" signal_name="GPIO_IO07" />
+      <PIN pin_number="221" signal_name="GPIO_IO08" />
+      <PIN pin_number="231" signal_name="GPIO_IO09" />
+      <PIN pin_number="218" signal_name="EMMC_DATA0" />
+      <PIN pin_number="228" signal_name="EMMC_DATA1" />
+      <PIN pin_number="225" signal_name="GPIO_IO13" />
+      <PIN pin_number="212" signal_name="GPIO_IO14" />
+      <PIN pin_number="222" signal_name="GPIO_IO15" />
+      <PIN pin_number="209" signal_name="EMMC_DATA6" />
+      <PIN pin_number="219" signal_name="EMMC_DATA5" />
+      <PIN pin_number="206" signal_name="EMMC_CMD" />
+      <PIN pin_number="216" signal_name="EMMC_RSTN" />
+      <PIN pin_number="203" signal_name="GPIO_IO20" />
+      <PIN pin_number="213" signal_name="GPIO_IO21" />
+      <PIN pin_number="200" signal_name="EMMC_LBDQS_IN" />
+      <PIN pin_number="210" signal_name="EMMC_LBDQS_OUT" />
+      <PIN pin_number="197" signal_name="EMMC_DATA4" />
+      <PIN pin_number="207" signal_name="EMMC_DQS" />
+      <PIN pin_number="194" signal_name="GPIO_IO26" />
+      <PIN pin_number="204" signal_name="GPIO_IO27" />
+      <PIN pin_number="191" signal_name="GPIO_IO28" />
+      <PIN pin_number="201" signal_name="GPIO_IO29" />
+      <PIN pin_number="188" signal_name="QSPI_D2" />
+      <PIN pin_number="198" signal_name="EMMC_DATA7" />
+      <PIN pin_number="185" signal_name="GPIO_IO32" />
+      <PIN pin_number="195" signal_name="GPIO_IO33" />
+      <PIN pin_number="182" signal_name="GPIO_IO34" />
+      <PIN pin_number="192" signal_name="GPIO_IO35" />
+      <PIN pin_number="179" signal_name="QSPI_D3" />
+      <PIN pin_number="189" signal_name="QSPI_D1" />
+      <PIN pin_number="176" signal_name="GPIO_IO38" />
+      <PIN pin_number="186" signal_name="GPIO_IO39" />
+      <PIN pin_number="173" signal_name="SD_CD" />
+      <PIN pin_number="183" signal_name="GPIO_IO41" />
+      <PIN pin_number="170" signal_name="QSPI_D0" />
+      <PIN pin_number="180" signal_name="QSPI_CLK" />
+      <PIN pin_number="167" signal_name="GMAC0_INT" />
+      <PIN pin_number="177" signal_name="QSPI_CSN0" />
+      <PIN pin_number="164" signal_name="GMAC0_RSTN" />
+      <PIN pin_number="174" signal_name="QSPI_CSN1" />
+      <PIN pin_number="171" signal_name="SD_DATA1" />
+      <PIN pin_number="158" signal_name="GMAC0_RXDV" />
+      <PIN pin_number="168" signal_name="GMAC0_TXD3" />
+      <PIN pin_number="155" signal_name="GMAC0_TXD1" />
+      <PIN pin_number="165" signal_name="GMAC0_TXEN" />
+      <PIN pin_number="152" signal_name="SD_DATA3" />
+      <PIN pin_number="162" signal_name="SD_DATA0" />
+      <PIN pin_number="149" signal_name="USB_DATA2" />
+      <PIN pin_number="159" signal_name="GMAC0_TXD2" />
+      <PIN pin_number="146" signal_name="GMAC0_RXD2" />
+      <PIN pin_number="156" signal_name="GMAC0_TXD0" />
+      <PIN pin_number="143" signal_name="GMAC0_RXD1" />
+      <PIN pin_number="153" signal_name="SD_CMD" />
+      <PIN pin_number="140" signal_name="GMAC0_MDIO" />
+      <PIN pin_number="150" signal_name="GMAC0_MDC" />
+      <PIN pin_number="137" signal_name="USB_DISCHRGVBUS" />
+      <PIN pin_number="147" signal_name="GMAC0_RXD3" />
+      <PIN pin_number="134" signal_name="USB_HOST_DRV" />
+      <PIN pin_number="144" signal_name="GMAC0_RXD0" />
+      <PIN pin_number="131" signal_name="SD_LBDQS_OUT" />
+      <PIN pin_number="141" signal_name="SD_DATA2" />
+      <PIN pin_number="128" signal_name="USB_DATA6" />
+      <PIN pin_number="138" signal_name="USB_SESSEND" />
+      <PIN pin_number="125" signal_name="USB_LINESTATE0" />
+      <PIN pin_number="135" signal_name="USB_HOST_OC" />
+      <PIN pin_number="119" signal_name="USB_DATA3" />
+      <PIN pin_number="271" signal_name="USB_CLKOUT" />
+      <PIN pin_number="116" signal_name="USB_RXACTIVE" />
+      <PIN pin_number="126" signal_name="USB_LINESTATE1" />
+      <PIN pin_number="113" signal_name="USB_RXERROR" />
+      <PIN pin_number="123" signal_name="USB_HOSTDISC" />
+      <PIN pin_number="110" signal_name="USB_DATA0" />
+      <PIN pin_number="120" signal_name="USB_DATA1" />
+      <PIN pin_number="107" signal_name="USB_OPMODE0" />
+      <PIN pin_number="117" signal_name="USB_DATA7" />
+      <PIN pin_number="104" signal_name="USB_TXVALID" />
+      <PIN pin_number="114" signal_name="USB_CHRGVBUS" />
+      <PIN pin_number="101" signal_name="USB_DMPD" />
+      <PIN pin_number="111" signal_name="USB_VBUSVLD" />
+      <PIN pin_number="98" signal_name="USB_DATA4" />
+      <PIN pin_number="108" signal_name="USB_DATA5" />
+      <PIN pin_number="95" signal_name="USB_TXREADY" />
+      <PIN pin_number="105" signal_name="USB_SUSPENDN" />
+      <PIN pin_number="92" signal_name="USB_RXVALID" />
+      <PIN pin_number="102" signal_name="USB_DPPD" />
+      <PIN pin_number="89" signal_name="JTAG_NSRST" />
+      <PIN pin_number="99" signal_name="USB_IDPULLUP" />
+      <PIN pin_number="86" signal_name="USB_RESET" />
+      <PIN pin_number="96" signal_name="USB_XCVRSEL1" />
+      <PIN pin_number="83" signal_name="UART_CTS" />
+      <PIN pin_number="93" signal_name="USB_TERMSEL" />
+      <PIN pin_number="80" signal_name="JTAG_TDO" />
+      <PIN pin_number="90" signal_name="USB_ID_DIG" />
+      <PIN pin_number="87" signal_name="USB_OPMODE1" />
+      <PIN pin_number="74" signal_name="UART_RXD" />
+      <PIN pin_number="84" signal_name="USB_XCVRSEL0" />
+      <PIN pin_number="71" signal_name="LBC_LAD7" />
+      <PIN pin_number="81" signal_name="USB_SESSVLD" />
+      <PIN pin_number="68" signal_name="JTAG_RTCK" />
+      <PIN pin_number="78" signal_name="LBC_CSN1" />
+      <PIN pin_number="65" signal_name="RS485_CTR" />
+      <PIN pin_number="75" signal_name="UART_TXD" />
+      <PIN pin_number="62" signal_name="LBC_LAD5" />
+      <PIN pin_number="72" signal_name="LBC_LAD6" />
+      <PIN pin_number="59" signal_name="JTAG_TMS" />
+      <PIN pin_number="69" signal_name="JTAG_TCK" />
+      <PIN pin_number="56" signal_name="CAN_STBY0" />
+      <PIN pin_number="66" signal_name="UART_RTS" />
+      <PIN pin_number="53" signal_name="RS485_TXD" />
+      <PIN pin_number="63" signal_name="RS485_RXD" />
+      <PIN pin_number="50" signal_name="RTC_SCL" />
+      <PIN pin_number="60" signal_name="RTC_SDA" />
+      <PIN pin_number="47" signal_name="LBC_LPAR0" />
+      <PIN pin_number="57" signal_name="LBC_STROBE0" />
+      <PIN pin_number="44" signal_name="CAN_RXD1" />
+      <PIN pin_number="54" signal_name="CAN_STBY1" />
+      <PIN pin_number="41" signal_name="LBC_LAD2" />
+      <PIN pin_number="51" signal_name="LBC_LAD4" />
+      <PIN pin_number="38" signal_name="LBC_RESET" />
+      <PIN pin_number="48" signal_name="LBC_CLK" />
+      <PIN pin_number="35" signal_name="CAN_TXD0" />
+      <PIN pin_number="45" signal_name="CAN_RXD0" />
+      <PIN pin_number="32" signal_name="LBC_LAD0" />
+      <PIN pin_number="42" signal_name="LBC_LAD3" />
+      <PIN pin_number="29" signal_name="JTAG_NTRST" />
+      <PIN pin_number="39" signal_name="JTAG_TDI" />
+      <PIN pin_number="26" signal_name="LBC_ALE" />
+      <PIN pin_number="36" signal_name="LBC_OEN" />
+      <PIN pin_number="23" signal_name="CAN_TXD1" />
+      <PIN pin_number="33" signal_name="LBC_LAD1" />
+      <PIN pin_number="17" signal_name="LBC_WEN" />
+      <PIN pin_number="27" signal_name="LBC_CSN0" />
+    </CONNECTOR>
+  </PINS>
+</EXTENSION>      

@@ -1,0 +1,86 @@
+##################### COMMAND DETAILS ######################
+
+Launching Command: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin/redsm -compile_dir /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/redcomp.out -out_dir redrt.out -prev_dir_created 
+
+##################### PLATFORM DETAILS ######################
+CentOS Linux release 8.2.2004 (Core) 
+Derived from Red Hat Enterprise Linux 8.2 (Source)
+cat: /etc/lsb-release.d: Is a directory
+NAME="CentOS Linux"
+VERSION="8 (Core)"
+ID="centos"
+ID_LIKE="rhel fedora"
+VERSION_ID="8"
+PLATFORM_ID="platform:el8"
+PRETTY_NAME="CentOS Linux 8 (Core)"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:centos:centos:8"
+HOME_URL="https://www.centos.org/"
+BUG_REPORT_URL="https://bugs.centos.org/"
+
+CENTOS_MANTISBT_PROJECT="CentOS-8"
+CENTOS_MANTISBT_PROJECT_VERSION="8"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="8"
+
+CentOS Linux release 8.2.2004 (Core) 
+CentOS Linux release 8.2.2004 (Core) 
+cpe:/o:centos:centos:8
+Linux fpga01 4.18.0-193.el8.x86_64 #1 SMP Fri May 8 10:59:10 UTC 2020 x86_64 x86_64 x86_64 GNU/Linux
+
+##################### ENVIRONMENT DETAILS ######################
+ANTIGRAVITY_CONVERSATION_ID=4d382569-83ae-4767-b903-deeb9c8c87da
+REDRESERVE_HOST=10.11.42.118:56024
+LD_LIBRARY_PATH=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/lib/linux/x86_64/el8.gnu122:/data/tools/VPS-2026.2/debug/runtime/x86_64/lib:/data/tools/VPS-2026.2/jshpi/lib:/data/tools/VPS-2026.2/os3fp/lib/amd64.linux:/data/tools/VPS-2026.2/os3fp/TBX_25_0_0-VPS-18/lib/linux64_el30_gnu122:/usr/local/lib64
+ANTIGRAVITY_TRAJECTORY_ID=645d8a2e-221a-4066-9c6b-1fd986ef320a
+ANTIGRAVITY_LS_ADDRESS=localhost:34231
+MGLS_LICENSE_FILE=27017@10.10.51.5
+SSH_CONNECTION=10.11.11.90 58987 10.10.42.153 22
+ANTIGRAVITY_APP_DATA_DIR=/home/rvsilicon.cn/yang.su/.gemini/antigravity
+VMW_DISABLE_OS_CHECK=1
+LANG=en_US.UTF-8
+HISTCONTROL=ignoredups
+ANTIGRAVITY_AGENTAPI_EXE=/home/rvsilicon.cn/yang.su/.antigravity-hub-server/bin/2.38.0-x64/language_server
+HOSTNAME=fpga01
+AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP=1
+RED_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay
+VMW_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/os3fp
+GIT_EDITOR=false
+RED22_TRACE=true
+XDG_SESSION_ID=353
+SALT_LICENSE_SERVER=27017@10.10.51.5
+USER=yang.su
+PAGER=cat
+ANTIGRAVITY_VSCODE_HOST=1
+RED_RUNTIME_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime
+PWD=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+HOME=/home/rvsilicon.cn/yang.su
+TCL_LIBRARY=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/lib.linux64_gnu122/tcl/tcl8.6
+XDG_DATA_DIRS=/home/rvsilicon.cn/yang.su/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+ANTIGRAVITY_PROJECT_ID=e95217bc-7d4e-4739-bc2f-ef93e47f8bdc
+ANTIGRAVITY_AGENT=1
+MGLS_HOME=/data/tools/VPS-2026.2/license/salt/salt_2.6.0/salt_sdk/lnx64
+MAIL=/var/spool/mail/yang.su
+ANTIGRAVITY_ENABLE_CREDENTIAL_IMPORT=1
+ANTIGRAVITY_SOURCE_METADATA={"tool":{"conversationId":"4d382569-83ae-4767-b903-deeb9c8c87da", "stepIndex":1112, "toolCall":{"id":"call_1586880049441020353", "name":"run_command", "argumentsJson":"{\"BypassSandbox\":true,\"CommandLine\":\"python3.8 server.py\",\"IsDaemon\":true,\"WaitMsBeforeAsync\":2500,\"toolSummary\":\"Web server startup\"}"}}, "conversationId":"4d382569-83ae-4767-b903-deeb9c8c87da", "stepIndex":1112, "rootConversationId":"4d382569-83ae-4767-b903-deeb9c8c87da", "contentKind":"CONTENT_KIND_CONVERSATION"}
+RED_DISABLE_OS_CHECK=1
+TERM=dumb
+SHELL=/bin/bash
+RUNTIME_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime
+RED_FPGA_REQUIRED=1
+SHLVL=2
+REDRESERVE_RESERVATION_FILE=/home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130740_job_72b3ea6aaf/reservation_1.txt
+RED_PROFPGA_CS_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs
+ANTIGRAVITY_LS_VERSION=hub-2.38.0
+LOGNAME=yang.su
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/301146/bus
+XDG_RUNTIME_DIR=/run/user/301146
+VELOCE_HOME=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/os3fp
+PATH=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/bin:/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/runtime/bin:/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/partitioner/bin:/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/bin/linux/x86_64/el8:/data/tools/PROFPGA_CS-2026.2/runtime/bin:/home/rvsilicon.cn/yang.su/.gemini/antigravity/bin:/home/rvsilicon.cn/yang.su/.local/bin:/home/rvsilicon.cn/yang.su/bin:/home/rvsilicon.cn/yang.su/.local/bin:/home/rvsilicon.cn/yang.su/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+PROFPGA_CS=/home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs
+ANTIGRAVITY_CSRF_TOKEN=8897573a-a2e3-4347-8e10-6d82478cf004
+HISTSIZE=1000
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+GIT_PAGER=cat
+_=/usr/bin/env

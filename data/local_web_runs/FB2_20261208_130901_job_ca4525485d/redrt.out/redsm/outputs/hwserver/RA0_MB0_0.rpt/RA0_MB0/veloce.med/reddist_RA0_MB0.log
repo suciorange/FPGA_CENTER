@@ -1,0 +1,24 @@
+#CMS_VERSION-1.00
+###############################################
+## Application Name - XXX
+## Application Pid - 2129194
+## Log produced on - Tue Dec  8 13:09:27 2026
+###############################################
+Warning   [reddist_RA0_MB0-18052]: : Machlist flow requires minimum 2 entries. Current machine list has only 1 entries.
+Info!     [reddist_RA0_MB0-18201]: : Started task: RA0_MB0.task (fpga01) 2026-12-08 13:09:27.230625
+Status    [reddist_RA0_MB0-18231]: : Completed task: RA0_MB0.task (fpga01) 16 minutes 2026-12-08 13:25:41.918041
+Status    [reddist_RA0_MB0-25421]: : Distribution Task : 1 complete, 0 retired, 0 active, 0 ready, 1 total
+                                  
+Info!     [reddist_RA0_MB0-25216]: : Dtask compile report is saved in /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwserver/RA0_MB0_0.rpt/RA0_MB0/reddist_RA0_MB0.out/reddist_RA0_MB0.report
+                                   Each detailed task information is saved in /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_130901_job_ca4525485d/redrt.out/redsm/outputs/hwserver/RA0_MB0_0.rpt/RA0_MB0/reddist_RA0_MB0.out/reddist_RA0_MB0.stat
+                                  
+Info!     [reddist_RA0_MB0-25218]: : Overall Running time: (Tue Dec 8 13:25:41 2026)
+                                   16 minutes.
+                                  
+                                  
+Info!     [reddist_RA0_MB0-25217]: : Bad Machines:
+                                   None.
+                                  
+                                  
+Info!     [reddist_RA0_MB0-25213]: : Dtask exiting ...
+Info!     [reddist_RA0_MB0-25214]: : All reddist_RA0_MB0 partition jobs have finished successfully.

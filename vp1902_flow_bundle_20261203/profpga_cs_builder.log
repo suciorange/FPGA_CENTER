@@ -1,0 +1,29 @@
+[2026-09-23 19:57:48.048] [profpga_logger] [info] createProject_proc called to create project.
+[2026-09-23 19:57:48.054] [profpga_logger] [info] Successfully parsed config file /home/xutao.qiang/RV9200V100/DE0.8.2/design/fpga/single_vp1902_eth_p0_1core_3xgmac_2rgmii_security_loopback/run/boardgen/outputs/profpga_cs_project/profpga_cs_project.cfg
+[2026-09-23 19:57:48.083] [profpga_logger] [info] openProject_proc called to open project /home/xutao.qiang/RV9200V100/DE0.8.2/design/fpga/single_vp1902_eth_p0_1core_3xgmac_2rgmii_security_loopback/run/boardgen/outputs/profpga_cs_project/profpga_cs_project.bpr
+ Warn: The option 'project' is deprecated for command 'getSystem'! Please simply remove usage as default is current active project.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getRacks'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getRacks'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getRacks'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getRacks'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getFPGAModules'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getInterconnections'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getExtensions'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System is deprecated for command 'getAllDistributorBoards'! Please simply remove usage as default is current active system.
+
+ Warn: The option 'project' is deprecated for command 'getMMI64DebugVerbosity'! Please simply remove usage as default is current active project.
+
+ Warn: The option 'project' is deprecated for command 'getProfpgaCSDebugVerbosity'! Please simply remove usage as default is current active project.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getRacks'! Please simply remove usage as default is current active project's system.
+
+ Warn: The option value type System of 'from' is deprecated for command 'getRacks'! Please simply remove usage as default is current active project's system.
+

@@ -1,0 +1,47 @@
+Info      [redarb-22000]: Unix Server: Unix Acceptor created through file redrt.out/redsm/outputs/redarb/unSF
+11:20:13: : Writing arbitrator info file...
+11:20:13: : Arbitrator info file complete.
+Info      [redarb-22000]: TCP Server:: Server running at host address 10.10.42.153 on port 15000
+11:20:13: : Writing arbitrator info file...
+11:20:13: : Arbitrator info file complete.
+11:20:13: : Arbitrator server init successful.
+Info      [redarb-24966]: FPGA_REQUIRED set to 1, and processing in threads 1
+11:20:54: : Init packet is received by the arbitrator.
+11:20:54: : Scanning Hardware ...
+11:20:54: : Successfully opened profpgaCS log file: /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/logs/profpgacs_redarb_mmi_2088485.log
+
+Error     [redarb-22087]: Failed to open file : /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_111952_job_74ab8aa67b/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg Error: Failed to parse config file. (EParseConfigFile). Error in Arbitrator. Please contact support.
+Error     [redarb-22087]: Failed to scan the given Module.. Error in Arbitrator. Please contact support.
+11:20:54: : Init Failed, sending ack for init.
+11:20:54: : Deinit packet is received by the arbitrator.
+11:20:54: : Closing all threads and servers ...
+11:20:54: : Deinit done, restarting...
+11:21:06: : Exit packet received.
+11:21:06: : Shutting down threads and servers...
+11:21:06: : Exit process done, sending ack for exit and shutting down ...
+11:21:06: : Exiting and shutting down ...
+Info      [redarb-24966]: Arbitrator process complete. Exiting the process....
+11:21:06: : No. of active connections [1]
+11:21:07: : All connections closed. No active connection.
+11:21:07: : All connections closed. No active connection.
+11:21:07: PSTAT:     54.25s |         0.41s |           0.46s |     292 +     244 MB |     17 +      5 MB |   50.64 |               54.25s | <Perfstat initiated in RedArbitrator.>
+11:21:07: ===============================================================
+redarb_mmi runtime statistics:
+-- Memory usage : virtual memory size       = 291.863 MB
+                : peak virtual memory size  = 291.863 MB
+                : resident set size         = 17.2188 MB
+                : peak resident set size    = 17.2188 MB
+-- Process time : Wall time                 = 54.2471 second(s)
+                : CPU time                  = 0.41 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+2      Error           redarb-22087        Error with Arbitrator process.                                  
+----------------------------------------------------------------------------------------------------
+
+Redarb finished with: 
+      4 Info Messages, 2 Errors
+11:21:07: PSTAT:     54.25s |         0.41s |           0.46s |     292 +     244 MB |     17 +      5 MB |   50.64 |               54.25s | <redarb/end>

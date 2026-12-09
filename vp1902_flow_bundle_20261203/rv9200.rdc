@@ -1,0 +1,190 @@
+#########
+## Clocks
+#########
+#reduce the clock frequency and try to solve the problem of softmodel pressure test not passing
+#system clock:25M
+create_clock -name PAD_OSC_XIN -period [expr {1000.0/25}] [get_ports PAD_OSC_XIN]
+#CPU SYS clock:25M
+create_clock -name u0_pll_cpu_FPGA_REF_CLK -period [expr {1000.0/25}] [get_ports u0_pll_cpu_FPGA_REF_CLK]
+#BUS Clock:25M
+create_clock -name u0_pll_sys_FPGA_REF_CLK -period [expr {1000.0/25}] [get_ports u0_pll_sys_FPGA_REF_CLK]
+
+#JTAG TCK:5M
+create_clock -name PAD_JTAG_TCK -period [expr {1000.0/5}] [get_ports PAD_JTAG_TCK] 
+#RSTN
+create_reset -name RST -clock PAD_OSC_XIN [get_ports PAD_RSTN] -active low
+#RGMII
+create_clock -name PAD_RGMII0_RXC -period [expr {1000.0/25}] [get_ports PAD_RGMII0_RXC]
+create_clock -name PAD_RGMII1_RXC -period [expr {1000.0/25}] [get_ports PAD_RGMII1_RXC]
+create_generated_clock -name clk_gmac0_txc_shift -source [get_ports u0_pll_sys_FPGA_REF_CLK] -divide_by 1 [get_nets u0_DUT/u0_hsio_ss/u0_dw_gmac_mtl/phy_clk_tx_o]
+create_generated_clock -name clk_gmac0_rxc_shift -source [get_ports PAD_RGMII0_RXC] -divide_by 1 [get_nets u0_DUT/u0_hsio_ss/u0_dw_gmac_mtl/clk_rx_dly]
+create_generated_clock -name clk_gmac1_txc_shift -source [get_ports u0_pll_sys_FPGA_REF_CLK] -divide_by 1 [get_nets u0_DUT/u0_hsio_ss/u0_dw_rgmii_mtl_dma/phy_clk_tx_o]
+create_generated_clock -name clk_gmac1_rxc_shift -source [get_ports PAD_RGMII1_RXC] -divide_by 1 [get_nets u0_DUT/u0_hsio_ss/u0_dw_rgmii_mtl_dma/clk_rx_dly]
+
+#RGMII DRP
+create_clock -name clk_rgmii_drp -period [expr {1000.0/25}] [get_ports PAD_DRP_CLK]
+#security
+create_clock -name FPGA_SEC_10M -period [expr {1000.0/10}] [get_ports FPGA_SEC_10M]
+#PCIe Gen1 x1
+create_clock -name PAD_X4_PMA0_CLK_P -period [expr {1000.0/100}] [get_ports PAD_X4_PMA0_CLK_P]
+create_clock -name FPGA_XGMAC_FREERUN_200M -period [expr {1000.0/200}] [get_ports FPGA_XGMAC_FREERUN_200M]
+
+create_clock -name pcie_pipe_pclk -period [expr {1000.0/125}] [get_nets u0_DUT/u0_hsio_ss/u0_cdns_torrent_phy_x4_pcs/pipe_l01_clk]
+create_clock -name pcie_userclk -period [expr {1000.0/62.5}] [get_nets u0_DUT/u0_hsio_ss/u0_cdns_torrent_phy_x4_pcs/pma_pllclk_fullrt_ln_1]
+
+
+set_property PRESERVE_PERIOD true [get_clocks PAD_OSC_XIN]
+set_property PRESERVE_PERIOD true [get_clocks u0_pll_cpu_FPGA_REF_CLK]
+set_property PRESERVE_PERIOD true [get_clocks u0_pll_sys_FPGA_REF_CLK]
+set_property PRESERVE_PERIOD true [get_clocks PAD_RGMII0_RXC]
+set_property PRESERVE_PERIOD true [get_clocks PAD_RGMII1_RXC]
+set_property PRESERVE_PERIOD true [get_clocks clk_rgmii_drp]
+set_property PRESERVE_PERIOD true [get_clocks FPGA_SEC_10M]
+set_property PRESERVE_PERIOD true [get_clocks PAD_X4_PMA0_CLK_P]
+set_property PRESERVE_PERIOD true [get_clocks FPGA_XGMAC_FREERUN_200M]
+
+
+
+
+set_clock_groups -group [get_clocks PAD_OSC_XIN -include_generated_clocks] \
+                 -group [get_clocks u0_pll_cpu_FPGA_REF_CLK -include_generated_clocks] \
+                 -group [get_clocks u0_pll_sys_FPGA_REF_CLK -include_generated_clocks] \
+                 -group [get_clocks PAD_JTAG_TCK -include_generated_clocks] \
+		         -group [get_clocks PAD_RGMII0_RXC -include_generated_clocks] \
+                 -group [get_clocks PAD_RGMII1_RXC -include_generated_clocks] \
+                 -group [get_clocks PAD_X4_PMA0_CLK_P -include_generated_clocks] \
+                 -group [get_clocks FPGA_XGMAC_FREERUN_200M -include_generated_clocks] \
+                 -group [get_clocks clk_rgmii_drp -include_generated_clocks] \
+                 -group [get_clocks FPGA_SEC_10M -include_generated_clocks] \
+                 -asynchronous
+
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks PAD_OSC_XIN -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks u0_pll_cpu_FPGA_REF_CLK -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks u0_pll_sys_FPGA_REF_CLK -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks PAD_JTAG_TCK -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks PAD_RGMII0_RXC -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks PAD_RGMII1_RXC -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks clk_rgmii_drp -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks FPGA_SEC_10M -include_generated_clocks] -asynchronous
+set_clock_groups -group [get_clocks {pcie_pipe_pclk pcie_userclk} -include_generated_clocks] -group [get_clocks FPGA_XGMAC_FREERUN_200M -include_generated_clocks] -asynchronous
+
+#set_false_path -through [get ports PAD_RSTN]
+
+#################/#
+## Pre assignment
+#################
+#####set_assignment [get_cells {u0_DUT/u0_npu_ss}]  -targets [get_fpgas MB1_FA2] -soft
+#####set_assignment [get_cells {u0_DUT/u0_hsio_ss0}]  -targets [get_fpgas MB1_FA2] dclk
+#####set_assignment [get_cells {u0_DUT/u0_hsio_ss1}]  -targets [get_fpgas MB1_FA2]
+#####set_assignment [get_cells {u0_DUT/u0_stg_ss}]  -targets [get_fpgas MB1_FA2]
+#####replicate [get_cells {u0_DUT/u0_sys_crg}] -targets [get_hw_fpgas [list MB1_TA1 MB1_FA2]]
+
+
+
+
+
+
+
+#JTAG
+set_assignment [get_ports {PAD_JTAG_TCK}   ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_JTAG/jtag_tck  }] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_JTAG_TDI}   ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_JTAG/jtag_tdi  }] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_JTAG_TDO}   ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_JTAG/jtag_tdo  }] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_JTAG_TMS}   ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_JTAG/jtag_tms  }] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_JTAG_TRST_N}]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_JTAG/jtag_ntrst}] -iostandard LVCMOS12
+#UART0
+set_assignment [get_ports {PAD_UART0_TX}]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_txd}] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_UART0_RX}]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_rxd}] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_UART0_CTS}]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_cts}] -iostandard LVCMOS12
+set_assignment [get_ports {PAD_UART0_RTS}]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_UART/uart_rts}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO0] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_pwren}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_perst}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO2] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_prsnt2}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO3] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_clkreq}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO4 ] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[4]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO5 ] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[5]}] -iostandard LVCMOS12
+
+
+
+
+#SPI,test LBC
+set_port_assignment [get_ports PAD_SPI0_RXD   ]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[6]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI0_TXD   ]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[7]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI0_CS0_N  ]    -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[8]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI0_SCLK_O]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[9]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI1_RXD   ]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[10]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI1_TXD   ]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[11]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI1_CS0_N  ]    -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[12]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_SPI1_SCLK_O]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[13]}] -iostandard LVCMOS12
+#I2C0,test LBC
+set_port_assignment [get_ports PAD_I2C0_SCL ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[14]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports PAD_I2C0_SDA ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[15]}] -iostandard LVCMOS12
+#I2C1,test LBC                                                                                         
+set_port_assignment [get_ports PAD_I2C1_SCL ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[16]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_I2C1_SDA ]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[17]}] -iostandard LVCMOS12
+
+
+#LBC
+set_port_assignment [get_ports PAD_GP_IO6]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[18]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO7]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[19]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO8]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[20]}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO9]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[21]}] -iostandard LVCMOS12
+
+#TIMER1
+#set_port_assignment [get_ports PAD_PWM]   -protocol_instance_pin [get_hw_protocol_instance_pins {MB1_TA1/tb1_eb1_DEFAULT_EB_PDS_DEBUG_SWDIO_R3/GPIO_7}] -iostandard LVCMOS12
+
+#CAN Configure sys_iomux
+set_port_assignment [get_ports PAD_CAN0_TX]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_CAN/can_txd0}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_CAN0_RX]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_CAN/can_rxd0}] -iostandard LVCMOS12 -pullup
+set_port_assignment [get_ports PAD_CAN_STB]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_CAN/can_stby0}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO19]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_CAN/can_txd1}] -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_GP_IO18]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_CAN/can_rxd1}] -iostandard LVCMOS12 -pullup
+set_port_assignment [get_ports PAD_GP_IO20]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_CAN/can_stby1}] -iostandard LVCMOS12
+
+
+#PCIe Gen1 x1 on J2; controller lane 1 maps to PHY CH0
+set_port_assignment [get_ports PAD_X4_PMA0_CLK_P] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_MGT_REFCLK/mgt_refclk_0_p}]
+set_port_assignment [get_ports PAD_X4_PMA0_CLK_N] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_MGT_REFCLK/mgt_refclk_0_n}]
+set_port_assignment [get_ports PAD_X4_TXP_LN1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_txp0}]
+set_port_assignment [get_ports PAD_X4_TXN_LN1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_txn0}]
+set_port_assignment [get_ports PAD_X4_RXP_LN1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_rxp0}]
+set_port_assignment [get_ports PAD_X4_RXN_LN1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_PCIE1/pcie1_rxn0}]
+set_port_assignment [get_ports {PAD_X4_TXP_LN0 PAD_X4_TXN_LN0 PAD_X4_TXP_LN2 PAD_X4_TXN_LN2 PAD_X4_TXP_LN3 PAD_X4_TXN_LN3}] -disconnect
+set_port_assignment [get_ports {PAD_X4_RXP_LN0 PAD_X4_RXN_LN0 PAD_X4_RXP_LN2 PAD_X4_RXN_LN2 PAD_X4_RXP_LN3 PAD_X4_RXN_LN3}] -disconnect
+set_port_assignment [get_ports PAD_I2C2_SCL]      -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_SFP/sfp_scl}] -pullup -iostandard LVCMOS12
+set_port_assignment [get_ports PAD_I2C2_SDA]      -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_SFP/sfp_sda}] -pullup -iostandard LVCMOS12
+
+#Ethernet0 YT8531S
+set_port_assignment [get_ports  PAD_SMI0_MDC]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_mdc}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_SMI0_MDIO]    -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_mdio}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_RXD0]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rxd[0]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_RXD1]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rxd[1]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_RXD2]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rxd[2]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_RXD3]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rxd[3]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_RXDV]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rxdv}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_RXC]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rxc}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_TXD0]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_txd[0]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_TXD1]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_txd[1]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_TXD2]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_txd[2]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_TXD3]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_txd[3]}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_TXEN]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_txen}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII0_TXC]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_txc}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_GP_IO10]      -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GMAC0/gmac0_rstn}] -iostandard LVCMOS12 
+#RGMII1
+set_port_assignment [get_ports  PAD_SMI1_MDC]    -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_mdc}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_SMI1_MDIO]   -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_mdio}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII1_RXD0] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rxd0}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_RXD1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rxd1}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_RXD2] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rxd2}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_RXD3] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rxd3}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_RXDV] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rxdv}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII1_RXC]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rxc}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII1_TXD0] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_txd0}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_TXD1] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_txd1}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_TXD2] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_txd2}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_TXD3] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_txd3}] -iostandard LVCMOS12
+set_port_assignment [get_ports  PAD_RGMII1_TXEN] -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_txen}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_RGMII1_TXC]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_txc}] -iostandard LVCMOS12 
+set_port_assignment [get_ports  PAD_GP_IO11]     -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_SERDES_EB-V0-SERDES-R1_GMAC1/gmac1_rstn}] -iostandard LVCMOS12
+
+#RGMII DONE SIGNAL
+set_port_assignment [get_ports FPGA_MMCM_DONE]  -protocol_instance_pin [get_hw_protocol_instance_pins {RA0_MB0_FA1/RA0_RA0_MB0_FA1_DEBUG_EB-V0-DEBUG-R1_GPIO/gpio_io[22]}] -iostandard LVCMOS12

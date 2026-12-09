@@ -1,0 +1,29 @@
+-----------------------------------------------------------
+-- General Information --
+-- Veloce Prototyping System version: 2025.3_1
+-- Veloce Prototyping System build: 5859307
+-- Time: Wed Sep 23 19:57:46 2026
+-----------------------------------------------------------
+
+Hostname: node09
+-- Memory info --
+	MemTotal                                : 2100734896 kB       
+	MemFree                                 : 1212455720 kB       
+-- Uptime info --
+	The uptime                              : 8110347.72 (seconds)
+	The time spent in the idle task         : 692827758.96 (seconds)
+-- CPU info --
+	Model	: AMD EPYC 7F72 24-Core Processor
+		48 cores with bogomips 6377.47
+		48 cores with bogomips 6387.69
+	Total number of processor cores	: 96
+-- Resource limits granted by the Operating System --
+	Maximum number of opened files: soft limit: 65535 files / hard limit: 65535 files
+--------------------------------
+
+Wall time  | User CPU time | System CPU time | Virtual memory + inc | Resident set + inc | load/5m | Cumulative Wall time | <Tool section>
+     0.00s |         0.00s |           0.00s |     311 +     311 MB |     16 +     16 MB |    0.01 |                0.00s | <boardgen/begin>
+     0.06s |         0.05s |           0.00s |     342 +       0 MB |     50 +      0 MB |    0.01 |                3.34s | <Processing inputs/Processing inputs>
+     3.32s |         1.98s |           0.10s |     342 +      32 MB |     50 +     34 MB |    0.01 |                3.34s | <Processing inputs>
+     3.34s |         1.98s |           0.10s |     342 +      32 MB |     50 +     34 MB |    0.01 |                3.34s | <boardgen/end>
+

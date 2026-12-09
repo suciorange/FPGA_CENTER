@@ -1,0 +1,84 @@
+Info [2026-12-08_11:36:58] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:36:59] [profpgacs]:Resource reservation succeeded for job '0x5'
+Info [2026-12-08_11:36:59] [profpgacs]:Using libprofpga_cs of version 1.5897512 built at Sep 27 2026 03:24:07
+Info [2026-12-08_11:36:59] [profpgacs]:Successfully parsed config from /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redrt.out/redsm/outputs/redrun_alt_FB2_minimal_hardware.red22.cfg
+Info [2026-12-08_11:36:59] [profpgacs]:Motherboard 'rack_0.motherboard_0' backend: 'tcp:10.11.42.117:40004'.
+Info [2026-12-08_11:36:59] [profpgacs]:FPGA module 'rack_0.motherboard_0.Fb2' backend: 'tcp:10.11.42.117:53537'.
+Info [2026-12-08_11:36:59] [profpgacs]:All boards connected successfully.
+Warning [2026-12-08_11:36:59] [profpgacs]:The Motherboard 'rack_0.motherboard_0' has FW '2025.4' installed which is compatible but not identical to the used library release '2026.2'
+Warning [2026-12-08_11:36:59] [profpgacs]:Please consider a firmware update to '2026.2'.
+Info [2026-12-08_11:36:59] [profpgacs]:Checking System compatibility
+Info [2026-12-08_11:37:00] [profpgacs]:Checking resource usability
+Info [2026-12-08_11:37:00] [profpgacs]:Checking mandatory reservation
+Info [2026-12-08_11:37:00] [profpgacs]:Resource usability check succeed
+Info [2026-12-08_11:37:00] [profpgacs]:Disable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_11:37:01] [profpgacs]:Programming ref clock generators for motherboard  'rack_0.motherboard_0'
+Warning [2026-12-08_11:37:01] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0. Please specify clk_0_source in ref_clk if you want to configure it.
+Warning [2026-12-08_11:37:01] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0. Please specify clk_1_source in ref_clk if you want to configure it.
+Warning [2026-12-08_11:37:01] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0. Please specify clk_2_source in ref_clk if you want to configure it.
+Info [2026-12-08_11:37:01] [profpgacs]:Enable 12V for site 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_11:37:02] [profpgacs]:Enabling PSU_AUX_RUN signal for 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_11:37:02] [profpgacs]:Programming local clock generator rack_0.motherboard_0.Fb2...
+Warning [2026-12-08_11:37:05] [profpgacs]:Clock Generator will not be configured for ref clock source Clk0 of the board rack_0.motherboard_0.Fb2. Please specify clk_0_source in ref_clk if you want to configure it.
+Warning [2026-12-08_11:37:05] [profpgacs]:Clock Generator will not be configured for ref clock source Clk1 of the board rack_0.motherboard_0.Fb2. Please specify clk_1_source in ref_clk if you want to configure it.
+Warning [2026-12-08_11:37:05] [profpgacs]:Clock Generator will not be configured for ref clock source Clk2 of the board rack_0.motherboard_0.Fb2. Please specify clk_2_source in ref_clk if you want to configure it.
+Info [2026-12-08_11:37:05] [profpgacs]:Programming ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+Info [2026-12-08_11:37:05] [profpgacs]:Successfully programmed ref clock generators for FPGA module rack_0.motherboard_0.Fb2
+Info [2026-12-08_11:37:05] [profpgacs]:Using following bitstream file for programming infrastructure FPGA: /home/rvsilicon.cn/yang.su/fpga_center/data/vps_2026_home_overlay/profpga_cs/fw/bitfiles/FM-CS-XCVP1902-R2_IF_FPGA.bit
+Info [2026-12-08_11:37:09] [profpgacs]:Configuration complete(done pin of fpga high) after 10000 ms
+Info [2026-12-08_11:37:10] [profpgacs]:Enable reference clocks for FPGA rack_0.motherboard_0.Fb2...
+Info [2026-12-08_11:37:13] [profpgacs]:Configure boot mode of user fpga 'rack_0.motherboard_0.Fb2'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB1V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB2V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'BB3V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB1V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB2V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TB3V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD1V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TD3V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH1V0'
+Info [2026-12-08_11:37:13] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TH2V0'
+Info [2026-12-08_11:37:14] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '1800' for connector 'TJ3V0'
+Info [2026-12-08_11:37:14] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK1V0'
+Info [2026-12-08_11:37:14] [profpgacs]:rack_0.motherboard_0.Fb2: Set voltage '0' for connector 'TK2V0'
+Info [2026-12-08_11:37:14] [profpgacs]:Powering up user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_11:37:15] [profpgacs]:Program master clocks for motherboard 'rack_0.motherboard_0'
+Info [2026-12-08_11:37:15] [profpgacs]:  Motherboard 'rack_0.motherboard_0': programm master clock 'Clk6' for 20000000 Hz
+Info [2026-12-08_11:37:16] [profpgacs]:Configure crossbars for motherboard 'rack_0.motherboard_0'
+Info [2026-12-08_11:37:16] [profpgacs]:No clock setting defined for clock 'Clk0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:16] [profpgacs]:No clock setting defined for clock 'Clk1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:16] [profpgacs]:No clock setting defined for clock 'Clk2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:16] [profpgacs]:No clock setting defined for clock 'Clk3' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:16] [profpgacs]:No clock setting defined for clock 'Clk4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:16] [profpgacs]:No clock setting defined for clock 'Clk5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:16] [profpgacs]:No setting defined for distributed clock 'Clk6'. Skipping crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No clock setting defined for clock 'Clk7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:Clock crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:17] [profpgacs]:No sync setting defined for sync 'Sync0' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No sync setting defined for sync 'Sync1' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No sync setting defined for sync 'Sync2' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No sync setting defined for sync 'Sync3' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No sync setting defined for sync 'Sync4' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No sync setting defined for sync 'Sync5' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:17] [profpgacs]:No setting defined for distributed sync 'Sync6'. Skipping crossbar configuration.
+Info [2026-12-08_11:37:18] [profpgacs]:No sync setting defined for sync 'Sync7' on Motherboard 'rack_0.motherboard_0'. Skip crossbar configuration.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '0' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '2' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '3' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '4' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '5' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '6' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:18] [profpgacs]:Sync crossbar output channel '7' on site 'Fb2' is undefined and will be disabled.
+Info [2026-12-08_11:37:19] [profpgacs]:Program user fpga 'rack_0.motherboard_0.Fb2' with bitstream /home/rvsilicon.cn/yang.su/fpga_center/data/local_web_runs/FB2_20261208_113641_job_b64564058e/redcomp.out/outputs/./generated_bitstreams/RA0_MB0_FA1.pdi ... 
+Info [2026-12-08_11:37:27] [profpgacs]:FPGA configuration successful
+Info [2026-12-08_11:37:27] [profpgacs]:Wait for DONE bit on 'rack_0.motherboard_0.Fb2' to get high ... 
+Info [2026-12-08_11:37:29] [profpgacs]:Update IDs (job_id = 5 motherboard_id = 0 fpga_id = 5) for FPGA module 'rack_0.motherboard_0.Fb2'.
+Info [2026-12-08_11:37:30] [profpgacs]:Enable user mmi64 modules 'rack_0.motherboard_0.Fb2'.
+Info [2026-12-08_11:37:31] [profpgacs]:Enable JTAG for user FPGA 'rack_0.motherboard_0.Fb2'...
+Info [2026-12-08_11:37:31] [profpgacs]:Enable PCIe for user FPGA 'rack_0.motherboard_0.Fb2'...

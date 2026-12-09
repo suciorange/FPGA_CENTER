@@ -1,0 +1,38 @@
+#####################################################################
+#    Veloce Prototyping System
+#    redsm
+#    Version: 2026.2
+#    Build: 5903089
+#    Unpublished work. Copyright 2026 Siemens
+#    This material contains trade secrets or otherwise
+#    confidential information owned by Siemens Industry Software Inc.
+#    or its affiliates (collectively, "SISW"), or its licensors.
+#    Access to and use of this information is strictly limited as
+#    set forth in the Customer's applicable agreements with SISW.
+######################################################################
+Info      [redsm-28500][01]: VPS runtime session started.
+Info      [redsm-22009][03]: Acquiring License...
+Error     [redreserve-81435]: Please set $REDRESERVE_HOST.
+
+Info      [redsm-24276][01]: Message with ID '24486' suppressed.
+Info      [redsm-28512][01]: Cleaning session manager database...
+
+===============================================================
+redsm runtime statistics:
+-- Memory usage : virtual memory size       = 446.668 MB
+                : peak virtual memory size  = 510.668 MB
+                : resident set size         = 40.9883 MB
+                : peak resident set size    = 40.9883 MB
+-- Process time : Wall time                 = 2.14279 second(s)
+                : CPU time                  = 0.14 second(s)
+===============================================================
+
+Message Summary
+----------------------------------------------------------------------------------------------------
+Count  Type            Message ID          Summary                                                         
+----------------------------------------------------------------------------------------------------
+--None--                                                                                            
+----------------------------------------------------------------------------------------------------
+
+Redsm finished with: 
+      4 Info Messages

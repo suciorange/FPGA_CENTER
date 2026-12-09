@@ -1,0 +1,62 @@
+{
+  "top_module": "chip",
+  "config": {
+    "hardware_profile": {
+      "phd_path": "",
+      "fpga_slot": "RA0_MB0_FA1",
+      "board_tcl": ""
+    },
+    "clocks": [
+      {
+        "name": "XTAL_XI",
+        "port": "XTAL_XI",
+        "freq_mhz": 50.0,
+        "preserve_period": true,
+        "async_group": "grp_XTAL_XI",
+        "is_generated": false,
+        "source_port": "",
+        "divide_by": 1
+      }
+    ],
+    "resets": [
+      {
+        "name": "RST",
+        "port": "RSTN",
+        "clock": "XTAL_XI",
+        "active": "low"
+      },
+      {
+        "name": "RST_1",
+        "port": "PHY_SCAN_RST",
+        "clock": "XTAL_XI",
+        "active": "high"
+      }
+    ],
+    "pin_assignments": [],
+    "io_delays": [],
+    "extra_rdc_lines": [],
+    "extra_xdc_lines": [],
+    "external_files": {
+      "rdc_files": [],
+      "xdc_files": [],
+      "pre_link_tcl": [],
+      "post_link_tcl": []
+    }
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "coverage": {
+      "total_top_ports": 620,
+      "total_top_bits": 620,
+      "clock_count": 1,
+      "reset_count": 2,
+      "assigned_ports": 0,
+      "disconnected_ports": 0,
+      "unassigned_ports": 620
+    }
+  },
+  "rdc_file": "constraints/chip.rdc",
+  "xdc_file": "constraints/chip_backend.xdc"
+}

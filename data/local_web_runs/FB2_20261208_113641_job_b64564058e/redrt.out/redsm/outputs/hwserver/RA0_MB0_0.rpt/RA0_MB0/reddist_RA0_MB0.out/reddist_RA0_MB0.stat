@@ -1,0 +1,28 @@
+
+
+**********************************************************
+
+Date:	Tue Dec  8 11:36:58 2026
+Dtask Host:	fpga01
+Command: 
+
+**********************************************************
+
+Completed Tasks: 
+## Field: G(generic)/DTL(dtask-local process)/DTD(dtask-distributed process)  NodeName MachineName ElapsedTime TaskCost 
+ TaskStartOrder (AddTaskTime, TaskStartTime, TaskFinishTime) (relative to vtask starting time in seconds)
+
+DTD RA0_MB0.task fpga01 3 mins. cst: 0 Idx: 1 TimeSig: (0,0,154)
+
+
+Requeued Tasks:
+
+	None
+
+Failed Tasks:
+
+	None
+
+Overall Running Time: 3 minutes.
+
+Dtask Exit at: Tue Dec  8 11:39:32 2026
